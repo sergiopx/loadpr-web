@@ -1628,7 +1628,7 @@ Estimate the max from a hard set first. 225 lb for 5 reps is about 262.5 lb by E
 
 URL: https://loadpr.com/guide/smith-machine-bar-weight/
 
-Updated 2026-11-08
+Updated 2026-11-28
 
 **Short answer: it depends on the machine. Many Smith machine bars weigh about 15–25 lb (7–11 kg), and counterbalanced models can feel lighter still.** There is no standard like the 45 lb (20 kg) Olympic bar. Many machines print the bar's starting weight on a label on the frame; if yours does, that is the number to count. If it doesn't, pick one way of counting and keep it.
 
@@ -1643,12 +1643,13 @@ The gap stays the same as you add plates. Two 45s on each side are 195 lb on tha
 
 ### Same plates, different bars
 
-| Plates on each side | Plates only | 15 lb Smith bar | 45 lb Olympic bar |
-|---|---|---|---|
-| 1 × 45 lb | 90 lb | 105 lb | 135 lb |
-| 2 × 45 lb | 180 lb | 195 lb | 225 lb |
+| Plates on each side | Plates only | 15 lb Smith bar | 25 lb Smith bar | 45 lb Olympic bar |
+|---|---|---|---|---|
+| 1 × 45 lb | 90 lb | 105 lb | 115 lb | 135 lb |
+| 2 × 45 lb | 180 lb | 195 lb | 205 lb | 225 lb |
+| 3 × 45 lb | 270 lb | 285 lb | 295 lb | 315 lb |
 
-A 15 lb bar is only an example. If your machine's label says 25 lb, two 45s on each side come to 205 lb.
+15 and 25 lb are only examples. Whatever your machine's label says, add it to the plates-only column.
 
 ### Does the Smith machine bar count?
 
@@ -1670,6 +1671,10 @@ You can usually tell by looking at the frame: a counterbalanced machine has a we
 - **Measure it roughly.** Hook a hanging luggage scale under the bar and lift the empty bar with it. The reading is close to the starting weight you feel, friction included.
 
 None of these works? Use the plates-only rule above.
+
+### Life Fitness, Hammer Strength and other brands
+
+There is no single bar weight per brand. Makers such as Life Fitness, Hammer Strength or BLK BOX build several Smith machines, and the bar weight and counterbalance change from one model to the next, so a number for the brand alone can be wrong for the machine in your gym. Find the model name on the frame, then look for the starting weight on the label or in that model's manual or spec sheet. If two machines in your gym come from different makers, treat them as two different lifts in your log.
 
 ### Smith machine bar weight in kg
 
@@ -1698,6 +1703,12 @@ It depends on the model; many are about 7–11 kg, and counterbalanced ones feel
 
 **How do I find the weight of a Smith machine bar without a label?**
 Check the maker's listing for the model, ask the gym staff, or lift the empty bar with a hanging luggage scale. If none works, log plates only: one 45 lb plate per side is 90 lb.
+
+**How much does a Hammer Strength or Life Fitness Smith machine bar weigh?**
+It depends on the model, not only the brand: each maker builds several Smith machines with different bars and counterbalances. Read the model's label or manual; if it gives 25 lb, one 45 lb plate on each side is 115 lb.
+
+**How much is one 45 lb plate on each side of a Smith machine?**
+90 lb of plates plus the bar's starting weight: 105 lb on a 15 lb Smith bar, 115 lb on a 25 lb one, against 135 lb on a 45 lb Olympic bar.
 
 ---
 
