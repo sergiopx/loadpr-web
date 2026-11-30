@@ -89,6 +89,7 @@ The complete English text of every tool, guide and app feature page, with tables
 - [How Much Does a Leg Press Weigh Without Plates?](https://loadpr.com/guide/leg-press-sled-weight/): It depends on the model: read the label on the frame. Then add the plates: a 100 lb sled with two 45s per side is 280 lb. Angle and logging tips.
 - [How Many Reps to Beat Your PR? The Formula](https://loadpr.com/guide/reps-to-beat-your-pr/): To beat an estimated max you need more than 30 × \(max ÷ weight − 1\) reps. A 225 lb × 5 best \(262.5 lb\) falls to 235 lb × 4. Table and 5/3/1 examples.
 - [How to Calculate Training Volume \(Tonnage\)](https://loadpr.com/guide/training-volume/): Training volume is sets × reps × weight: 3 sets of 5 at 225 lb is 3,375 lb. Add each exercise for the session total, with lb, kg and 5/3/1 examples.
+- [Gym Has No 2.5 lb Plates? What You Can Load](https://loadpr.com/guide/gym-has-no-2-5-lb-plates/): No 2.5 lb plates means the bar moves in 10 lb steps: 135, 145, 155. What you can load, how to keep progressing, and which plates to buy.
 
 ### Plate charts by weight
 - [How many plates for 95 to 495 lb (10 pages, one per weight)](https://loadpr.com/how-many-plates/95-lb/): URL pattern https://loadpr.com/how-many-plates/<weight>-lb/
