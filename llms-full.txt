@@ -889,7 +889,7 @@ A hard set of about 3 to 5 reps. At 15 reps the four common formulas spread from
 
 URL: https://loadpr.com/guide/rep-max-chart/
 
-Updated 2026-11-16
+Updated 2026-12-02
 
 **Short answer: a rep max chart turns a rep count into a percentage of your 1RM.** By the Epley formula you can lift about 85.7% of your 1RM for 5 reps and 75% for 10. By Brzycki, 5 reps is 88.9% and 10 reps is also 75%. A single is 100% by definition.
 
@@ -949,7 +949,7 @@ If you want a real number for the top of the chart instead of an estimate, [how 
 ### Mistakes with a rep max chart
 
 - **Treating the percentages as exact.** They are averages. Your own rep counts at 85% may be one or two off.
-- **Using a max that is out of date.** A percentage of an old 1RM gives old weights.
+- **Using a max that is out of date.** A percentage of an old 1RM gives old weights, and after time off it gives weights that are too heavy: see [how much weight to drop after a break from lifting](https://loadpr.com/guide/weight-to-drop-after-a-break/).
 - **Forgetting to round.** 119.98 kg cannot go on the bar; 120 kg can.
 - **Mixing units.** Take the percentage of a kg max in kg, and of a lb max in lb.
 - **Reading the chart for every set.** The chart is for sets to the last rep. Most working sets stop short of that.
@@ -1266,7 +1266,7 @@ The percentages are of the training max, not your 1RM. From a 455 lb max the wee
 
 URL: https://loadpr.com/guide/lower-531-training-max/
 
-Updated 2026-11-11
+Updated 2026-12-02
 
 **Short answer: lower your 5/3/1 training max when you miss the minimum reps on a plus set (5 in week 1, 3 in week 2, 1 in week 3) or when you come back from a break, and the usual reset is 10%: multiply the training max by 0.9.** A 225 lb bench training max becomes 202.5 lb, and from there you add 5 lb per cycle as before.
 
@@ -1293,7 +1293,7 @@ After a holiday, an illness or a few missed weeks you don't need to test a new m
 - **Cut the old training max by 10%:** 225 × 90% = 202.5 lb.
 - **Estimate from your first hard set back:** say you bench 185 lb for 5. The Epley estimate is 185 × (1 + 5 ÷ 30) = 215.83 lb, and 90% of that is 194.25 lb.
 
-Start from the lower of the two, here 194.25 lb. If it turns out too light, the plus sets will show it: you'll beat the minimum reps easily and the training max climbs with every cycle anyway. The [1RM calculator](https://loadpr.com/1rm-calculator/) gives the estimate from any set.
+Start from the lower of the two, here 194.25 lb. If it turns out too light, the plus sets will show it: you'll beat the minimum reps easily and the training max climbs with every cycle anyway. The [1RM calculator](https://loadpr.com/1rm-calculator/) gives the estimate from any set. Outside 5/3/1, the same idea works on plain working weights: see [how much weight to drop after a break from lifting](https://loadpr.com/guide/weight-to-drop-after-a-break/).
 
 ### Top sets before and after a 10% reset
 
@@ -1983,6 +1983,99 @@ Work out each set on its own and add them. 175 lb × 5, 205 lb × 5 and 230 lb �
 
 **Should I include warm-ups in my total volume?**
 Either way works if you keep the same rule. Warm-ups of 90 lb × 5, 135 lb × 5, 170 lb × 3 and 190 lb × 2 add 2,015 lb, so 3 × 5 at 225 lb goes from 3,375 lb to 5,390 lb.
+
+---
+
+## How much weight should you drop after a break from lifting?
+
+URL: https://loadpr.com/guide/weight-to-drop-after-a-break/
+
+Updated 2026-12-02
+
+**Short answer: a common rule of thumb is to drop about 10% after 1 to 2 weeks off and about 20% after 3 to 4 weeks, then add weight back every session.** A 225 lb squat becomes 202.5 lb after two weeks away, which is 200 lb on the bar. After a week or less, most lifters simply repeat their last weights. These are starting points, not measurements: your first session back tells you whether to go up or down.
+
+### Example: back to a 225 lb squat after two weeks off
+
+Before the holiday you squatted 225 lb for sets of 5, two 45s on each side of a 45 lb bar. Work out the restart in three steps:
+
+- Take 10% off: 225 × 90% = **202.5 lb**.
+- Round to a weight you can load. 202.5 lb sits exactly between 200 lb and 205 lb, and on a first day back the lower one is the safer pick: **200 lb**, a 45, a 25, a 5 and a 2.5 on each side.
+- Add 5 lb each session: 205, 210, 215, 220, then 225 lb. You are back at your old weight in the sixth session.
+
+If you squat three times a week, that is two weeks of training to return from two weeks off, with every set along the way one you already know you can do.
+
+### How much to drop by length of break
+
+The same rule of thumb for longer and shorter breaks, from a 225 lb working weight and from a 100 kg one. Loads are rounded to standard plates on a 45 lb or 20 kg bar:
+
+| Time off | Start at | From 225 lb | From 100 kg |
+|---|---|---|---|
+| Up to 1 week | 100% | 225 lb | 100 kg |
+| 1 to 2 weeks | 90% | 202.5 lb, load 200 lb | 90 kg |
+| 3 to 4 weeks | 80% | 180 lb | 80 kg |
+| 2 months or more | 70% or less | 157.5 lb, load 155 lb | 70 kg |
+
+Go one row lower if the break came with an illness, an injury or little sleep and food, and one row higher if you stayed active and only missed the barbell. After several months away, treat the first week as finding your weights again instead of following a percentage.
+
+### How much strength do you lose in 2 weeks?
+
+There is no single number, and anyone who gives you one is guessing about you. It depends on how long you have trained, why you stopped, and how you ate and slept in the meantime. A rested holiday and two weeks in bed with the flu are not the same break. The practical answer is to measure it instead of predicting it: start about 10% lighter and let the first session show where you are.
+
+Dropping the weight is not only about lost strength. After time away the bar path feels less practised and soreness comes more easily, so a lighter first week lets you get the movement back before the weight is heavy again.
+
+### Let the first session correct the number
+
+Your first hard set back is better information than any rule. Compare it with your last set before the break using an estimated 1RM:
+
+- Before the break: 225 lb for 5 gives an Epley estimate of **262.5 lb**.
+- First day back: 200 lb for 5, and the fifth rep was a real effort. The estimate is **233.33 lb**.
+
+That lifter should stay near 200 lb and build up as planned. If the 200 lb set moved fast with reps to spare, the estimate is too low to trust and the next session can take a bigger jump, 10 lb instead of 5. The [1RM calculator](https://loadpr.com/1rm-calculator/) gives the estimate from any set.
+
+### Coming back after a month or more
+
+From the same 225 lb squat, three to four weeks off puts the restart at 225 × 80% = **180 lb**: a 45, two 10s and a 2.5 on each side. Bigger jumps make sense while the weight is still light: add 10 lb a session to 190, 200, 210 and 220 lb, then a final 5 lb to 225 lb in the sixth session. If a session feels heavy, repeat that weight next time instead of forcing the jump.
+
+After two months or more, 70% is 157.5 lb, loaded as 155 lb: a 45 and a 10 on each side. That can feel very light on day one, and that is fine. The ramp back is longer, and it should be.
+
+### Restarting a linear program or 5/3/1
+
+Programs that add weight every session, such as 5×5 routines, already have the tool you need: the regular increase. Drop the weight by the rule above and let the program's own 5 lb (2.5 kg) jumps carry you back. There is nothing extra to plan.
+
+Percentage programs work from a max instead of a working weight, so the reset goes on that number. In 5/3/1 it goes on the training max: a 225 lb training max cut by 10% becomes 202.5 lb, and every set of the next cycle is taken from it. [When to lower your 5/3/1 training max](https://loadpr.com/guide/lower-531-training-max/) covers that case, including how to pick the number from your first set back.
+
+### The same in kilos: a 100 kg bench press
+
+Two weeks off: 100 × 90% = **90 kg**, a 25 and a 10 on each side of a 20 kg bar. Adding 2.5 kg a session gives 92.5, 95, 97.5 and 100 kg, so you are back in the fifth session. After three to four weeks the restart is 80 kg (a 25 and a 5 on each side), and after two months or more, 70 kg (one 25 on each side). For any other weight, the [1RM percentage calculator](https://loadpr.com/1rm-percentage-calculator/) shows each percentage with the nearest load you can build.
+
+### Mistakes when coming back
+
+- **Testing your old max on day one.** The first session is for finding your level, not proving it.
+- **Dropping the weight and staying there.** The cut is a starting point. Add weight every session until you are back.
+- **Cutting every lift the same when only some feel off.** If your deadlift moves well and your bench does not, ramp them at different speeds.
+- **Loading the exact number.** 202.5 lb can't go on a bar with standard plates; 200 lb can. See [why you can't load an exact weight](https://loadpr.com/guide/cant-load-exact-weight/).
+- **Making up the missed sessions.** Extra sets in the first week add soreness, not strength. Pick the program up where the lighter weight puts you.
+
+### Sources
+
+- [One-repetition maximum: estimation formulas (Wikipedia)](https://en.wikipedia.org/wiki/One-repetition_maximum)
+
+### FAQ
+
+**How much weight should you drop after a break from lifting?**
+A common rule of thumb is about 10% after 1 to 2 weeks off and about 20% after 3 to 4 weeks. From 225 lb that is 202.5 lb (load 200 lb) or 180 lb; from 100 kg, 90 kg or 80 kg.
+
+**What weight should you use coming back to lifting after 2 weeks?**
+About 90% of your last working weight, then add weight each session. A 225 lb squat restarts at 200 lb and returns to 225 lb in the sixth session with 5 lb jumps.
+
+**How much strength do you lose in 2 weeks off?**
+There is no fixed number; it depends on your training history and why you stopped. Start about 10% lighter, 200 lb instead of 225 lb, and let the first session show where you are.
+
+**How do you restart lifting after a vacation?**
+Repeat your last weights after a week or less. After 1 to 2 weeks, take 10% off and build back in normal jumps: 100 kg becomes 90 kg, then 92.5, 95, 97.5 and 100 kg.
+
+**How much should you lift after a month off?**
+About 80% of your last working weight is a common starting point: 180 lb from 225 lb, or 80 kg from 100 kg. Add 10 lb (5 kg) a session while it is light, then smaller jumps.
 
 # Guides
 

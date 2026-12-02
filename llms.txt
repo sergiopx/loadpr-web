@@ -30,6 +30,7 @@ The complete English text of every tool, guide and app feature page, with tables
 - **How much does a leg press weigh without plates?** It depends on the model. There is no standard leg press sled weight like the 45 lb \(20 kg\) barbell.
 - **How many reps do you need to beat your PR?** To beat an estimated max you need more reps than 30 × \(max ÷ weight − 1\), so take the first whole number above that. If your best set is 225 lb for 5, an estimated 262.5 lb by the Epley formula, then 235 lb for 4 reps beats it \(266.33 lb\) and 235 lb for 3 does not \(258.5 lb\).
 - **How do you calculate training volume?** Training volume is sets × reps × weight, added up over every set you count. 3 sets of 5 reps at 225 lb is 3 × 5 × 225 = 3,375 lb.
+- **How much weight should you drop after a break from lifting?** A common rule of thumb is to drop about 10% after 1 to 2 weeks off and about 20% after 3 to 4 weeks, then add weight back every session. A 225 lb squat becomes 202.5 lb after two weeks away, which is 200 lb on the bar.
 
 ## English (en)
 
@@ -89,6 +90,7 @@ The complete English text of every tool, guide and app feature page, with tables
 - [How Much Does a Leg Press Weigh Without Plates?](https://loadpr.com/guide/leg-press-sled-weight/): It depends on the model: read the label on the frame. Then add the plates: a 100 lb sled with two 45s per side is 280 lb. Angle and logging tips.
 - [How Many Reps to Beat Your PR? The Formula](https://loadpr.com/guide/reps-to-beat-your-pr/): To beat an estimated max you need more than 30 × \(max ÷ weight − 1\) reps. A 225 lb × 5 best \(262.5 lb\) falls to 235 lb × 4. Table and 5/3/1 examples.
 - [How to Calculate Training Volume \(Tonnage\)](https://loadpr.com/guide/training-volume/): Training volume is sets × reps × weight: 3 sets of 5 at 225 lb is 3,375 lb. Add each exercise for the session total, with lb, kg and 5/3/1 examples.
+- [How Much Weight to Drop After a Break From Lifting](https://loadpr.com/guide/weight-to-drop-after-a-break/): After 1 to 2 weeks off, drop about 10% and build back: 225 lb becomes 200 lb. Starting weights for 3 to 4 weeks and longer breaks, in lb and kg.
 - [Gym Has No 2.5 lb Plates? What You Can Load](https://loadpr.com/guide/gym-has-no-2-5-lb-plates/): No 2.5 lb plates means the bar moves in 10 lb steps: 135, 145, 155. What you can load, how to keep progressing, and which plates to buy.
 
 ### Plate charts by weight
