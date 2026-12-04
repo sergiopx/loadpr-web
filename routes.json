@@ -38,6 +38,7 @@
   {"path":"/guide/reps-to-beat-your-pr/","loc":"en","type":"guide","id":"guide:repsToBeatPr","key":"repsToBeatPr","parent":null,"title":"How Many Reps to Beat Your PR? The Formula | LoadPR"},
   {"path":"/guide/training-volume/","loc":"en","type":"guide","id":"guide:trainingVolume","key":"trainingVolume","parent":null,"title":"How to Calculate Training Volume (Tonnage) | LoadPR"},
   {"path":"/guide/weight-to-drop-after-a-break/","loc":"en","type":"guide","id":"guide:deloadAfterBreak","key":"deloadAfterBreak","parent":null,"title":"How Much Weight to Drop After a Break From Lifting | LoadPR"},
+  {"path":"/guide/fractional-plates/","loc":"en","type":"guide","id":"guide:fractionalPlates","key":"fractionalPlates","parent":null,"title":"Fractional Plates: Jumps Smaller Than 5 lb | LoadPR"},
   {"path":"/guide/gym-has-no-2-5-lb-plates/","loc":"en","type":"scenario","id":"scn:noSmallPlates","key":"noSmallPlates","parent":null,"title":"Gym Has No 2.5 lb Plates? What You Can Load | LoadPR"},
   {"path":"/how-many-plates/95-lb/","loc":"en","type":"prog","id":"prog:lb:95","key":null,"parent":null,"title":"How Many Plates for 95 lb | LoadPR"},
   {"path":"/how-many-plates/135-lb/","loc":"en","type":"prog","id":"prog:lb:135","key":null,"parent":null,"title":"How Many Plates for 135 lb | LoadPR"},
