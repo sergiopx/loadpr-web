@@ -282,9 +282,9 @@ About 102 kg.
 
 URL: https://loadpr.com/guide/plates-on-each-side/
 
-Updated 2026-11-23
+Updated 2026-12-07
 
-**Short answer: with a 45 lb bar and 45 lb plates, 1 plate on each side is 135 lb, 2 plates are 225 lb, 3 plates are 315 lb, 4 plates are 405 lb, 5 plates are 495 lb and 6 plates are 585 lb.** In the gym, "a plate" means one 45 lb plate (a 20 kg plate in a kilo gym), and lifters count the plates on one side of the bar. In kilos, 2 plates on each side of a 20 kg bar is 100 kg.
+**Short answer: 6 plates on each side is 585 lb (265.35 kg): six 45 lb plates on each side of a 45 lb bar.** Fewer plates work the same way: 1 plate on each side is 135 lb, 2 plates are 225 lb, 3 plates are 315 lb, 4 plates are 405 lb and 5 plates are 495 lb. In the gym, "a plate" means one 45 lb plate (a 20 kg plate in a kilo gym), and lifters count the plates on one side of the bar. In kilos, 2 plates on each side of a 20 kg bar is 100 kg, and 6 plates on each side is 260 kg.
 
 ### How to work it out: 3 plates on each side
 
