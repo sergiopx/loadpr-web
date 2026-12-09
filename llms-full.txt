@@ -175,7 +175,7 @@ Blue. It's the standard Olympic plate for most working loads.
 
 URL: https://loadpr.com/guide/barbell-weights/
 
-Updated 2026-11-06
+Updated 2026-12-09
 
 **Short answer: a standard Olympic barbell weighs 45 lb (20 kg).** That's the long bar in almost every gym's squat rack, bench press and deadlift platform. The women's Olympic bar weighs 33 lb (15 kg). Every other bar is in the table below.
 
@@ -194,7 +194,7 @@ Updated 2026-11-06
 
 ### Is the bar at the gym 45 lb?
 
-Almost always, yes. The long bar with rotating sleeves in the squat rack and on the bench is a men's Olympic bar: 45 lb (20 kg). Shorter, thinner bars without rotating sleeves (about 1 inch thick) are lighter, usually 15–25 lb. Those are standard bars and they take plates with a smaller hole: see [Olympic vs standard plates](https://loadpr.com/guide/olympic-vs-standard-plates/). If a bar has no stamp, check the end cap or ask the staff.
+Almost always, yes. The long bar with rotating sleeves in the squat rack and on the bench is a men's Olympic bar: 45 lb (20 kg). Shorter, thinner bars without rotating sleeves (about 1 inch thick) are lighter, usually 15–25 lb. Those are standard bars and they take plates with a smaller hole: see [Olympic vs standard plates](https://loadpr.com/guide/olympic-vs-standard-plates/), and if you are equipping a garage, [which plates to buy for a home gym](https://loadpr.com/guide/what-plates-to-buy-home-gym/). If a bar has no stamp, check the end cap or ask the staff.
 
 ### How much does an EZ curl bar weigh?
 
@@ -554,7 +554,7 @@ They fit the 2-inch bar used in Olympic weightlifting. In most gyms the name jus
 
 URL: https://loadpr.com/guide/barbell-collar-weight/
 
-Updated 2026-11-08
+Updated 2026-12-09
 
 **Short answer: a competition collar weighs 2.5 kg (5.51 lb), so a pair adds 5 kg (11.02 lb) to the bar.** That is the collar used in weightlifting and powerlifting meets, where it counts toward the weight on the bar. The spring clips and lock-jaw collars in most gyms are much lighter, and their exact weight depends on the model.
 
@@ -576,7 +576,7 @@ The same works backwards. To load 100 kg with competition collars, take the bar 
 | Lock-jaw or clamp collar | Depends on the model |
 | Screw-on collar for a 1-inch bar | Depends on the model |
 
-Competition collars are used on competition bars at weightlifting and powerlifting meets. Spring clips are the ones in most commercial gyms, lock-jaw and clamp collars turn up in gyms and home gyms, and screw-on collars come with home sets built on standard 1-inch bars.
+Competition collars are used on competition bars at weightlifting and powerlifting meets. Spring clips are the ones in most commercial gyms, lock-jaw and clamp collars turn up in gyms and home gyms, and screw-on collars come with home sets built on standard 1-inch bars. If you are putting together your own set, see [what plates to buy for a home gym](https://loadpr.com/guide/what-plates-to-buy-home-gym/).
 
 If you need an exact total with clips or clamps, weigh a pair on a kitchen or luggage scale, or check the maker’s listing.
 
@@ -2175,6 +2175,94 @@ Yes, if 5 lb jumps have stalled your overhead press or bench press: 5 lb is 5% o
 
 **Are micro plates and fractional plates the same thing?**
 Yes. Both names mean plates lighter than the 2.5 lb or 1.25 kg plate, used to add 0.5 to 2.5 lb (or 0.5 to 1 kg) to the bar at a time.
+
+---
+
+## What plates should you buy for a home gym?
+
+URL: https://loadpr.com/guide/what-plates-to-buy-home-gym/
+
+Updated 2026-12-09
+
+**Short answer: buy plates in pairs, and for a 45 lb bar start with one pair of 45s, one pair of 25s, two pairs of 10s, one pair of 5s and one pair of 2.5s.** Those 12 plates load every total from the empty bar to 240 lb in 5 lb steps, with no gaps. In kilos it is simpler: one pair each of 20, 10, 5, 2.5 and 1.25 kg plates on a 20 kg bar loads every 2.5 kg step up to 97.5 kg. After that, add pairs of the biggest plate as your lifts go up.
+
+### Example: what the 240 lb starter set loads
+
+Every plate goes on both sides, so a pair is the unit you buy. With the set above on a 45 lb bar, a few common loads:
+
+| Total | Plates on each side |
+|---|---|
+| 85 lb | 10, 10 |
+| 135 lb | 45 |
+| 160 lb | 45, 10, 2.5 |
+| 205 lb | 45, 25, 10 |
+| 225 lb | 45, 25, 10, 10 |
+| 240 lb | 45, 25, 10, 10, 5, 2.5 |
+
+240 lb is everything on the bar at once. Note that 225 lb here is a 45, a 25 and two 10s on each side, not two 45s: with only one pair of 45s, the smaller plates make up the rest.
+
+### Why one pair of each plate leaves gaps in pounds
+
+The obvious first buy is one pair of every size: 45, 25, 10, 5 and 2.5 lb. On a 45 lb bar that set reaches 220 lb, but some light loads can't be made at all. The smaller plates add up to 17.5 lb per side (10 + 5 + 2.5), and the next plate is a 25, so 20 and 22.5 lb per side are missing:
+
+- **85 lb** can't be loaded. The nearest loads are 80 lb (10, 5 and 2.5 on each side) and 95 lb (a 25 on each side).
+- **90 lb** can't be loaded either, with the same 80 and 95 lb on each side of it.
+
+Those are the weights where an overhead press or a beginner's bench often sits. A second pair of 10s fills the hole: 85 lb becomes two 10s on each side, and every 5 lb step from 45 to 240 lb works.
+
+### Kilo plates: one pair of each is enough
+
+Kilo plate sizes fit together without that gap. One pair each of 20, 10, 5, 2.5 and 1.25 kg plates on a 20 kg bar loads every 2.5 kg step up to **97.5 kg**, because each plate is only one small step heavier than all the smaller ones together. For example, 57.5 kg is 10, 5, 2.5 and 1.25 on each side, and 77.5 kg is 20, 5, 2.5 and 1.25.
+
+A second pair of 20s takes the set to **137.5 kg**, with 100 kg loaded as two 20s on each side. Plates are made in both units; buy the unit you think in, so your totals stay round. If you mix them, see [kg plates in a lb gym](https://loadpr.com/plate-calculator/kg-plates-in-a-lb-gym/).
+
+### How many 45s you need as you get stronger
+
+Once the change plates are covered, only the big plates limit your top end. With the 25s, the two pairs of 10s, the 5s and the 2.5s on a 45 lb bar:
+
+| Pairs of 45s | Heaviest load | Reaches |
+|---|---|---|
+| 1 | 240 lb | 225 lb |
+| 2 | 330 lb | 315 lb (three 45s on each side) |
+| 3 | 420 lb | 405 lb (four 45s on each side) |
+| 4 | 510 lb | beyond 405 lb |
+
+Buy for your heaviest lift, usually the deadlift. If it is 300 lb today, two pairs of 45s cover it, with room to grow to 330 lb. Count both sides: 315 lb with three 45s on each side means six 45 lb plates.
+
+### Count plates, not pairs, before you add more
+
+A plate only helps when it has a partner. Three 10s are still one pair, because the third one has nothing to balance it. When you buy, add plates two at a time, and when you check what a set can load, count how many plates of each size you own. The [home gym plate calculator](https://loadpr.com/home-gym-plate-calculator/) takes those counts and shows which loads your plates make, and when one more pair would reach a weight, which pair to add.
+
+### Before you buy
+
+- **Match the hole to the bar.** Olympic plates have a 2-inch hole and standard plates a 1-inch one; they don't swap. See [Olympic vs standard plates](https://loadpr.com/guide/olympic-vs-standard-plates/).
+- **Don't skip the 2.5s.** Without them the bar moves in 10 lb steps; [what you can load with no 2.5 lb plates](https://loadpr.com/guide/gym-has-no-2-5-lb-plates/) shows the gaps.
+- **Leave smaller plates for later.** 1.25 lb and smaller plates are useful once 5 lb jumps stall a lift: see [fractional plates](https://loadpr.com/guide/fractional-plates/).
+- **Know your bar's weight.** Every total above assumes a 45 lb (or 20 kg) bar; with a different bar, the totals shift by the difference. See [how much a barbell weighs](https://loadpr.com/guide/barbell-weights/).
+
+### Common mistakes
+
+- **Buying single plates.** One 45 can't go on the bar alone; you need one for each side.
+- **Buying only big plates.** Four 45s and nothing smaller load 135 and 225 lb and nothing in between.
+- **One pair of 10s in pounds.** It leaves 85 and 90 lb out of reach; a second pair fixes it.
+- **Buying for a max you don't have yet.** Start with the set that covers today's heaviest lift and add pairs of 45s (or 20s) as you get there.
+
+### FAQ
+
+**What plates should I buy for a home gym?**
+For a 45 lb bar: one pair of 45s, one pair of 25s, two pairs of 10s, one pair of 5s and one pair of 2.5s. Those 12 plates load every 5 lb step from 45 to 240 lb.
+
+**How many plates do I need for a home gym?**
+12 plates make a full pound starter set that loads up to 240 lb. In kilos, 10 plates (a pair each of 20, 10, 5, 2.5 and 1.25 kg) load every 2.5 kg step up to 97.5 kg on a 20 kg bar.
+
+**Why buy two pairs of 10 lb plates?**
+With one pair, 85 and 90 lb can't be loaded on a 45 lb bar: the set jumps from 80 lb to 95 lb. Two pairs of 10s load 85 lb as two 10s on each side.
+
+**How many pairs of 45 lb plates does a home gym need?**
+It depends on your heaviest lift. With the smaller plates, one pair reaches 240 lb, two pairs 330 lb, three pairs 420 lb and four pairs 510 lb.
+
+**What kg plates should I buy for a home gym?**
+One pair each of 20, 10, 5, 2.5 and 1.25 kg plates loads every 2.5 kg step up to 97.5 kg on a 20 kg bar. A second pair of 20s takes it to 137.5 kg.
 
 # Guides
 
