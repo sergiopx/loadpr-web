@@ -1070,7 +1070,7 @@ For the bench press, yes, or safety arms set just below your chest. Even the 90%
 
 URL: https://loadpr.com/guide/warm-up-sets/
 
-Updated 2026-11-25
+Updated 2026-12-11
 
 **Short answer: most lifters do 3 to 5 warm-up sets before a heavy squat, bench press or deadlift, and more as the work set gets heavier.** A simple ramp is four sets: 40% of your work set for 5 reps, 60% for 5, 75% for 3 and 85% for 2. Before 315 lb that is 125, 190, 235 and 270 lb. Before 140 kg it is 55, 85, 105 and 120 kg.
 
@@ -1120,7 +1120,7 @@ For a heavy work set the gap at the top grows. From 85% to the work set is 45 lb
 
 ### Loading each warm-up set
 
-Every warm-up set is a new weight to load, which is where most of the plate math in a session happens. The [plate calculator](https://loadpr.com/plate-calculator/) shows the plates on each side for any of the weights above. The LoadPR app does not plan warm-up sets for you. You type a weight and it draws one side of the bar with the plates to put on, so you can enter each warm-up weight in turn. More in [plate loading](https://loadpr.com/features/plate-loading/).
+Every warm-up set is a new weight to load, which is where most of the plate math in a session happens. The [plate calculator](https://loadpr.com/plate-calculator/) shows the plates on each side for any of the weights above. The LoadPR app does not plan warm-up sets for you. You type a weight and it draws one side of the bar with the plates to put on, so you can enter each warm-up weight in turn. More in [plate loading](https://loadpr.com/features/plate-loading/). To spend less of your rest at the plate tree, see [how to load plates for every set without stripping the bar](https://loadpr.com/guide/load-plates-without-stripping/).
 
 ### Mistakes with warm-up sets
 
@@ -1442,7 +1442,7 @@ No. A pair of 1 lb plates makes 2 lb steps, so 186 lb on a 45 lb bar becomes 185
 
 URL: https://loadpr.com/guide/count-weight-on-a-barbell/
 
-Updated 2026-11-27
+Updated 2026-12-11
 
 **Short answer: add up the plates on one side, double that, then add the bar.** A 45 lb bar with a 45, a 25 and a 5 on each side is 45 + 2 × (45 + 25 + 5) = 195 lb. A properly loaded bar carries the same plates on both ends, so you only need to read one side.
 
@@ -1454,7 +1454,7 @@ You walk up to a bar in a pound gym and see three plates on the near end: a 45, 
 - Both sides: 2 × 75 = 150 lb.
 - Add the bar: 150 + 45 = **195 lb**.
 
-The order matters only for reading: the biggest plate sits closest to the middle of the bar, and the small ones are on the outside. Read from the inside out and say the numbers as you go.
+The order matters only for reading: the biggest plate sits closest to the middle of the bar, and the small ones are on the outside. Read from the inside out and say the numbers as you go. The same heaviest-first order lets you [load every warm-up set without stripping the bar](https://loadpr.com/guide/load-plates-without-stripping/).
 
 ### Counting in kilos
 
@@ -2263,6 +2263,95 @@ It depends on your heaviest lift. With the smaller plates, one pair reaches 240 
 
 **What kg plates should I buy for a home gym?**
 One pair each of 20, 10, 5, 2.5 and 1.25 kg plates loads every 2.5 kg step up to 97.5 kg on a 20 kg bar. A second pair of 20s takes it to 137.5 kg.
+
+---
+
+## How do you load plates for every set without stripping the bar?
+
+URL: https://loadpr.com/guide/load-plates-without-stripping/
+
+Updated 2026-12-11
+
+**Short answer: pick warm-up weights that are the first plates of your work set, loaded heaviest first, so every set only adds plates.** For a 315 lb work set (three 45s on each side of a 45 lb bar), warm up with the empty bar, then 135 lb (one 45), 225 lb (two 45s) and 315 lb: three plate moves on each side for the whole session. A percentage ramp to the same 315 lb takes 19 moves on each side, because nearly every set needs a different mix of plates.
+
+### Example: warming up to 315 lb without stripping
+
+Start from the work set and read its plates from the inside out: 45, 45 and 45 on each side. Every warm-up is that stack cut short:
+
+| Set | Plates on each side | Change |
+|---|---|---|
+| 45 lb (empty bar) | none | none |
+| 135 lb | 45 | add a 45 |
+| 225 lb | 45, 45 | add a 45 |
+| 315 lb | 45, 45, 45 | add a 45 |
+
+Nothing comes off the bar until the work is done. A 45 goes on each end, so every step adds 90 lb. A "plate move" here is one plate put on or taken off one side; the other side gets the same move.
+
+### Why percentage ramps make you strip the bar
+
+A ramp of 40, 60, 75 and 85% of 315 lb gives 125, 190, 235 and 270 lb, the ramp in [how many warm-up sets to do](https://loadpr.com/guide/warm-up-sets/). Each weight is fine on its own, but their plates don't build on each other:
+
+| Set | Plates on each side | Moves per side |
+|---|---|---|
+| 125 lb | 35, 5 | 2 (add 35 and 5) |
+| 190 lb | 45, 25, 2.5 | 5 (off 5 and 35, add 45, 25 and 2.5) |
+| 235 lb | 45, 45, 5 | 4 (off 2.5 and 25, add 45 and 5) |
+| 270 lb | 45, 45, 10, 10, 2.5 | 4 (off 5, add 10, 10 and 2.5) |
+| 315 lb | 45, 45, 45 | 4 (off 2.5, 10 and 10, add 45) |
+
+That is 19 moves on each side, 38 plates handled in all, against 3 on each side for the plate-by-plate ladder. The rest you meant to spend recovering goes to the plate tree.
+
+### Smaller jumps: one plate you take off again
+
+Jumps of 90 lb are big on a bench press or right before a heavy single. Add a smaller plate on the outside for an extra set, and take off only that plate before the next 45:
+
+- 135 lb: a 45 on each side.
+- 185 lb: add a 25.
+- 225 lb: take off the 25, add a 45.
+- 275 lb: add a 25.
+- 315 lb: take off the 25, add a 45.
+
+Seven moves on each side for five loaded sets, with jumps of 40 or 50 lb, and you only ever touch the outermost plate.
+
+### Load the work set with smaller plates
+
+Most loads can be built more than one way. 205 lb is a 45 and a 35 on each side, which leaves only 135 lb on the way up. Build it as a 45, a 25 and a 10 instead and the same work set hands you two warm-ups: 135 lb (45), 185 lb (45, 25) and then 205 lb (45, 25, 10). Still three moves on each side, with jumps of 50 and 20 lb. It works when the rack has enough of the smaller plates; [how to count the weight on a barbell](https://loadpr.com/guide/count-weight-on-a-barbell/) shows more of these equal loads.
+
+### The same ladder in kilos
+
+A 140 kg work set on a 20 kg bar is 25, 25 and 10 on each side. The ladder is the 20 kg bar, 70 kg (a 25), 120 kg (two 25s) and 140 kg (add the 10): three moves on each side. The percentage ramp to 140 kg, 55, 85, 105 and 120 kg, takes 15.
+
+For a smaller jump, put a 10 on after the first 25 for 90 kg, then take it off and add the second 25 for 120 kg, and put the 10 back for 140 kg. That is five moves on each side for four loaded sets.
+
+### Back-off sets: take plates off the outside
+
+After the top set, plan back-off sets the same way in reverse: pick a weight you reach by removing the outer plates. From 315 lb, taking one 45 off each side leaves 225 lb, one move on each side. From 275 lb (45, 45, 25), taking off the 25 also leaves 225 lb.
+
+### Heaviest plate first
+
+The whole trick depends on loading order: the heaviest plate goes on first, nearest the middle of the bar, and the smaller ones go outside it. Then the plates you change most often are the ones you can reach. The [plate calculator](https://loadpr.com/plate-calculator/) lists the plates for any load in that order, so its list for your work set, read from the top, is your warm-up ladder. The LoadPR app draws one side of the bar the same way, heaviest first; it doesn't plan warm-ups, so type in each weight of the ladder.
+
+### Common mistakes
+
+- **Picking warm-ups by percentage alone.** 190 and 235 lb look tidy on paper and cost four or five plate moves each in the rack.
+- **Putting a small plate inside a big one.** A 10 loaded before a 45 means stripping the 45 to change it.
+- **Jumping too far before a heavy single.** Add an outer plate for an extra set, as in 185 and 275 lb above.
+- **Forgetting the other side.** Three moves on each side are six plates in your hands.
+- **Starting a deadlift from the empty bar.** It sits too low to pull from; start at one plate on each side, 135 lb or 70 kg with 25 kg plates.
+
+### FAQ
+
+**How do I load plates for every set without stripping the bar?**
+Warm up with the work set's own plates, heaviest first, adding one plate per side each set. Before 315 lb: the empty bar, 135 lb, 225 lb, then 315 lb.
+
+**What order should plates go on the bar for warm-up sets?**
+Heaviest first, nearest the middle, with smaller plates outside. Then each warm-up only adds plates, or swaps the outermost one.
+
+**How many plate changes does a warm-up take?**
+A 40, 60, 75 and 85% ramp to 315 lb takes 19 plate moves on each side. Warming up at 135, 225 and 315 lb takes 3.
+
+**How do I warm up to 140 kg without stripping the bar?**
+Use the 20 kg bar, then 70 kg (a 25 kg plate on each side), 120 kg (two 25s), then add a 10 for 140 kg: three plate moves on each side.
 
 # Guides
 
