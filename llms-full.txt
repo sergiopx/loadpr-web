@@ -245,22 +245,69 @@ It depends on the machine. Many are around 15–25 lb, and counterbalanced ones 
 
 URL: https://loadpr.com/guide/kg-to-lb-equivalents/
 
-Updated 2026-10-28
+Updated 2026-12-12
 
-Plenty of programs are written in the other unit. This guide helps you translate loads without losing precision.
+**Short answer: 1 kg = 2.2046 lb, so 20 kg is 44.09 lb and a 1.25 kg plate is 2.76 lb.** To go from kilos to pounds multiply by 2.2046; for pounds to kilos multiply by 0.4536, so a 45 lb bar or plate is 20.41 kg. The tables below cover every standard plate and the loads lifters convert most often.
 
-### The conversion
+### Example: 100 kg to pounds
 
-1 kg = 2.2046 lb. To go from kilos to pounds multiply by 2.2046; for the other direction multiply by 0.4536.
+A pound is exactly 0.45359237 kg, so divide the kilos by 0.45359237, or multiply by about 2.2046: 100 kg = **220.46 lb**. The other way, multiply the pounds by 0.45359237: 225 lb = **102.06 kg**. Round only at the end. Rounding the factor to 2.2 already loses almost half a pound at 100 kg (220 lb instead of 220.46 lb).
 
-### Common loads
+### Kg plates in pounds
 
-- 60 kg ≈ 132 lb
-- 100 kg ≈ 220 lb
-- 140 kg ≈ 309 lb
-- 135 lb ≈ 61 kg
-- 225 lb ≈ 102 kg
-- 315 lb ≈ 143 kg
+| Kg plate | Pounds |
+|---|---|
+| 25 kg | 55.12 lb |
+| 20 kg | 44.09 lb |
+| 15 kg | 33.07 lb |
+| 10 kg | 22.05 lb |
+| 5 kg | 11.02 lb |
+| 2.5 kg | 5.51 lb |
+| 1.25 kg | 2.76 lb |
+
+A 20 kg bar is also 44.09 lb, a little under the 45 lb bar of a pound gym. The 1.25 kg plate, the smallest standard kilo plate, is 2.76 lb, slightly more than a 2.5 lb plate.
+
+### Lb plates in kilos
+
+| Lb plate | Kilos |
+|---|---|
+| 45 lb | 20.41 kg |
+| 35 lb | 15.88 kg |
+| 25 lb | 11.34 kg |
+| 10 lb | 4.54 kg |
+| 5 lb | 2.27 kg |
+| 2.5 lb | 1.13 kg |
+
+So a 45 lb plate (20.41 kg) is a bit heavier than a 20 kg plate. See [how much a plate weighs](https://loadpr.com/guide/how-much-does-a-plate-weigh/) for plates side by side.
+
+### Common lifting loads: kg to lb
+
+| Kilos | Pounds |
+|---|---|
+| 60 kg | 132.28 lb |
+| 61 kg | 134.48 lb |
+| 100 kg | 220.46 lb |
+| 102 kg | 224.87 lb |
+| 140 kg | 308.65 lb |
+| 180 kg | 396.83 lb |
+| 220 kg | 485.02 lb |
+| 225 kg | 496.04 lb |
+| 315 kg | 694.46 lb |
+
+225 kg and 315 kg are big numbers in kilos: 496.04 lb and 694.46 lb. If you meant 225 lb or 315 lb, the next table has them.
+
+### Common lifting loads: lb to kg
+
+| Pounds | Kilos |
+|---|---|
+| 20 lb | 9.07 kg |
+| 45 lb | 20.41 kg |
+| 135 lb | 61.24 kg |
+| 225 lb | 102.06 kg |
+| 315 lb | 142.88 kg |
+| 405 lb | 183.7 kg |
+
+135, 225, 315 and 405 lb are one to four 45 lb plates on each side of a 45 lb bar. For any other number, the [kg ↔ lb converter](https://loadpr.com/kg-to-lb/) gives the exact value both ways.
 
 Remember: kg plates and lb plates don't line up, so a loaded bar is rarely a round number in both units. Use the converter for the exact value, then round to the [nearest loadable weight](https://loadpr.com/guide/cant-load-exact-weight/) for your plates.
 
@@ -271,10 +318,19 @@ Remember: kg plates and lb plates don't line up, so a loaded bar is rarely a rou
 ### FAQ
 
 **How many pounds is 100 kg?**
-About 220.5 lb.
+220.46 lb (100 kg divided by 0.45359237).
 
 **How many kilos is 225 lb?**
-About 102 kg.
+102.06 kg (225 lb times 0.45359237).
+
+**How many pounds is 20 kg?**
+44.09 lb. That is the weight of a 20 kg plate or a 20 kg Olympic bar, a little under 45 lb.
+
+**What is 1.25 kg in pounds?**
+2.76 lb. The 1.25 kg plate is the smallest standard kilo plate, slightly heavier than a 2.5 lb plate.
+
+**How many pounds is 225 kg?**
+496.04 lb. If you meant 225 lb, that is 102.06 kg.
 
 ---
 
@@ -1628,9 +1684,9 @@ Estimate the max from a hard set first. 225 lb for 5 reps is about 262.5 lb by E
 
 URL: https://loadpr.com/guide/smith-machine-bar-weight/
 
-Updated 2026-11-28
+Updated 2026-12-12
 
-**Short answer: it depends on the machine. Many Smith machine bars weigh about 15–25 lb (7–11 kg), and counterbalanced models can feel lighter still.** There is no standard like the 45 lb (20 kg) Olympic bar. Many machines print the bar's starting weight on a label on the frame; if yours does, that is the number to count. If it doesn't, pick one way of counting and keep it.
+**Short answer: it depends on the machine. Many Smith machine bars weigh about 15–25 lb (7–11 kg), and counterbalanced models can feel lighter still.** So a Smith bar is usually lighter than a regular barbell, and there is no standard like the 45 lb (20 kg) Olympic bar. Many machines print the bar's starting weight on a label on the frame; if yours does, that is the number to count. If it doesn't, pick one way of counting and keep it.
 
 ### Example: one 45 lb plate on each side
 
@@ -1650,6 +1706,18 @@ The gap stays the same as you add plates. Two 45s on each side are 195 lb on tha
 | 3 × 45 lb | 270 lb | 285 lb | 295 lb | 315 lb |
 
 15 and 25 lb are only examples. Whatever your machine's label says, add it to the plates-only column.
+
+### How heavy is the bar: Smith machine vs regular barbell
+
+A free barbell has a standard weight; a Smith machine bar does not. If you are asking how much the bar weighs on the squat rack or bench, a men's Olympic bar is 45 lb (20 kg) and a women's Olympic bar is 33 lb (15 kg). The Smith bar's starting weight depends on the model:
+
+| Bar | Weight (lb) | Weight (kg) |
+|---|---|---|
+| Men's Olympic barbell | 45 | 20 |
+| Women's Olympic barbell | 33 | 15 |
+| Smith machine bar | depends on the model, often 15–25 | depends on the model, often 7–11 |
+
+That is why one 45 lb plate on each side makes 135 lb on an Olympic bar but only 105 lb on a 15 lb Smith bar. EZ bars, trap bars and other free bars are in [how much a barbell weighs](https://loadpr.com/guide/barbell-weights/).
 
 ### Does the Smith machine bar count?
 
@@ -1672,9 +1740,9 @@ You can usually tell by looking at the frame: a counterbalanced machine has a we
 
 None of these works? Use the plates-only rule above.
 
-### Life Fitness, Hammer Strength and other brands
+### Life Fitness, Hammer Strength, TAG and other brands
 
-There is no single bar weight per brand. Makers such as Life Fitness, Hammer Strength or BLK BOX build several Smith machines, and the bar weight and counterbalance change from one model to the next, so a number for the brand alone can be wrong for the machine in your gym. Find the model name on the frame, then look for the starting weight on the label or in that model's manual or spec sheet. If two machines in your gym come from different makers, treat them as two different lifts in your log.
+There is no single bar weight per brand. Makers such as Life Fitness, Hammer Strength, TAG or BLK BOX build several Smith machines, and the bar weight and counterbalance change from one model to the next, so a number for the brand alone can be wrong for the machine in your gym. Find the model name on the frame, then look for the starting weight on the label or in that model's manual or spec sheet. If two machines in your gym come from different makers, treat them as two different lifts in your log.
 
 ### Smith machine bar weight in kg
 
@@ -1709,6 +1777,9 @@ It depends on the model, not only the brand: each maker builds several Smith mac
 
 **How much is one 45 lb plate on each side of a Smith machine?**
 90 lb of plates plus the bar's starting weight: 105 lb on a 15 lb Smith bar, 115 lb on a 25 lb one, against 135 lb on a 45 lb Olympic bar.
+
+**How heavy is a Smith machine bar compared with a regular barbell?**
+Usually lighter: many Smith bars are about 15–25 lb (7–11 kg), depending on the model, while a men's Olympic barbell is 45 lb (20 kg). One 45 lb plate on each side makes 105 lb on a 15 lb Smith bar and 135 lb on the Olympic bar.
 
 ---
 

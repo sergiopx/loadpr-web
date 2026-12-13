@@ -10,7 +10,7 @@ The complete English text of every tool, guide and app feature page, with tables
 
 - **Olympic plate colors: the complete guide** Competition plates follow the color code of the International Weightlifting Federation \(IWF\). Knowing the colors lets you read the load on a bar without walking over to check the numbers.
 - **How much does a barbell weigh?** A standard Olympic barbell weighs 45 lb \(20 kg\). That's the long bar in almost every gym's squat rack, bench press and deadlift platform.
-- **Kg ↔ lb equivalents for the gym** Plenty of programs are written in the other unit. This guide helps you translate loads without losing precision.
+- **Kg ↔ lb equivalents for the gym** 1 kg = 2.2046 lb, so 20 kg is 44.09 lb and a 1.25 kg plate is 2.76 lb. To go from kilos to pounds multiply by 2.2046; for pounds to kilos multiply by 0.4536, so a 45 lb bar or plate is 20.41 kg.
 - **How much is 1 to 6 plates on each side?** 6 plates on each side is 585 lb \(265.35 kg\): six 45 lb plates on each side of a 45 lb bar. Fewer plates work the same way: 1 plate on each side is 135 lb, 2 plates are 225 lb, 3 plates are 315 lb, 4 plates are 405 lb and 5 plates are 495 lb.
 - **How much does a weight plate weigh?** The big plate in most gyms weighs 45 lb, which is 20.41 kg. In a kilo gym the matching plate is 20 kg, which is 44.09 lb.
 - **Olympic vs standard plates: what is the difference?** The difference is the hole. Olympic plates have a 2-inch \(50 mm\) center hole and fit Olympic bars, like the 45 lb \(20 kg\) bar in a commercial gym.
@@ -73,7 +73,7 @@ The complete English text of every tool, guide and app feature page, with tables
 - [Barbell & Plate Guides](https://loadpr.com/guide/): Guides for lifters: plates on each side, what a plate and a barbell weigh, Olympic vs standard plates, plate colors and kg to lb equivalents.
 - [Olympic Plate Colors \(IWF\)](https://loadpr.com/guide/olympic-plate-colors/): What each Olympic plate color means under the IWF standard: 25 kg red, 20 kg blue, 15 kg yellow, 10 kg green, plus the change plates.
 - [How Much Does a Barbell Weigh? 45 lb, EZ & Trap Bar](https://loadpr.com/guide/barbell-weights/): A gym barbell weighs 45 lb \(20 kg\). Women's Olympic bar 33 lb \(15 kg\), EZ curl 15–25 lb, trap bar 45–60 lb, safety squat bar 55–70 lb and more.
-- [Kg to Lb Equivalents for Lifting](https://loadpr.com/guide/kg-to-lb-equivalents/): Conversion table between kilograms and pounds for the most common training loads.
+- [Kg to Lb for Lifting: 20 kg = 44.09 lb + Chart](https://loadpr.com/guide/kg-to-lb-equivalents/): 20 kg is 44.09 lb and 1.25 kg is 2.76 lb. Kg to lb chart for every plate and common lifting loads, from 60 to 315 kg, plus 135 to 405 lb in kg.
 - [How Much Is 6 Plates on Each Side? 585 lb + Chart](https://loadpr.com/guide/plates-on-each-side/): How much is 6 plates on each side? 585 lb with 45 lb plates on a 45 lb bar \(265.35 kg\). Chart for 1 to 6 plates, deadlift, leg press and kg.
 - [How Much Does a Plate Weigh? 45 lb = 20.41 kg](https://loadpr.com/guide/how-much-does-a-plate-weigh/): A standard gym plate weighs 45 lb \(20.41 kg\) in a pound gym, or 20 kg \(44.09 lb\) in a kilo gym. Every plate from 1.25 kg to 45 lb in both units.
 - [Olympic vs Standard Plates: The Difference](https://loadpr.com/guide/olympic-vs-standard-plates/): Olympic plates have a 2-inch \(50 mm\) hole for 45 lb Olympic bars; standard plates have a 1-inch hole for lighter 15–25 lb bars. Same weight, other bar.
@@ -130,7 +130,7 @@ The complete English text of every tool, guide and app feature page, with tables
 
 ### Guides
 - [Guías de barras y discos](https://loadpr.com/es/guia/): Guías para levantadores: colores de los discos olímpicos, cuánto pesa cada barra y equivalencias de kg a libras para cargar bien la barra.
-- [Discos olímpicos por color: rojo 25 kg, azul 20 kg](https://loadpr.com/es/guia/colores-discos-olimpicos/): ¿Cuánto pesan los discos de colores del gym? Rojos 25 kg, azules 20 kg, amarillos 15 kg, verdes 10 kg y blancos 5 kg, según el código IWF. Tabla en lb.
+- [Discos de colores del gym: rojo 25 kg, azul 20 kg](https://loadpr.com/es/guia/colores-discos-olimpicos/): ¿Cuánto pesan los discos de colores del gym? Rojo 25 kg, azul 20 kg, amarillo 15 kg, verde 10 kg, blanco 5 kg. Rojos finos: 25 o 2,5 kg.
 - [¿Cuánto pesa la barra EZ o Z? De 7 a 11 kg](https://loadpr.com/es/guia/peso-de-barras/): La barra EZ \(barra Z o W\) pesa de 7 a 11 kg: unos 10 kg \(22 lb\) la olímpica del gym y 7 kg \(15 lb\) la de casa. La olímpica larga pesa 20 kg \(45 lb\).
 - [100 kg en libras: 220,46 lb. 102 kilos: 224,87 lb](https://loadpr.com/es/guia/equivalencias-kg-lb/): 100 kg son 220,46 libras y 102 kilos a libras son 224,87 lb \(1 kg = 2,2046 lb\). Tabla kg ↔ lb con 105, 110 y 140 kg y cómo cargarlos en la barra.
 - [¿Cuántos kilos son 1 a 6 discos por lado?](https://loadpr.com/es/guia/discos-por-lado/): 1 disco de 20 kg por lado son 60 kg, 2 discos 100 kg, 3 discos 140 kg y 4 discos 180 kg con barra de 20 kg. En libras, 2 discos por lado son 225 lb.
