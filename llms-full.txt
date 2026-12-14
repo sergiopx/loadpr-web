@@ -785,7 +785,7 @@ A 1RM you have actually lifted is your 1-rep PR. A PR can also be for more reps,
 
 URL: https://loadpr.com/guide/what-is-a-pr/
 
-Updated 2026-11-08
+Updated 2026-12-14
 
 **Short answer: PR stands for personal record, the best you have ever done on a lift.** In the weight room it usually means the heaviest weight you have lifted for a given number of reps. Some lifters say PB, for personal best; it means the same. To “hit a PR” is to beat your old best.
 
@@ -829,7 +829,7 @@ The free version tracks up to 5 exercises, each with every PR you log. See [PR t
 - **Counting a rep that did not count.** A half squat or a bench with a big bounce is not a PR.
 - **Comparing different lifts.** A paused bench, a belted squat or a sumo deadlift each deserve their own records.
 - **Mixing kg and lb.** 100 kg is 220.46 lb, so it beats 220 lb. Convert before you compare, or use the [kg to lb converter](https://loadpr.com/kg-to-lb/).
-- **Chasing a PR every session.** Records come from steady training, and most sessions are not record days.
+- **Chasing a PR every session.** Records come from steady training, and most sessions are not record days. What a normal session can do is add a little weight: see [how much weight to add each week](https://loadpr.com/guide/how-much-weight-to-add/).
 
 ### Sources
 
@@ -1209,7 +1209,7 @@ Fewer as the bar gets heavier. This ramp uses 5, 5, 3 and 2 reps at 40%, 60%, 75
 
 URL: https://loadpr.com/guide/531-training-max/
 
-Updated 2026-11-25
+Updated 2026-12-14
 
 **Short answer: in 5/3/1 the training max (TM) is 90% of your 1RM, and every percentage in the program is taken from the training max, not from your max.** A 455 lb deadlift max gives a 409.5 lb training max, so the 85% set is 350 lb, not 386.75 lb. Later versions of Jim Wendler's program often set the training max at 85% of the 1RM instead.
 
@@ -1264,7 +1264,7 @@ The [1RM calculator](https://loadpr.com/1rm-calculator/) gives the estimate from
 
 ### How much to add to the training max each cycle
 
-After each cycle the original program adds 5 lb (2.5 kg) to the training max for the bench press and overhead press, and 10 lb (5 kg) for the squat and deadlift. The weight goes on the training max itself, not on your 1RM. If you add it to the 1RM and recompute 90%, the training max grows by less than the planned amount each cycle.
+After each cycle the original program adds 5 lb (2.5 kg) to the training max for the bench press and overhead press, and 10 lb (5 kg) for the squat and deadlift. The weight goes on the training max itself, not on your 1RM. If you add it to the 1RM and recompute 90%, the training max grows by less than the planned amount each cycle. Beginner programs add weight far more often than once a cycle; see [how much weight to add each week](https://loadpr.com/guide/how-much-weight-to-add/).
 
 | Deadlift | Training max | Week 1, 85% set |
 |---|---|---|
@@ -2423,6 +2423,113 @@ A 40, 60, 75 and 85% ramp to 315 lb takes 19 plate moves on each side. Warming u
 
 **How do I warm up to 140 kg without stripping the bar?**
 Use the 20 kg bar, then 70 kg (a 25 kg plate on each side), 120 kg (two 25s), then add a 10 for 140 kg: three plate moves on each side.
+
+---
+
+## How much weight should you add each week?
+
+URL: https://loadpr.com/guide/how-much-weight-to-add/
+
+Updated 2026-12-14
+
+**Short answer: a common rule for beginners is to add weight every session, 5 lb (2.5 kg) on the bench press and overhead press and 5 to 10 lb (2.5 to 5 kg) on the squat and deadlift, as long as you got every rep last time.** Training a lift three times a week, 5 lb a session is 15 lb a week. When those jumps start to fail, slow down: make the jumps smaller, or add weight once a week instead of every session.
+
+### Example: four weeks of 5 lb jumps on a 135 lb squat
+
+You squat 135 lb for 3 sets of 5, one 45 on each side of a 45 lb bar, three times a week. Each session you get all 15 reps, so the next session adds 5 lb:
+
+| Week | Session 1 | Session 2 | Session 3 |
+|---|---|---|---|
+| 1 | 135 lb | 140 lb | 145 lb |
+| 2 | 150 lb | 155 lb | 160 lb |
+| 3 | 165 lb | 170 lb | 175 lb |
+| 4 | 180 lb | 185 lb | 190 lb |
+
+That is 15 lb a week and 55 lb in twelve sessions. The first jump is one 2.5 lb plate on each side: 140 lb is a 45 and a 2.5. By week 4, 190 lb is a 45, a 25 and a 2.5 on each side. Plates go on both ends, so a 5 lb jump is a 2.5 on each side, never a 5.
+
+### Typical jumps per lift, in lb and kg
+
+These are common starting points in beginner programs, not fixed rules:
+
+| Lift | Pounds | Kilos |
+|---|---|---|
+| Squat | 5 to 10 lb | 2.5 to 5 kg |
+| Deadlift | 5 to 10 lb | 2.5 to 5 kg |
+| Bench press | 5 lb | 2.5 kg |
+| Overhead press | 5 lb or less | 2.5 kg or less |
+
+The lower body moves more weight, so it can take bigger jumps for longer. The two columns are not exact twins: 2.5 kg is 5.51 lb and 5 kg is 11.02 lb, while 5 lb is 2.27 kg and 10 lb is 4.54 kg. So in a kilo gym the smallest standard jump, a 1.25 kg plate on each side, is slightly bigger than the smallest jump in a pound gym.
+
+### Every session, every week or every cycle?
+
+How often the weight goes up changes more than the size of each jump. A common pattern as a lift matures:
+
+- **Every session.** In the first months, most lifters can add weight each time they train a lift. Three squat sessions a week at 5 lb each is 15 lb a week.
+- **Every week.** When session-to-session jumps start to fail, add the weight once a week and repeat it in the other sessions: 5 lb a week instead of 15.
+- **Every cycle.** Later, programs add weight once per block of several weeks. 5/3/1 adds 5 lb (2.5 kg) to the training max for the bench and press and 10 lb (5 kg) for the squat and deadlift after each cycle; see [the 5/3/1 training max](https://loadpr.com/guide/531-training-max/).
+
+No rule can tell you in advance when to move from one step to the next. Your log can: when the same jump fails more than once, it is time.
+
+### Double progression: add reps, then weight
+
+Double progression means you keep the weight until you reach the top of a rep range, then add weight and start again at the bottom. With a range of 8 to 12 reps on the bench press:
+
+- Bench 135 lb for 3 sets of 8. Next session, aim for 9 on each set, then 10, and so on.
+- When you get **3 sets of 12** at 135 lb, add 5 lb.
+- Start 140 lb at 3 sets of 8 and build the reps again.
+
+The step looks backwards on paper but is not: 135 lb for 12 is an estimated 189 lb max by the Epley formula, and 140 lb for 8 is 177.33 lb. The heavier weight starts easier, which leaves room to add reps for several sessions before the next jump. It needs no extra plates, so it suits lifts where the smallest jump your gym allows is too big.
+
+### What to do when you stall
+
+A missed rep once is a bad day; missing the same weight twice is a stall. Say you missed reps at 185 lb for 3 sets of 5 (a 45 and a 25 on each side) in two sessions in a row. Three common fixes, mildest first:
+
+- **Repeat the weight.** Stay at 185 lb until you get all 15 reps, then move on.
+- **Halve the jump.** Instead of 190 lb, load 187.5 lb: a 45, a 25 and a 1.25 lb plate on each side. That needs plates smaller than 2.5 lb; see [fractional plates](https://loadpr.com/guide/fractional-plates/).
+- **Drop back and build again.** Take about 10% off: 185 × 90% = 166.5 lb, loaded as 165 lb (a 45, a 10 and a 5 on each side), then add weight from there. It is the same reset used to [lower a 5/3/1 training max](https://loadpr.com/guide/lower-531-training-max/).
+
+Check the plain causes too: short sleep, too little food and skipped sessions stall a lift as surely as a jump that is too big.
+
+### When to switch to smaller plates
+
+A jump that is easy on a squat can be large on a press, because the same 5 lb is a bigger share of a lighter bar. 5 lb is 5% of a 100 lb overhead press, and in kilos 2.5 kg is 6.25% of a 40 kg press. That is usually where 5 lb jumps fail first.
+
+Standard pound plates stop at 2.5 lb, so from 100 lb (a 25 and a 2.5 on each side) the next load is 105 lb; 102.5 lb can't be built without a pair of 1.25 lb plates. Switch to smaller jumps when the lift is light and the 5 lb jump has failed more than once. If your gym's smallest plate is a 5, the bar moves in 10 lb steps; [what to do when your gym has no 2.5 lb plates](https://loadpr.com/guide/gym-has-no-2-5-lb-plates/) covers that case.
+
+### The same in kilos: a 60 kg squat
+
+Start at 60 kg for 3 sets of 5, one 20 kg plate on each side of a 20 kg bar, and add 2.5 kg a session: 62.5 kg is a 20 and a 1.25 on each side. Three sessions a week is 7.5 kg a week, and twelve sessions take you to **87.5 kg**: a 25, a 5, a 2.5 and a 1.25 on each side. On the bench and press, 2.5 kg is a bigger share of the bar, so those lifts usually slow down first.
+
+### Common mistakes
+
+- **Adding weight after a missed rep.** The jump is earned by finishing every rep of every set at the current weight.
+- **Putting a 5 on each side for a 5 lb jump.** That adds 10 lb. A 5 lb jump is a 2.5 on each side.
+- **Taking squat-sized jumps on the press.** 10 lb on a 100 lb press is a far bigger step than 10 lb on a 300 lb deadlift.
+- **Not writing it down.** Without a log you can't tell a stall from a bad day; [how many reps beat your PR](https://loadpr.com/guide/reps-to-beat-your-pr/) shows how to tell when a set is real progress.
+- **Staying at a reset weight.** A drop is a new starting point; add weight again from the next session.
+
+Once you know the next weight, the [plate calculator](https://loadpr.com/plate-calculator/) shows the plates for it on each side.
+
+### Sources
+
+- [One-repetition maximum: estimation formulas (Wikipedia)](https://en.wikipedia.org/wiki/One-repetition_maximum)
+
+### FAQ
+
+**How much weight should I add each week?**
+Beginners commonly add 5 lb (2.5 kg) every session on the bench and press and 5 to 10 lb (2.5 to 5 kg) on the squat and deadlift. Three sessions a week at 5 lb is 15 lb a week.
+
+**Should I add 5 or 10 lb to the bar?**
+5 lb on the bench press and overhead press; 5 or 10 lb on the squat and deadlift while every rep still goes up. A 5 lb jump is one 2.5 lb plate on each side.
+
+**What is double progression in lifting?**
+Keep the weight until you hit the top of a rep range, then add weight and drop to the bottom. At 135 lb for 3 sets of 8 to 12, reach 3 sets of 12, then move to 140 lb for 3 sets of 8.
+
+**When should you increase the weight you lift?**
+When you complete every rep of every set at the current weight. If you miss the same weight twice, repeat it, halve the jump or take about 10% off and build back: 185 lb becomes 165 lb.
+
+**How much weight should I add in kg?**
+2.5 kg a session on the bench and press, 2.5 to 5 kg on the squat and deadlift. A 2.5 kg jump is a 1.25 kg plate on each side; from 60 kg, twelve sessions reach 87.5 kg.
 
 # Guides
 
