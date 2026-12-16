@@ -1322,7 +1322,7 @@ The percentages are of the training max, not your 1RM. From a 455 lb max the wee
 
 URL: https://loadpr.com/guide/lower-531-training-max/
 
-Updated 2026-12-02
+Updated 2026-12-16
 
 **Short answer: lower your 5/3/1 training max when you miss the minimum reps on a plus set (5 in week 1, 3 in week 2, 1 in week 3) or when you come back from a break, and the usual reset is 10%: multiply the training max by 0.9.** A 225 lb bench training max becomes 202.5 lb, and from there you add 5 lb per cycle as before.
 
@@ -1340,7 +1340,7 @@ Before the reset, the same week 1 set was 191.25 lb, loaded as 190 lb. Starting 
 
 Every plus set has a minimum: 5 reps at 85% in week 1, 3 reps at 90% in week 2 and 1 rep at 95% in week 3. As long as you hit it, the training max still fits and you keep adding weight. When you miss it, the training max has outrun your strength, and adding another 5 or 10 lb only makes the next cycle harder. The common fix is to take 10% off that lift's training max and build back up.
 
-Reset only the lift that stalled. If your bench missed its reps but your squat and deadlift hit theirs, the squat and deadlift keep their normal increases.
+Reset only the lift that stalled. If your bench missed its reps but your squat and deadlift hit theirs, the squat and deadlift keep their normal increases. Coming to 5/3/1 from a linear program? [Stalled on 5x5](https://loadpr.com/guide/stalled-on-5x5/) shows how to set the first training max from your 5×5 weights.
 
 ### 5/3/1 after a break
 
@@ -2061,7 +2061,7 @@ Either way works if you keep the same rule. Warm-ups of 90 lb × 5, 135 lb × 5,
 
 URL: https://loadpr.com/guide/weight-to-drop-after-a-break/
 
-Updated 2026-12-02
+Updated 2026-12-16
 
 **Short answer: a common rule of thumb is to drop about 10% after 1 to 2 weeks off and about 20% after 3 to 4 weeks, then add weight back every session.** A 225 lb squat becomes 202.5 lb after two weeks away, which is 200 lb on the bar. After a week or less, most lifters simply repeat their last weights. These are starting points, not measurements: your first session back tells you whether to go up or down.
 
@@ -2111,7 +2111,7 @@ After two months or more, 70% is 157.5 lb, loaded as 155 lb: a 45 and a 10 on ea
 
 ### Restarting a linear program or 5/3/1
 
-Programs that add weight every session, such as 5×5 routines, already have the tool you need: the regular increase. Drop the weight by the rule above and let the program's own 5 lb (2.5 kg) jumps carry you back. There is nothing extra to plan.
+Programs that add weight every session, such as 5×5 routines, already have the tool you need: the regular increase. Drop the weight by the rule above and let the program's own 5 lb (2.5 kg) jumps carry you back. There is nothing extra to plan. If the weight stops going up even without a break, see [what to do when you stall on 5x5](https://loadpr.com/guide/stalled-on-5x5/).
 
 Percentage programs work from a max instead of a working weight, so the reset goes on that number. In 5/3/1 it goes on the training max: a 225 lb training max cut by 10% becomes 202.5 lb, and every set of the next cycle is taken from it. [When to lower your 5/3/1 training max](https://loadpr.com/guide/lower-531-training-max/) covers that case, including how to pick the number from your first set back.
 
@@ -2530,6 +2530,98 @@ When you complete every rep of every set at the current weight. If you miss the 
 
 **How much weight should I add in kg?**
 2.5 kg a session on the bench and press, 2.5 to 5 kg on the squat and deadlift. A 2.5 kg jump is a 1.25 kg plate on each side; from 60 kg, twelve sessions reach 87.5 kg.
+
+---
+
+## Stalled on 5x5: what should you do next?
+
+URL: https://loadpr.com/guide/stalled-on-5x5/
+
+Updated 2026-12-16
+
+**Short answer: when you stall on 5×5, repeat the weight first; if you miss it three sessions in a row, deload about 10% and build back up, and after a second reset on the same lift, move to a program that adds weight less often, such as 5/3/1.** A stalled 225 lb squat deloads to 202.5 lb, loaded as 200 lb. To switch to 5/3/1 instead, estimate a max from your last full 5×5 weight and take 90%: 225 lb for 5 gives a 236.25 lb training max.
+
+### Example: deloading a stalled 225 lb squat
+
+You squat 5 sets of 5 at 225 lb, two 45s on each side of a 45 lb bar, and miss reps three sessions running. Reset it in three steps:
+
+- Take 10% off: 225 × 90% = **202.5 lb**.
+- Round to a load you can build. 202.5 lb sits between 200 and 205 lb; after a stall the lower one is the sensible pick: **200 lb**, a 45, a 25, a 5 and a 2.5 on each side.
+- Add 5 lb a session as before: 205, 210, 215, 220, then 225 lb in the sixth session, and 230 lb after that.
+
+Every session on the way back is a weight you have already done for 5×5, so you meet 225 lb again with five sessions of practice behind you instead of a fourth failed attempt.
+
+### A stall or a bad day?
+
+One missed rep is a bad day. Missing the same weight session after session is a stall. Many 5×5 programs give a weight three tries before they deload: repeat it while you get closer to all 25 reps, and deload only when the third try fails too. Before you blame the program, check the plain causes: short sleep, too little food and missed sessions stall a lift as surely as a jump that is too big.
+
+Deload only the lift that stalled. If your squat missed reps but your bench and deadlift still went up, those keep their normal jumps.
+
+### What next after the second deload
+
+A deload buys a few more weeks of jumps. When the same lift stalls near the same weight again, adding weight every session has run its course for that lift. Common next steps, mildest first:
+
+- **Fewer sets.** Drop from 5 sets of 5 to 3 sets of 5 and keep adding weight each session while it works.
+- **Smaller or slower jumps.** Add weight once a week instead of every session, or use smaller plates on the press and bench; see [how much weight to add each week](https://loadpr.com/guide/how-much-weight-to-add/) and [fractional plates](https://loadpr.com/guide/fractional-plates/).
+- **A program that adds weight once a cycle.** 5/3/1 adds 10 lb (5 kg) to the squat and deadlift training max and 5 lb (2.5 kg) to the bench and press after each four-week cycle.
+
+### Switching from 5×5 to 5/3/1: your training max
+
+5/3/1 takes every set from a training max, 90% of your 1RM in the original program. You don't need to test a max after 5×5. Use the last weight you completed for all 5 sets of 5, not the weight you failed, estimate a 1RM from it with the Epley formula, then take 90%:
+
+| Lift | Last full 5×5 | Estimated 1RM | Training max (90%) |
+|---|---|---|---|
+| Overhead press | 95 lb | 110.83 lb | 99.75 lb |
+| Bench press | 135 lb | 157.5 lb | 141.75 lb |
+| Squat | 225 lb | 262.5 lb | 236.25 lb |
+| Deadlift (top set of 5) | 275 lb | 320.83 lb | 288.75 lb |
+
+A 5×5 weight is rarely an all-out set of 5, so the estimate tends to sit below your real max. For a training max that is fine: 5/3/1 wants a number you can beat. [The 5/3/1 training max](https://loadpr.com/guide/531-training-max/) explains the 90% and 85% versions, and the [1RM calculator](https://loadpr.com/1rm-calculator/) gives the estimate for any set.
+
+### Your first 5/3/1 cycle from a 225 lb squat
+
+From the 236.25 lb training max, rounded to pound plates on a 45 lb bar:
+
+| Week | Set 1 | Set 2 | Set 3 |
+|---|---|---|---|
+| 1 (5s) | 65% × 5: 155 lb | 75% × 5: 175 lb | 85% × 5+: 200 lb |
+| 2 (3s) | 70% × 3: 165 lb | 80% × 3: 190 lb | 90% × 3+: 215 lb |
+| 3 (5/3/1) | 75% × 5: 175 lb | 85% × 3: 200 lb | 95% × 1+: 225 lb |
+| 4 (deload) | 40% × 5: 95 lb | 50% × 5: 120 lb | 60% × 5: 140 lb |
+
+The heaviest set of the cycle, week 3's 95% single, is 224.44 lb exact and 225 lb on the bar: your old 5×5 weight, as a plus set where every rep past the first counts. After the cycle the squat training max goes up 10 lb, to 246.25 lb. The [5/3/1 calculator](https://loadpr.com/531-calculator/) builds the same four weeks for any lift, with the plates for every set.
+
+### The same in kilos: a 100 kg squat
+
+Stalled at 100 kg for 5×5? The deload is 100 × 90% = **90 kg**, a 25 and a 10 on each side of a 20 kg bar, then 2.5 kg a session back up. To switch to 5/3/1 instead, 100 kg for 5 estimates 116.67 kg, and 90% of that is a **105 kg** training max. Week 1's 85% plus set is 89.25 kg, loaded as 90 kg, and week 3's 95% single is 99.75 kg, loaded as 100 kg. After the cycle the training max goes up 5 kg, to 110 kg.
+
+### Common mistakes
+
+- **Deloading after one bad session.** Repeat the weight first; one miss is not a stall.
+- **Setting the training max from the failed weight.** Use the last weight you finished for all 25 reps.
+- **Deloading every lift.** Only the lift that stalled goes down.
+- **Staying at the deload weight.** 200 lb is a new starting point; add 5 lb from the next session.
+- **Taking 5/3/1 percentages from the 1RM.** They come from the training max: 85% of 236.25 lb is 200.81 lb, loaded as 200 lb.
+- **Loading the exact number.** 202.5 lb can't be built with standard plates; 200 lb can. See [why you can't load an exact weight](https://loadpr.com/guide/cant-load-exact-weight/).
+
+### Sources
+
+- [One-repetition maximum: estimation formulas (Wikipedia)](https://en.wikipedia.org/wiki/One-repetition_maximum)
+- [Jim Wendler, “5/3/1 for a Beginner” (JimWendler.com)](https://www.jimwendler.com/blogs/jimwendler-com/101065094-5-3-1-for-a-beginner)
+
+### FAQ
+
+**What should I do when I stall on 5x5?**
+Repeat the weight. If you miss it three sessions in a row, deload about 10% and build back up: a 225 lb squat becomes 202.5 lb, loaded as 200 lb, then 5 lb more each session.
+
+**How much do you deload on 5x5?**
+About 10% of the stalled weight, rounded to a load you can build: 225 lb becomes 200 lb, and 100 kg becomes 90 kg.
+
+**What do you run after a 5x5 program stops working?**
+Something that adds weight less often: fewer sets, weekly jumps, or 5/3/1, which adds 10 lb (5 kg) to the squat and deadlift training max and 5 lb (2.5 kg) to the bench and press each cycle.
+
+**How do I convert my 5x5 weights to a 5/3/1 training max?**
+Estimate a 1RM from your last full 5×5 weight, then take 90%. 225 lb for 5 is about 262.5 lb by Epley, so the training max is 236.25 lb and week 1's top set is 200 lb.
 
 # Guides
 

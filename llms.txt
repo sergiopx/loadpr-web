@@ -35,6 +35,7 @@ The complete English text of every tool, guide and app feature page, with tables
 - **What plates should you buy for a home gym?** Buy plates in pairs, and for a 45 lb bar start with one pair of 45s, one pair of 25s, two pairs of 10s, one pair of 5s and one pair of 2.5s. Those 12 plates load every total from the empty bar to 240 lb in 5 lb steps, with no gaps.
 - **How do you load plates for every set without stripping the bar?** Pick warm-up weights that are the first plates of your work set, loaded heaviest first, so every set only adds plates. For a 315 lb work set \(three 45s on each side of a 45 lb bar\), warm up with the empty bar, then 135 lb \(one 45\), 225 lb \(two 45s\) and 315 lb: three plate moves on each side for the whole session.
 - **How much weight should you add each week?** A common rule for beginners is to add weight every session, 5 lb \(2.5 kg\) on the bench press and overhead press and 5 to 10 lb \(2.5 to 5 kg\) on the squat and deadlift, as long as you got every rep last time. Training a lift three times a week, 5 lb a session is 15 lb a week.
+- **Stalled on 5x5: what should you do next?** When you stall on 5×5, repeat the weight first; if you miss it three sessions in a row, deload about 10% and build back up, and after a second reset on the same lift, move to a program that adds weight less often, such as 5/3/1. A stalled 225 lb squat deloads to 202.5 lb, loaded as 200 lb.
 
 ## English (en)
 
@@ -99,6 +100,7 @@ The complete English text of every tool, guide and app feature page, with tables
 - [What Plates to Buy for a Home Gym: Starter Sets](https://loadpr.com/guide/what-plates-to-buy-home-gym/): Buy plates in pairs. In lb, 45s, 25s, two pairs of 10s, 5s and 2.5s load every 5 lb step up to 240 lb. In kg, one pair of each size covers up to 97.5 kg.
 - [Load Plates for Every Set Without Stripping the Bar](https://loadpr.com/guide/load-plates-without-stripping/): Build warm-ups from the work set's own plates, heaviest first. Before 315 lb: 135, 225, 315 is 3 plate moves per side, not 19 for a % ramp.
 - [How Much Weight to Add Each Week When Lifting](https://loadpr.com/guide/how-much-weight-to-add/): Add 5 lb \(2.5 kg\) a session to bench and press, 5 to 10 lb \(2.5 to 5 kg\) to squat and deadlift. When to slow down and what to do when you stall.
+- [Stalled on 5x5? What Next: Deload or 5/3/1](https://loadpr.com/guide/stalled-on-5x5/): Repeat the weight, then deload 10% after three failed sessions: 225 lb becomes 200 lb. Or move to 5/3/1: 225 lb × 5 sets a 236.25 lb training max.
 - [Gym Has No 2.5 lb Plates? What You Can Load](https://loadpr.com/guide/gym-has-no-2-5-lb-plates/): No 2.5 lb plates means the bar moves in 10 lb steps: 135, 145, 155. What you can load, how to keep progressing, and which plates to buy.
 
 ### Plate charts by weight
