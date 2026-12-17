@@ -354,7 +354,7 @@ The same steps work for any count: 1 plate is 45 + 2 × 45 = 135 lb, and 2 plate
 
 ### Plates on each side in pounds
 
-A 45 lb Olympic bar with 45 lb plates. Each total links to the plate breakdown for that weight:
+A 45 lb Olympic bar with 45 lb plates:
 
 | Plates per side | Total (lb) | Plates on the bar |
 |---|---|---|
