@@ -38,6 +38,14 @@ Enter weight and reps to estimate your one-rep max and see your training percent
 
 There is no perfect formula. **Epley** and **Brzycki** are the most widely used and agree closely at low reps. Above 8–10 reps every estimate loses accuracy: treat it as a reference, not a hard truth.
 
+### Estimating from an AMRAP set
+
+An AMRAP set (as many reps as possible) is exactly the weight and reps this calculator takes, and so is a 5/3/1 plus set. 225 lb for 8 reps estimates 285 lb by Epley and 279.31 lb by Brzycki. For an estimate you can trust:
+
+- **Count only full reps you finished on your own.** A rep the spotter helped with is not a rep.
+- **Stop at the last good rep.** Reps with your form breaking down make a bigger number you can't repeat next time.
+- **Keep the set under about 12 reps.** Longer sets test endurance more than strength.
+
 ---
 
 ## Warmup set calculator
@@ -62,6 +70,29 @@ Convert between kilograms and pounds instantly. Perfect for reading a program wr
 
 1 kg = 2.2046 lb and 1 lb = 0.4536 kg. A 20 kg plate is 44.09 lb, not 45 lb, which is why a bar loaded in kilos never matches one loaded in pounds exactly.
 
+### Plates in both units
+
+| Kg plate | Pounds |
+|---|---|
+| 25 kg | 55.12 lb |
+| 20 kg | 44.09 lb |
+| 15 kg | 33.07 lb |
+| 10 kg | 22.05 lb |
+| 5 kg | 11.02 lb |
+| 2.5 kg | 5.51 lb |
+| 1.25 kg | 2.76 lb |
+
+| Lb plate | Kilos |
+|---|---|
+| 45 lb | 20.41 kg |
+| 35 lb | 15.88 kg |
+| 25 lb | 11.34 kg |
+| 10 lb | 4.54 kg |
+| 5 lb | 2.27 kg |
+| 2.5 lb | 1.13 kg |
+
+A 45 lb plate (20.41 kg) is a bit heavier than a 20 kg plate, and the 1.25 kg plate, the smallest standard kilo plate, is slightly heavier than a 2.5 lb plate.
+
 ---
 
 ## 1RM percentage calculator
@@ -73,6 +104,22 @@ Enter your one-rep max to see every training percentage, plus the nearest weight
 ### Why round to a loadable weight
 
 Percentages rarely land on a weight you can load. 95% of a 140 kg max is 133 kg, but with 1.25 kg as the smallest plate the bar moves in 2.5 kg steps, so the closest load is **132.5 kg**. In pounds the step is 5 lb with 2.5 lb plates.
+
+### How to work out a percentage of your max
+
+Write the percentage as a decimal, multiply, then round to a weight your plates can make. 80% of a 315 lb max is 315 × 0.80 = 252 lb. On a 45 lb bar with pound plates that sits between 250 lb (two 45s, a 10 and a 2.5 on each side) and 255 lb (two 45s, a 10 and a 5), and 250 lb is closer. In kilos the same 80% of a 120 kg max is 96 kg, loaded as 95 kg.
+
+### Common maxes at 70, 80, 85 and 90%
+
+| Max | 70% | 80% | 85% | 90% |
+|---|---|---|---|---|
+| 225 lb | 160 lb | 180 lb | 190 lb | 205 lb |
+| 315 lb | 220 lb | 250 lb | 270 lb | 285 lb |
+| 405 lb | 285 lb | 325 lb | 345 lb | 365 lb |
+| 100 kg | 70 kg | 80 kg | 85 kg | 90 kg |
+| 120 kg | 85 kg | 95 kg | 102.5 kg | 107.5 kg |
+
+Each load is rounded to the nearest weight with standard plates on a 45 lb or 20 kg bar. 70% and 90% of 225 lb, 157.5 and 202.5 lb, fall exactly halfway between two loads; the table rounds them up, and on a heavy set you may prefer the lighter one.
 
 ### Choosing a range
 
@@ -88,11 +135,21 @@ Walked up to a loaded bar? Add the plates you see on one side and get the total,
 
 ### Count one side, double it
 
-A barbell is loaded the same on both ends, so you only need to count one side. The total is the bar, plus both collars, plus twice the plates on one side: 20 kg + 2 × (20 + 10) = **80 kg**.
+A barbell is loaded the same on both ends, so you only need to count one side. With a 45, a 25 and a 5 on each side of a 45 lb bar:
+
+- Plates on one side: 45 + 25 + 5 = 75 lb.
+- Both sides: 2 × 75 = 150 lb.
+- Add the bar: 150 + 45 = **195 lb**.
+
+In kilos it works the same: 20 kg + 2 × (20 + 10) = **80 kg**. Read each side from the inside out: the biggest plate sits closest to the middle of the bar and the small ones on the outside. On calibrated kilo plates the color gives the weight; see [Olympic plate colors](https://loadpr.com/guide/olympic-plate-colors/).
+
+### When the two sides don't match
+
+Don't double one side. Add both sides separately, then the bar, and fix the load before you lift: an uneven bar tips toward the heavy end.
 
 ### Kilo plates in a pound gym
 
-A 20 kg plate is 44.09 lb, so a bar loaded in kilos almost never reads as a round number in pounds. The total is shown in both units so you can compare it with your program.
+A 20 kg plate is 44.09 lb, so a bar loaded in kilos almost never reads as a round number in pounds. Convert every plate to one unit before you add: a 45 lb bar with one 20 kg plate on each side is 45 + 2 × 44.09 = **133.18 lb**, not 135 lb, or 20.41 + 2 × 20 = 60.41 kg. The total above is shown in both units so you can compare it with your program; [how much a plate weighs](https://loadpr.com/guide/how-much-does-a-plate-weigh/) lists every plate in both units.
 
 ---
 
@@ -126,9 +183,15 @@ Enter your one-rep max. We take the training max, lay out the three weeks and th
 
 Add 5 lb (2.5 kg) to the training max for the bench press and overhead press, and 10 lb (5 kg) for the squat and deadlift, then run the next cycle. The calculator shows the next training max for the lift you pick.
 
-### Supplemental work
+### Warm-up sets
 
-First Set Last repeats the first working set of the week for 5 sets of 5. Boring But Big adds 5 sets of 10 at 50% of the training max. Neither runs in the deload week.
+Weeks 1 to 3 start with three warm-ups taken from the training max, not the 1RM: 40% × 5, 50% × 5 and 60% × 3. From a 405 lb deadlift max (a 364.5 lb training max) that is 145, 180 and 220 lb. The deload week has no separate warm-up: its three sets already are 40%, 50% and 60%, for 5 reps each.
+
+### Supplemental work and Joker sets
+
+**First Set Last** repeats the first working set of the week after the main sets: 65% of the training max in week 1, 70% in week 2 and 75% in week 3, so 235, 255 and 275 lb from a 364.5 lb training max. The calculator does 5 sets of 5; some versions of the program change the sets and reps, never the weight. **Boring But Big** is 5 sets of 10 at 50% of the training max: 182.25 lb, loaded as 180 lb. Some versions raise it to 60% and then 70% over the next cycles (220 and 255 lb on the bar). Like everything else here it comes from the training max: 50% of the 405 lb max would be 202.5 lb. Neither runs in the deload week.
+
+**Joker sets** are optional heavier sets after the top set, only on days when it moved fast: jumps of about 5 to 10% of the training max, for the same reps as the top set, stopping as soon as the bar slows. After week 3's 95% single of 345 lb, Jokers at 100% and 105% of the 364.5 lb training max are 365 and 385 lb. They never change the training max, which still goes up by the normal amount after the cycle. The order of a day: warm-ups, main sets, Joker sets, then FSL or BBB.
 
 # Guides
 
@@ -138,7 +201,7 @@ URL: https://loadpr.com/guide/olympic-plate-colors/
 
 Updated 2026-11-30
 
-Competition plates follow the color code of the International Weightlifting Federation (IWF). Knowing the colors lets you read the load on a bar without walking over to check the numbers. Turning the plates you see into a total is covered in [how to count the weight on a barbell](https://loadpr.com/guide/count-weight-on-a-barbell/).
+Competition plates follow the color code of the International Weightlifting Federation (IWF). Knowing the colors lets you read the load on a bar without walking over to check the numbers. To turn the plates you see into a total, use [what's on the bar](https://loadpr.com/whats-on-the-bar/).
 
 ### Main plates
 
@@ -150,7 +213,7 @@ Competition plates follow the color code of the International Weightlifting Fede
 
 ### Change plates
 
-The small plates (2.5 / 2 / 1.5 / 1 / 0.5 kg) repeat the same color sequence at a smaller size and are used to adjust the load in fine increments during competition. In a regular gym your smallest plate sets the smallest jump, which is [why you can't load an exact weight on a barbell](https://loadpr.com/guide/cant-load-exact-weight/) without change plates. In a pound gym whose smallest plate is a 5, every jump is 10 lb (see [what to do when your gym has no 2.5 lb plates](https://loadpr.com/guide/gym-has-no-2-5-lb-plates/)).
+The small plates (2.5 / 2 / 1.5 / 1 / 0.5 kg) repeat the same color sequence at a smaller size and are used to adjust the load in fine increments during competition. In a regular gym your smallest plate sets the smallest jump, which is [why you can't load an exact weight on a barbell](https://loadpr.com/guide/cant-load-exact-weight/) without change plates. In a pound gym whose smallest plate is a 5, every jump is 10 lb (see [fractional plates and small jumps](https://loadpr.com/guide/fractional-plates/)).
 
 ### What about regular gyms?
 
@@ -241,99 +304,6 @@ It depends on the machine. Many are around 15–25 lb, and counterbalanced ones 
 
 ---
 
-## Kg ↔ lb equivalents for the gym
-
-URL: https://loadpr.com/guide/kg-to-lb-equivalents/
-
-Updated 2026-12-12
-
-**Short answer: 1 kg = 2.2046 lb, so 20 kg is 44.09 lb and a 1.25 kg plate is 2.76 lb.** To go from kilos to pounds multiply by 2.2046; for pounds to kilos multiply by 0.4536, so a 45 lb bar or plate is 20.41 kg. The tables below cover every standard plate and the loads lifters convert most often.
-
-### Example: 100 kg to pounds
-
-A pound is exactly 0.45359237 kg, so divide the kilos by 0.45359237, or multiply by about 2.2046: 100 kg = **220.46 lb**. The other way, multiply the pounds by 0.45359237: 225 lb = **102.06 kg**. Round only at the end. Rounding the factor to 2.2 already loses almost half a pound at 100 kg (220 lb instead of 220.46 lb).
-
-### Kg plates in pounds
-
-| Kg plate | Pounds |
-|---|---|
-| 25 kg | 55.12 lb |
-| 20 kg | 44.09 lb |
-| 15 kg | 33.07 lb |
-| 10 kg | 22.05 lb |
-| 5 kg | 11.02 lb |
-| 2.5 kg | 5.51 lb |
-| 1.25 kg | 2.76 lb |
-
-A 20 kg bar is also 44.09 lb, a little under the 45 lb bar of a pound gym. The 1.25 kg plate, the smallest standard kilo plate, is 2.76 lb, slightly more than a 2.5 lb plate.
-
-### Lb plates in kilos
-
-| Lb plate | Kilos |
-|---|---|
-| 45 lb | 20.41 kg |
-| 35 lb | 15.88 kg |
-| 25 lb | 11.34 kg |
-| 10 lb | 4.54 kg |
-| 5 lb | 2.27 kg |
-| 2.5 lb | 1.13 kg |
-
-So a 45 lb plate (20.41 kg) is a bit heavier than a 20 kg plate. See [how much a plate weighs](https://loadpr.com/guide/how-much-does-a-plate-weigh/) for plates side by side.
-
-### Common lifting loads: kg to lb
-
-| Kilos | Pounds |
-|---|---|
-| 60 kg | 132.28 lb |
-| 61 kg | 134.48 lb |
-| 100 kg | 220.46 lb |
-| 102 kg | 224.87 lb |
-| 140 kg | 308.65 lb |
-| 180 kg | 396.83 lb |
-| 220 kg | 485.02 lb |
-| 225 kg | 496.04 lb |
-| 315 kg | 694.46 lb |
-
-225 kg and 315 kg are big numbers in kilos: 496.04 lb and 694.46 lb. If you meant 225 lb or 315 lb, the next table has them.
-
-### Common lifting loads: lb to kg
-
-| Pounds | Kilos |
-|---|---|
-| 20 lb | 9.07 kg |
-| 45 lb | 20.41 kg |
-| 135 lb | 61.24 kg |
-| 225 lb | 102.06 kg |
-| 315 lb | 142.88 kg |
-| 405 lb | 183.7 kg |
-
-135, 225, 315 and 405 lb are one to four 45 lb plates on each side of a 45 lb bar. For any other number, the [kg ↔ lb converter](https://loadpr.com/kg-to-lb/) gives the exact value both ways.
-
-Remember: kg plates and lb plates don't line up, so a loaded bar is rarely a round number in both units. Use the converter for the exact value, then round to the [nearest loadable weight](https://loadpr.com/guide/cant-load-exact-weight/) for your plates.
-
-### Sources
-
-- [Pound (mass): 1 lb = 0.45359237 kg (Wikipedia)](https://en.wikipedia.org/wiki/Pound_(mass))
-
-### FAQ
-
-**How many pounds is 100 kg?**
-220.46 lb (100 kg divided by 0.45359237).
-
-**How many kilos is 225 lb?**
-102.06 kg (225 lb times 0.45359237).
-
-**How many pounds is 20 kg?**
-44.09 lb. That is the weight of a 20 kg plate or a 20 kg Olympic bar, a little under 45 lb.
-
-**What is 1.25 kg in pounds?**
-2.76 lb. The 1.25 kg plate is the smallest standard kilo plate, slightly heavier than a 2.5 lb plate.
-
-**How many pounds is 225 kg?**
-496.04 lb. If you meant 225 lb, that is 102.06 kg.
-
----
-
 ## How much is 1 to 6 plates on each side?
 
 URL: https://loadpr.com/guide/plates-on-each-side/
@@ -385,7 +355,7 @@ In a kilo gym "a plate" is usually the 20 kg plate on a 20 kg bar. If you are as
 
 | Plates per side | 20 kg plates, 20 kg bar | 45 lb plates, 45 lb bar, in kg |
 |---|---|---|
-| 1 | 60 kg | 61.24 kg |
+| 1 | 60 kg | 61.23 kg |
 | 2 | 100 kg | 102.06 kg |
 | 3 | 140 kg | 142.88 kg |
 | 4 | 180 kg | 183.7 kg |
@@ -452,7 +422,7 @@ The tables on this page are plain arithmetic, with as many 45s as the load needs
 
 URL: https://loadpr.com/guide/how-much-does-a-plate-weigh/
 
-Updated 2026-12-04
+Updated 2026-12-21
 
 **Short answer: the big plate in most gyms weighs 45 lb, which is 20.41 kg. In a kilo gym the matching plate is 20 kg, which is 44.09 lb.** When lifters say "a plate" they mean one of these. A plate weighs what is stamped on it, and the tables below give every common plate in both units.
 
@@ -491,6 +461,19 @@ A 25 lb plate is 11.34 kg and a 10 lb plate is 4.54 kg, so pound plates never la
 | 1.25 kg | 2.76 |
 
 The 25 kg plate (55.12 lb) is heavier than a 45 lb plate, which surprises lifters who move from a pound gym to a kilo gym. On competition plates the colors tell them apart: 25 kg is red and 20 kg is blue (see [Olympic plate colors](https://loadpr.com/guide/olympic-plate-colors/)).
+
+### Kilo plates on a 45 lb bar
+
+In a pound gym with kilo bumpers the bar is still 45 lb (20.41 kg), and each 20 kg plate is 44.09 lb, so the gap grows with every pair:
+
+| Per side | With 20 kg plates | With 45 lb plates |
+|---|---|---|
+| 1 plate | 133.18 lb (60.41 kg) | 135 lb |
+| 2 plates | 221.37 lb (100.41 kg) | 225 lb |
+| 3 plates | 309.55 lb (140.41 kg) | 315 lb |
+| 4 plates | 397.74 lb (180.41 kg) | 405 lb |
+
+No mix of kilo plates makes exactly 225 lb (102.06 kg) on that bar. The nearest loads are 100.41 kg (221.37 lb), a 25 and a 15 on each side, and 102.91 kg (226.88 lb), with a 1.25 added on each side. Log the total you loaded, not the number in the program.
 
 ### A plate's weight vs the bar total
 
@@ -570,7 +553,7 @@ Olympic plates fit the bars in commercial gyms, so your numbers carry over, and 
 
 ### Olympic plates in kg and lb
 
-Olympic plates come in both units. Pound sets usually run 45, 35, 25, 10, 5 and 2.5 lb; kilo sets 25, 20, 15, 10, 5, 2.5 and 1.25 kg. Without the 2.5s the bar moves in 10 lb steps (see [what you can load when your gym has no 2.5 lb plates](https://loadpr.com/guide/gym-has-no-2-5-lb-plates/)). A 45 lb plate is 20.41 kg and a 20 kg plate is 44.09 lb, so the two are close but not the same; [how much a plate weighs](https://loadpr.com/guide/how-much-does-a-plate-weigh/) lists every plate in both units. On competition plates the color shows the weight ([Olympic plate colors](https://loadpr.com/guide/olympic-plate-colors/)).
+Olympic plates come in both units. Pound sets usually run 45, 35, 25, 10, 5 and 2.5 lb; kilo sets 25, 20, 15, 10, 5, 2.5 and 1.25 kg. Without the 2.5s the bar moves in 10 lb steps (see [fractional plates and small jumps](https://loadpr.com/guide/fractional-plates/)). A 45 lb plate is 20.41 kg and a 20 kg plate is 44.09 lb, so the two are close but not the same; [how much a plate weighs](https://loadpr.com/guide/how-much-does-a-plate-weigh/) lists every plate in both units. On competition plates the color shows the weight ([Olympic plate colors](https://loadpr.com/guide/olympic-plate-colors/)).
 
 ### Common mistakes
 
@@ -744,7 +727,7 @@ Percentages let one plan fit every lifter. A program that says 80% gives a 140 k
 | 70% | 98 kg | 97.5 kg |
 | 60% | 84 kg | 85 kg |
 
-The exact number is rarely loadable, so you round to the nearest weight your plates can make. The [1RM percentage calculator](https://loadpr.com/1rm-percentage-calculator/) does that for the whole table. To do it by hand, see [how to calculate a percentage of your max](https://loadpr.com/guide/percentage-of-max/).
+The exact number is rarely loadable, so you round to the nearest weight your plates can make. The [1RM percentage calculator](https://loadpr.com/1rm-percentage-calculator/) does that for the whole table. To do it by hand, see [the 1RM percentage calculator](https://loadpr.com/1rm-percentage-calculator/), which shows the steps.
 
 ### Every lift has its own 1RM
 
@@ -981,7 +964,7 @@ The chart stops at 12 reps because past that point the formulas disagree more an
 
 ### How to read the chart
 
-Find the number of reps you plan to do, read the percentage across, and multiply it by your 1RM. Then round to a weight your plates can make; [calculating a percentage of your max](https://loadpr.com/guide/percentage-of-max/) shows both steps with the plates. The chart describes a set taken to the last rep you can manage. If your program wants reps left in the tank, use a lower percentage than the chart shows for that rep count. 5/3/1's [Boring But Big percentages](https://loadpr.com/531-calculator/boring-but-big-percentages/) are an example: sets of 10 at 50% of the training max, which is 45% of a 1RM when the training max is 90% of it, far below the 75% the chart gives for 10 reps.
+Find the number of reps you plan to do, read the percentage across, and multiply it by your 1RM. Then round to a weight your plates can make; the [1RM percentage calculator](https://loadpr.com/1rm-percentage-calculator/) does both steps. The chart describes a set taken to the last rep you can manage. If your program wants reps left in the tank, use a lower percentage than the chart shows for that rep count. 5/3/1's [Boring But Big sets](https://loadpr.com/531-calculator/) are an example: sets of 10 at 50% of the training max, which is 45% of a 1RM when the training max is 90% of it, far below the 75% the chart gives for 10 reps.
 
 The chart is a 1RM formula run backwards. The guide [how 1RM is calculated](https://loadpr.com/guide/how-to-calculate-1rm/) shows the formulas themselves.
 
@@ -1126,7 +1109,7 @@ For the bench press, yes, or safety arms set just below your chest. Even the 90%
 
 URL: https://loadpr.com/guide/warm-up-sets/
 
-Updated 2026-12-11
+Updated 2026-12-21
 
 **Short answer: most lifters do 3 to 5 warm-up sets before a heavy squat, bench press or deadlift, and more as the work set gets heavier.** A simple ramp is four sets: 40% of your work set for 5 reps, 60% for 5, 75% for 3 and 85% for 2. Before 315 lb that is 125, 190, 235 and 270 lb. Before 140 kg it is 55, 85, 105 and 120 kg.
 
@@ -1174,15 +1157,28 @@ The right number of warm-up sets follows the work weight. For a light work set, 
 
 For a heavy work set the gap at the top grows. From 85% to the work set is 45 lb (270 to 315 lb) or 20 kg (120 to 140 kg). That is fine for a set of several reps. Before a heavy single or a max attempt, add singles above 85%; [how to test your 1RM safely](https://loadpr.com/guide/how-to-test-your-1rm/) lays them out.
 
+### Plate-friendly warm-ups: build them from the work set's plates
+
+A percentage ramp is easy to plan but slow to load, because its plates don't build on each other: the ramp to 315 lb above takes 19 plate moves on each side, a move being one plate on or off one side. Pick warm-ups that are the work set's own plates cut short, loaded heaviest first, and every set only adds a plate:
+
+| Set | Plates on each side | Change |
+|---|---|---|
+| 45 lb (empty bar) | none | none |
+| 135 lb | 45 | add a 45 |
+| 225 lb | 45, 45 | add a 45 |
+| 315 lb | 45, 45, 45 | add a 45 |
+
+That is 3 moves on each side. For a smaller jump, add a 25 on the outside for an extra set (185 or 275 lb) and take it off before the next 45. In kilos, a 140 kg work set (25, 25 and 10 on each side of a 20 kg bar) gives 70 kg, 120 kg and 140 kg: 3 moves on each side, against 15 for the percentage ramp above, which assumes the rack has 15 kg plates. It all depends on loading the heaviest plate first, nearest the middle, so the plates you change are the ones you can reach.
+
 ### Loading each warm-up set
 
-Every warm-up set is a new weight to load, which is where most of the plate math in a session happens. The [plate calculator](https://loadpr.com/plate-calculator/) shows the plates on each side for any of the weights above. The LoadPR app does not plan warm-up sets for you. You type a weight and it draws one side of the bar with the plates to put on, so you can enter each warm-up weight in turn. More in [plate loading](https://loadpr.com/features/plate-loading/). To spend less of your rest at the plate tree, see [how to load plates for every set without stripping the bar](https://loadpr.com/guide/load-plates-without-stripping/).
+Every warm-up set is a new weight to load, which is where most of the plate math in a session happens. The [plate calculator](https://loadpr.com/plate-calculator/) shows the plates on each side for any of the weights above. The LoadPR app does not plan warm-up sets for you. You type a weight and it draws one side of the bar with the plates to put on, so you can enter each warm-up weight in turn. More in [plate loading](https://loadpr.com/features/plate-loading/). To spend less of your rest at the plate tree, use the plate-friendly warm-ups above.
 
 ### Mistakes with warm-up sets
 
 - **Too many reps near the top.** Sets of 5 or more at 85% tire you before the set that matters.
 - **One big jump.** Going from the empty bar straight to the work set skips the practice at a heavy weight.
-- **Taking the percentages from your 1RM.** This ramp is a percentage of today's work set, not of your max. 5/3/1 has its own scheme: the [5/3/1 warm-up sets](https://loadpr.com/warmup-calculator/wendler-531-warm-up-sets/) are 40%, 50% and 60% of the training max.
+- **Taking the percentages from your 1RM.** This ramp is a percentage of today's work set, not of your max. 5/3/1 has its own scheme: 40%, 50% and 60% of the training max, listed by the [5/3/1 calculator](https://loadpr.com/531-calculator/).
 - **Loading the exact number.** 126 lb cannot be made with standard pound plates on a 45 lb bar; 125 lb can.
 - **The same warm-up for every lift.** A deadlift starts from a plate on each side, not from the empty bar.
 
@@ -1209,7 +1205,7 @@ Fewer as the bar gets heavier. This ramp uses 5, 5, 3 and 2 reps at 40%, 60%, 75
 
 URL: https://loadpr.com/guide/531-training-max/
 
-Updated 2026-12-14
+Updated 2026-12-21
 
 **Short answer: in 5/3/1 the training max (TM) is 90% of your 1RM, and every percentage in the program is taken from the training max, not from your max.** A 455 lb deadlift max gives a 409.5 lb training max, so the 85% set is 350 lb, not 386.75 lb. Later versions of Jim Wendler's program often set the training max at 85% of the 1RM instead.
 
@@ -1234,7 +1230,7 @@ The original program runs four weeks. The last set of weeks 1 to 3 is a plus set
 | 3 (5/3/1) | 75% × 5: 305 lb | 85% × 3: 350 lb | 95% × 1+: 390 lb |
 | 4 (deload) | 40% × 5: 165 lb | 50% × 5: 205 lb | 60% × 5: 245 lb |
 
-The heaviest set of the cycle, 95% in week 3, is 389.03 lb exact and 390 lb on the bar, still well under the 455 lb max. That is the point: the training max keeps every set submaximal so you can add weight cycle after cycle. In weeks 1 to 3 the main sets come after three [5/3/1 warm-up sets](https://loadpr.com/warmup-calculator/wendler-531-warm-up-sets/) at 40%, 50% and 60% of the training max. For any other max, the [5/3/1 calculator](https://loadpr.com/531-calculator/) builds all four weeks from your 1RM, with the plates for every set.
+The heaviest set of the cycle, 95% in week 3, is 389.03 lb exact and 390 lb on the bar, still well under the 455 lb max. That is the point: the training max keeps every set submaximal so you can add weight cycle after cycle. In weeks 1 to 3 the main sets come after three warm-up sets at 40%, 50% and 60% of the training max. For any other max, the [5/3/1 calculator](https://loadpr.com/531-calculator/) builds all four weeks from your 1RM, with the plates for every set.
 
 ### Training max at 90% or 85%?
 
@@ -1271,6 +1267,34 @@ After each cycle the original program adds 5 lb (2.5 kg) to the training max for
 | Cycle 1 | 409.5 lb | 348.08 lb, load 350 lb |
 | Cycle 2 (+10 lb) | 419.5 lb | 356.58 lb, load 355 lb |
 
+### When to lower it (missed minimum reps, after a break)
+
+Every plus set has a minimum: 5 reps in week 1, 3 in week 2 and 1 in week 3. When you miss it, the training max has outrun your strength, and the usual fix is to take 10% off that lift's training max and build back up. A 225 lb bench training max becomes 225 × 90% = **202.5 lb**: week 1's 85% set drops from 190 lb to 170 lb on the bar, and after the cycle you add the normal 5 lb. Reset only the lift that stalled; the others keep their normal increases.
+
+After a holiday, an illness or a few missed weeks you don't need to test a new max. Take the lower of two numbers: the old training max cut by 10%, or 90% of an Epley estimate from your first hard set back. 185 lb for 5 estimates 185 × (1 + 5 ÷ 30) = 215.83 lb, and 90% of that is 194.25 lb, below 202.5 lb, so restart from 194.25 lb. Outside 5/3/1, see [how much weight to drop after a break from lifting](https://loadpr.com/guide/weight-to-drop-after-a-break/).
+
+### Coming from 5x5
+
+You don't need to test a max after a 5×5 program. Take the last weight you completed for all 5 sets of 5, not the weight you failed, estimate a 1RM from it with the Epley formula, then take 90%:
+
+| Lift | Last full 5×5 | Estimated 1RM | Training max (90%) |
+|---|---|---|---|
+| Overhead press | 95 lb | 110.83 lb | 99.75 lb |
+| Bench press | 135 lb | 157.5 lb | 141.75 lb |
+| Squat | 225 lb | 262.5 lb | 236.25 lb |
+| Deadlift (top set of 5) | 275 lb | 320.83 lb | 288.75 lb |
+
+A 5×5 weight is rarely an all-out set of 5, so the estimate tends to sit below your real max, which suits a training max. The first cycle from the 236.25 lb squat training max, rounded to pound plates on a 45 lb bar:
+
+| Week | Set 1 | Set 2 | Set 3 |
+|---|---|---|---|
+| 1 (5s) | 65% × 5: 155 lb | 75% × 5: 175 lb | 85% × 5+: 200 lb |
+| 2 (3s) | 70% × 3: 165 lb | 80% × 3: 190 lb | 90% × 3+: 215 lb |
+| 3 (5/3/1) | 75% × 5: 175 lb | 85% × 3: 200 lb | 95% × 1+: 225 lb |
+| 4 (deload) | 40% × 5: 95 lb | 50% × 5: 120 lb | 60% × 5: 140 lb |
+
+Week 3's 95% single is your old 5×5 weight, 225 lb, as a plus set.
+
 ### The same in kilos: a 140 kg squat
 
 A 140 kg squat max gives a training max of 140 × 90% = **126 kg**. Rounded to kilo plates on a 20 kg bar:
@@ -1291,7 +1315,7 @@ LoadPR does not plan 5/3/1 cycles for you, but its percentage wheel works from a
 
 - **Taking percentages from the 1RM.** 85% of a 455 lb max is 386.75 lb; the program wants 85% of the 409.5 lb training max, 350 lb.
 - **Adding the cycle increase to the 1RM.** Add 5 or 10 lb to the training max itself.
-- **Setting the training max from an old or hopeful max.** A too-high training max makes the plus sets grind. Use a recent max or an estimate from a hard set, and if you already miss the minimum reps, [lower your 5/3/1 training max](https://loadpr.com/guide/lower-531-training-max/) by 10%.
+- **Setting the training max from an old or hopeful max.** A too-high training max makes the plus sets grind. Use a recent max or an estimate from a hard set, and if you already miss the minimum reps, lower it by 10% as described above.
 - **Loading the exact number.** 348.08 lb can't go on a bar; 350 lb can.
 - **Mixing units.** Keep the max, the training max and the sets in the same unit.
 
@@ -1315,79 +1339,6 @@ The percentages are of the training max, not your 1RM. From a 455 lb max the wee
 
 **How much do you add to the 5/3/1 training max each cycle?**
 5 lb (2.5 kg) for bench and press, 10 lb (5 kg) for squat and deadlift, added to the training max: 409.5 lb becomes 419.5 lb.
-
----
-
-## When should you lower your 5/3/1 training max?
-
-URL: https://loadpr.com/guide/lower-531-training-max/
-
-Updated 2026-12-16
-
-**Short answer: lower your 5/3/1 training max when you miss the minimum reps on a plus set (5 in week 1, 3 in week 2, 1 in week 3) or when you come back from a break, and the usual reset is 10%: multiply the training max by 0.9.** A 225 lb bench training max becomes 202.5 lb, and from there you add 5 lb per cycle as before.
-
-### Example: resetting a 225 lb bench training max
-
-Your bench training max is 225 lb. In week 3 the 95% set is 213.75 lb, loaded as 215 lb, and you can't get the single. Reset it in three steps:
-
-- Cut the training max by 10%: 225 × 90% = **202.5 lb**.
-- Build the next cycle from 202.5 lb. Week 1's 85% plus set is 172.13 lb, loaded as **170 lb**: a 45, a 10, a 5 and a 2.5 on each side of a 45 lb bar.
-- After the cycle, add the normal 5 lb: the training max becomes 207.5 lb.
-
-Before the reset, the same week 1 set was 191.25 lb, loaded as 190 lb. Starting lighter gives you room to beat the minimum reps again instead of grinding at your limit every week.
-
-### Missed reps on 5/3/1: when it is time to reset
-
-Every plus set has a minimum: 5 reps at 85% in week 1, 3 reps at 90% in week 2 and 1 rep at 95% in week 3. As long as you hit it, the training max still fits and you keep adding weight. When you miss it, the training max has outrun your strength, and adding another 5 or 10 lb only makes the next cycle harder. The common fix is to take 10% off that lift's training max and build back up.
-
-Reset only the lift that stalled. If your bench missed its reps but your squat and deadlift hit theirs, the squat and deadlift keep their normal increases. Coming to 5/3/1 from a linear program? [Stalled on 5x5](https://loadpr.com/guide/stalled-on-5x5/) shows how to set the first training max from your 5×5 weights.
-
-### 5/3/1 after a break
-
-After a holiday, an illness or a few missed weeks you don't need to test a new max. Two quick ways to pick a restart training max:
-
-- **Cut the old training max by 10%:** 225 × 90% = 202.5 lb.
-- **Estimate from your first hard set back:** say you bench 185 lb for 5. The Epley estimate is 185 × (1 + 5 ÷ 30) = 215.83 lb, and 90% of that is 194.25 lb.
-
-Start from the lower of the two, here 194.25 lb. If it turns out too light, the plus sets will show it: you'll beat the minimum reps easily and the training max climbs with every cycle anyway. The [1RM calculator](https://loadpr.com/1rm-calculator/) gives the estimate from any set. Outside 5/3/1, the same idea works on plain working weights: see [how much weight to drop after a break from lifting](https://loadpr.com/guide/weight-to-drop-after-a-break/).
-
-### Top sets before and after a 10% reset
-
-The plus set of each week from the old 225 lb training max and from the reset 202.5 lb one, rounded to pound plates on a 45 lb bar:
-
-| Plus set | TM 225 lb | TM 202.5 lb |
-|---|---|---|
-| Week 1, 85% × 5+ | 191.25 lb, load 190 lb | 172.13 lb, load 170 lb |
-| Week 2, 90% × 3+ | 202.5 lb, load 205 lb | 182.25 lb, load 180 lb |
-| Week 3, 95% × 1+ | 213.75 lb, load 215 lb | 192.38 lb, load 190 lb |
-
-To get every set of the new cycle with the plates, open the [5/3/1 calculator](https://loadpr.com/531-calculator/), choose "I entered my training max" and type 202.5.
-
-### The same reset in kilos: a 140 kg squat training max
-
-Cut 10%: 140 × 90% = **126 kg**. With kilo plates on a 20 kg bar, week 1's 85% set drops from 119 kg (load 120 kg) to 107.1 kg (load 107.5 kg), and week 3's 95% single from 133 kg (load 132.5 kg) to 119.7 kg (load 120 kg). After the cycle the squat training max goes up the usual 5 kg, to 131 kg.
-
-### Mistakes when lowering the training max
-
-- **Taking the 10% off your 1RM.** The reset applies to the training max you have been using: 225 lb becomes 202.5 lb.
-- **Resetting every lift.** Only the lift that missed its minimum reps goes down.
-- **Skipping the increase after a reset.** Keep adding 5 lb (2.5 kg) to bench and press and 10 lb (5 kg) to squat and deadlift each cycle.
-- **Resetting the same lift cycle after cycle.** That points to a training max set too high from the start; the [5/3/1 training max guide](https://loadpr.com/guide/531-training-max/) compares the 90% and 85% versions.
-- **Loading the exact number.** 172.13 lb can't go on a bar; 170 lb can.
-
-### FAQ
-
-**How much do you lower the 5/3/1 training max when you reset?**
-The usual reset is 10%: multiply the training max by 0.9. A 225 lb training max becomes 202.5 lb, and week 1's 85% set drops from 190 lb to 170 lb on the bar.
-
-**What should you do after missing reps on a 5/3/1 plus set?**
-If you miss the minimum (5, 3 or 1 reps), lower that lift's training max by 10% and build back up: 225 lb becomes 202.5 lb, then 207.5 lb after the next cycle.
-
-**How do you restart 5/3/1 after a break?**
-Cut the old training max by 10%, or estimate a 1RM from your first hard set and take 90%, and start from the lower number. 185 lb for 5 gives about 215.83 lb, so a 194.25 lb training max.
-
-**Do you reset every lift when one stalls in 5/3/1?**
-No. Lower only the lift that missed its reps; the others keep adding 5 lb (2.5 kg) or 10 lb (5 kg) each cycle.
 
 ---
 
@@ -1437,7 +1388,7 @@ Targets from percentages and programs, with the loads just below and just above,
 | 102 kg | 100 kg (25, 15) | 102.5 kg (25, 15, 1.25) |
 | 133 kg | 132.5 kg (25, 25, 5, 1.25) | 135 kg (25, 25, 5, 2.5) |
 
-191.25 lb and 202.5 lb are 85% and 90% of 225 lb, which shows how often percentages miss the steps, and programs add more of them: [5/3/1 First Set Last and Joker sets](https://loadpr.com/531-calculator/fsl-and-joker-sets/) are each a percentage of the training max, rounded the same way. The [plate calculator](https://loadpr.com/plate-calculator/) lists both neighbors for any target, with the plates for each.
+191.25 lb and 202.5 lb are 85% and 90% of 225 lb, which shows how often percentages miss the steps, and programs add more of them: [5/3/1 First Set Last and Joker sets](https://loadpr.com/531-calculator/) are each a percentage of the training max, rounded the same way. The [plate calculator](https://loadpr.com/plate-calculator/) lists both neighbors for any target, with the plates for each.
 
 ### Round up or round down?
 
@@ -1491,192 +1442,6 @@ No. A pair of 1 lb plates makes 2 lb steps, so 186 lb on a 45 lb bar becomes 185
 
 **How do I load a 100 kg program weight with pound plates?**
 100 kg is 220.46 lb. On a 45 lb bar the nearest load is 220 lb: a 45, a 35, a 5 and a 2.5 on each side.
-
----
-
-## How do you count the weight on a barbell?
-
-URL: https://loadpr.com/guide/count-weight-on-a-barbell/
-
-Updated 2026-12-11
-
-**Short answer: add up the plates on one side, double that, then add the bar.** A 45 lb bar with a 45, a 25 and a 5 on each side is 45 + 2 × (45 + 25 + 5) = 195 lb. A properly loaded bar carries the same plates on both ends, so you only need to read one side.
-
-### Example: a 45, a 25 and a 5 on each side
-
-You walk up to a bar in a pound gym and see three plates on the near end: a 45, a 25 and a 5. Count it in three steps:
-
-- Plates on one side: 45 + 25 + 5 = 75 lb.
-- Both sides: 2 × 75 = 150 lb.
-- Add the bar: 150 + 45 = **195 lb**.
-
-The order matters only for reading: the biggest plate sits closest to the middle of the bar, and the small ones are on the outside. Read from the inside out and say the numbers as you go. The same heaviest-first order lets you [load every warm-up set without stripping the bar](https://loadpr.com/guide/load-plates-without-stripping/).
-
-### Counting in kilos
-
-The rule is the same in a kilo gym, with a 20 kg bar. A 25, a 15 and a 5 on each side:
-
-- One side: 25 + 15 + 5 = 45 kg.
-- Both sides plus the bar: 20 + 2 × 45 = **110 kg**.
-
-Different plates can make the same total: a 25 and a 20 on each side is also 110 kg. On a 15 kg women's bar the first set of plates makes 105 kg, so check which bar you have; [how much a barbell weighs](https://loadpr.com/guide/barbell-weights/) lists the common ones.
-
-### Reading competition plates by color
-
-On calibrated kilo plates the color tells you the weight before you can read the number: red 25 kg, blue 20 kg, yellow 15 kg, green 10 kg, white 5 kg. A red and a blue on each side of a 20 kg bar is 110 kg. At a meet, add the two 2.5 kg competition collars and it is **115 kg**. Pound bumpers sometimes borrow the same colors for different weights, so in a pound gym read the number on the plate. All the colors are in [Olympic plate colors](https://loadpr.com/guide/olympic-plate-colors/).
-
-### Quick reference: one side to total
-
-Standard plates on a 45 lb or 20 kg bar, no collars:
-
-| One side (lb) | Total | One side (kg) | Total |
-|---|---|---|---|
-| 45, 10 | 155 lb | 25, 15 | 100 kg |
-| 45, 25 | 185 lb | 25, 15, 5 | 110 kg |
-| 45, 25, 5 | 195 lb | 25, 20 | 110 kg |
-| 45, 35 | 205 lb | 25, 25, 10 | 140 kg |
-| 45, 25, 10 | 205 lb |  |  |
-| 45, 45, 25 | 275 lb |  |  |
-
-For bars loaded only with full plates (135, 225, 315, 405 lb), see [how much is 1 to 6 plates on each side](https://loadpr.com/guide/plates-on-each-side/).
-
-### Kilo plates in a pound gym
-
-Mixed units are where counting goes wrong. A 20 kg plate is 44.09 lb, not 45 lb, so convert every plate to one unit before you add. A 45 lb bar with one 20 kg plate on each side:
-
-- In pounds: 45 + 2 × 44.09 = **133.18 lb**, not 135 lb.
-- In kilos: the 45 lb bar is 20.41 kg, so 20.41 + 2 × 20 = **60.41 kg**.
-
-[How much a plate weighs](https://loadpr.com/guide/how-much-does-a-plate-weigh/) lists every plate in both units, and the [kg to lb converter](https://loadpr.com/kg-to-lb/) handles the totals. If the whole bar is kilo bumpers, [loading kg plates in a lb gym](https://loadpr.com/plate-calculator/kg-plates-in-a-lb-gym/) has the totals for each pair.
-
-### Collars and the two sides
-
-Spring clips weigh little and most lifters leave them out of the count. Competition collars weigh 2.5 kg each, so they add 5 kg to the bar; see [how much barbell collars weigh](https://loadpr.com/guide/barbell-collar-weight/). If the two sides are not loaded the same, do not double one side: add both sides separately, then the bar, and fix the bar before you lift, because an uneven bar tips toward the heavy end.
-
-### Let a tool add it up
-
-[What's on the bar](https://loadpr.com/whats-on-the-bar/) does this count for you: tap the plates you see on one side, pick the bar and collars, and it shows the total in kg and lb. To go the other way, from a target weight to the plates per side, use the [plate calculator](https://loadpr.com/plate-calculator/). To add up a whole workout rather than one bar, multiply each load by its sets and reps: [how to calculate training volume](https://loadpr.com/guide/training-volume/) shows the session total.
-
-### Common mistakes
-
-- **Forgetting the bar.** A 45, a 25 and a 5 on each side are 150 lb of plates; the bar makes it 195 lb.
-- **Counting one side only.** Plates go on both ends, so each plate you see counts twice.
-- **Assuming every bar weighs 45 lb.** A women's bar is 15 kg (33 lb), and specialty bars vary by model.
-- **Treating a 20 kg plate as a 45.** A 20 kg plate is 44.09 lb, and over several plates the gap adds up.
-- **Reading colors in a pound gym.** Bumper colors are not a standard there; trust the number stamped on the plate.
-
-### FAQ
-
-**How do you count the weight on a barbell?**
-Add the plates on one side, double it and add the bar. A 45, a 25 and a 5 on each side of a 45 lb bar is 45 + 2 × 75 = 195 lb.
-
-**How much weight is on the bar with a 45 and a 25 on each side?**
-185 lb on a 45 lb bar: 45 + 2 × (45 + 25).
-
-**How much is a red and a blue plate on each side?**
-110 kg on a 20 kg bar, since red is 25 kg and blue is 20 kg. With two 2.5 kg competition collars it is 115 kg.
-
-**How do I count kg plates on a lb bar?**
-Convert the plates first: a 20 kg plate is 44.09 lb, so one on each side of a 45 lb bar is 133.18 lb, not 135 lb.
-
----
-
-## How do you calculate a percentage of your max?
-
-URL: https://loadpr.com/guide/percentage-of-max/
-
-Updated 2026-11-27
-
-**Short answer: multiply your max by the percentage written as a decimal, then round to a weight you can load.** 80% of a 315 lb max is 315 × 0.80 = 252 lb, and the nearest load with standard plates on a 45 lb bar is 250 lb. For 70% multiply by 0.70, for 85% by 0.85 and for 90% by 0.90.
-
-### Example: 80% of a 315 lb max
-
-Your program calls for sets at 80% of a 315 lb bench press max. Work it out in three steps:
-
-- Write the percentage as a decimal: 80% = 0.80.
-- Multiply: 315 × 0.80 = **252 lb**.
-- Round to a weight your plates can make. With pound plates on a 45 lb bar the total moves in 5 lb steps, so 252 lb sits between 250 lb and 255 lb. 250 lb is closer: two 45s, a 10 and a 2.5 on each side.
-
-The load just above is 255 lb (two 45s, a 10 and a 5 on each side). 250 lb is 2 lb under the target and 255 lb is 3 lb over, so 250 lb is the weight to load.
-
-### 80%, 85% and 90% of the same max
-
-Most programs move between a few percentages from week to week. The same three steps for a 315 lb max, rounded to pound plates on a 45 lb bar:
-
-| Percentage | Exact | Load | Plates on each side |
-|---|---|---|---|
-| 80% | 252 lb | 250 lb | 45, 45, 10, 2.5 |
-| 85% | 267.75 lb | 270 lb | 45, 45, 10, 10, 2.5 |
-| 90% | 283.5 lb | 285 lb | 45, 45, 25, 5 |
-
-For any other max, the [1RM percentage calculator](https://loadpr.com/1rm-percentage-calculator/) lists every percentage from 100% down to 50%, each with the nearest weight you can load. To see how much weight those sets add up to over a session, see [how to calculate training volume](https://loadpr.com/guide/training-volume/).
-
-### How to work out 70 percent of your max
-
-70% is 0.70, so 315 × 0.70 = 220.5 lb, and the nearest load is **220 lb**: a 45, a 35, a 5 and a 2.5 on each side. Without a calculator, work from 10%: 10% of 315 lb is 31.5 lb, so 30% is 94.5 lb, and 315 − 94.5 = 220.5 lb. The same trick gives 80%: 20% is 63 lb, and 315 − 63 = 252 lb.
-
-### Percentages of a kilo max
-
-In kilos the method is the same, but the bar moves in 2.5 kg steps with 1.25 kg plates on a 20 kg bar. For a 120 kg squat max:
-
-| Percentage | Exact | Load |
-|---|---|---|
-| 70% | 84 kg | 85 kg |
-| 80% | 96 kg | 95 kg |
-| 85% | 102 kg | 102.5 kg |
-| 90% | 108 kg | 107.5 kg |
-
-96 kg falls between 95 kg (a 25, a 10 and a 2.5 on each side) and 97.5 kg, and 95 kg is closer. 102.5 kg is a 25, a 15 and a 1.25 on each side, and 107.5 kg is a 25, a 15, a 2.5 and a 1.25.
-
-### Common maxes at 70, 80, 85 and 90%
-
-Loads rounded to the nearest weight with standard plates on a 45 lb or 20 kg bar:
-
-| Max | 70% | 80% | 85% | 90% |
-|---|---|---|---|---|
-| 225 lb | 160 lb | 180 lb | 190 lb | 205 lb |
-| 315 lb | 220 lb | 250 lb | 270 lb | 285 lb |
-| 405 lb | 285 lb | 325 lb | 345 lb | 365 lb |
-| 100 kg | 70 kg | 80 kg | 85 kg | 90 kg |
-| 120 kg | 85 kg | 95 kg | 102.5 kg | 107.5 kg |
-
-90% of 225 lb is 202.5 lb, exactly halfway between 200 lb and 205 lb. The table rounds it up; on a heavy set you may prefer 200 lb. [Why you can't load an exact weight](https://loadpr.com/guide/cant-load-exact-weight/) covers ties like this one.
-
-### A tested max, an estimate or a training max
-
-A percentage is only as good as the max you take it from. If you have not tested a [1RM](https://loadpr.com/guide/what-is-1rm/) recently, estimate one from a hard set. 225 lb for 5 reps gives an estimated 262.5 lb by Epley, and 80% of that is **210 lb**: a 45, a 35 and a 2.5 on each side. The [1RM calculator](https://loadpr.com/1rm-calculator/) gives the estimate from any set.
-
-Some programs take their percentages from a lower planning number instead of your max. 5/3/1 uses a training max of 90% of your 1RM; see [the 5/3/1 training max](https://loadpr.com/guide/531-training-max/). If your program gives reps rather than percentages, the [rep max chart](https://loadpr.com/guide/rep-max-chart/) turns a rep count into a percentage of your 1RM.
-
-### Loading percentages in LoadPR
-
-The LoadPR app has a percentage wheel that works from any weight you type, not only from a logged PR. Turn it to the percentage and it shows a weight you can load, with the plates for one side of the bar. The wheel runs from 50% to 120% in 5% steps. More in [percentages of your PR](https://loadpr.com/features/percentages/).
-
-### Common mistakes
-
-- **Multiplying by the whole number.** 80% is 0.80, not 80. 315 × 0.80 is 252 lb.
-- **Leaving out the bar.** Your max is the whole bar, plates and bar together, so the percentage is of the total too.
-- **Loading the exact number.** 252 lb can't be built with standard pound plates on a 45 lb bar; 250 lb can.
-- **Using an old max.** A percentage of last year's max gives last year's weights.
-- **Mixing units.** Take the percentage of a kg max in kg and of a lb max in lb, then convert if you have to.
-- **Confusing the training max with the 1RM.** If the program is built on a training max, take the percentages from that number.
-
-### FAQ
-
-**What is 80 percent of a 315 lb max?**
-315 × 0.80 = 252 lb. Load 250 lb: two 45s, a 10 and a 2.5 on each side of a 45 lb bar.
-
-**How do you work out 70 percent of your max?**
-Multiply your max by 0.70 and round to a loadable weight. 70% of 315 lb is 220.5 lb, so load 220 lb; 70% of 120 kg is 84 kg, so load 85 kg.
-
-**What is 85% of a 120 kg max?**
-120 × 0.85 = 102 kg. Load 102.5 kg: a 25, a 15 and a 1.25 on each side of a 20 kg bar.
-
-**Does the bar count when you take a percentage of your max?**
-Yes. The max includes the bar, so the percentage is of the total: 80% of a 315 lb max is 252 lb including the 45 lb bar, and you load 250 lb in total.
-
-**How do I use percentages without a tested 1RM?**
-Estimate the max from a hard set first. 225 lb for 5 reps is about 262.5 lb by Epley, so 80% is 210 lb.
 
 ---
 
@@ -1918,7 +1683,7 @@ In 5/3/1 the last set of weeks 1 to 3 is a plus set, as many good reps as you ca
 | Week 2, 90% × 3+ | 370 lb | 5 reps: 431.67 lb | 6 reps : 444 lb |
 | Week 3, 95% × 1+ | 390 lb | 4 reps: 442 lb | 5 reps : 455 lb |
 
-Both targets sit well above the reps the program asks for, 3 and 1. Missing the reps to beat is not a failed set; it only means that set was not a record. The weights come from [the 5/3/1 training max](https://loadpr.com/guide/531-training-max/), and the [5/3/1 calculator](https://loadpr.com/531-calculator/) lists every plus set of a cycle with its plates. For turning the set you actually did into an estimate, see [AMRAP set to 1RM](https://loadpr.com/1rm-calculator/amrap-to-1rm/).
+Both targets sit well above the reps the program asks for, 3 and 1. Missing the reps to beat is not a failed set; it only means that set was not a record. The weights come from [the 5/3/1 training max](https://loadpr.com/guide/531-training-max/), and the [5/3/1 calculator](https://loadpr.com/531-calculator/) lists every plus set of a cycle with its plates. The [1RM calculator](https://loadpr.com/1rm-calculator/) turns the set you actually did into an estimate.
 
 ### What counts as an estimated 1RM PR
 
@@ -1970,90 +1735,6 @@ No, it is a tie. 225 lb for 10 estimates exactly 300 lb, so against a 300 lb mar
 
 **How many reps at 105 kg beat 100 kg for 5?**
 4 reps. 100 kg for 5 estimates 116.67 kg by Epley; 105 kg for 3 gives 115.5 kg and 105 kg for 4 gives 119 kg.
-
----
-
-## How do you calculate training volume?
-
-URL: https://loadpr.com/guide/training-volume/
-
-Updated 2026-11-27
-
-**Short answer: training volume is sets × reps × weight, added up over every set you count.** 3 sets of 5 reps at 225 lb is 3 × 5 × 225 = 3,375 lb. For a whole workout, work out each exercise the same way and add the results. Lifters also call this number tonnage or volume load.
-
-### Example: 3 sets of 5 at 225 lb
-
-You squat 225 lb, two 45s on each side of a 45 lb bar, for 3 sets of 5. Work out the volume in three steps:
-
-- Volume of one set: 5 reps × 225 lb = 1,125 lb.
-- Total reps: 3 sets × 5 reps = 15 reps.
-- Total volume: 15 × 225 lb = **3,375 lb**, the same as 3 × 1,125 lb.
-
-The weight is the whole bar, bar and plates together: the number you write in your log. In kilos, 3,375 lb is 1,530.87 kg.
-
-### Total volume lifted in a workout
-
-For a session, find each exercise's volume and add them up. A workout of squats, bench press and barbell rows:
-
-| Exercise | Sets × reps | Weight | Volume |
-|---|---|---|---|
-| Squat | 3 × 5 | 225 lb | 3,375 lb |
-| Bench press | 3 × 8 | 155 lb | 3,720 lb |
-| Barbell row | 3 × 10 | 115 lb | 3,450 lb |
-| Session |  |  | 10,545 lb |
-
-3,375 + 3,720 + 3,450 = 10,545 lb. The bench press moved more volume than the squat even with a lighter bar, because 3 sets of 8 at 155 lb add up to more than 3 sets of 5 at 225 lb. Volume measures how much work you did, not how heavy it was.
-
-### Sets with different weights: a 5/3/1 week
-
-When the weight changes from set to set, work out each set on its own and add them. Week 1 of 5/3/1 from a 300 lb max, a 270 lb training max, is 175 lb for 5, 205 lb for 5 and 230 lb for 5 or more:
-
-| Set | Weight × reps | Volume |
-|---|---|---|
-| 65% | 175 lb × 5 | 875 lb |
-| 75% | 205 lb × 5 | 1,025 lb |
-| 85% | 230 lb × 5+ | 1,150 lb at 5 reps |
-| Main sets |  | 3,050 lb |
-
-The last set is a plus set, so its volume depends on the reps you get. 8 reps at 230 lb is 1,840 lb, and the three sets then come to **3,740 lb**. Count the reps you actually did, not the minimum the program asks for. The [5/3/1 calculator](https://loadpr.com/531-calculator/) lists every set of a cycle with its loadable weight and plates.
-
-### Do warm-up sets count toward volume?
-
-That is your call, as long as you use the same rule every session. A common rule is to count only work sets, because warm-ups change with how you feel that day. They do add up, though: a ramp to 225 lb of 90 lb × 5, 135 lb × 5, 170 lb × 3 and 190 lb × 2 is 2,015 lb, which takes the squat from 3,375 lb to 5,390 lb. Counting them one week and not the next makes your volume jump by about that much for no reason. How to build the ramp is covered in [warm-up sets](https://loadpr.com/guide/warm-up-sets/).
-
-### Training volume in kilos
-
-The formula does not care about the unit. 5 sets of 5 at 100 kg is 25 reps × 100 kg = **2,500 kg**. Keep a total in one unit: if some sets were logged in pounds, convert them before you add. 2,500 kg is 5,511.56 lb, and the [kg ↔ lb converter](https://loadpr.com/kg-to-lb/) does the rest.
-
-### Does the bar count?
-
-Yes. Volume uses the weight you lifted, and the bar is part of it: 225 lb is two 45s on each side plus the 45 lb bar. Leaving the bar out takes 45 lb off every rep. On machines the same idea applies with the sled or the Smith bar, whose weight depends on the model; pick one way of counting and keep it, as in [how much a leg press weighs without plates](https://loadpr.com/guide/leg-press-sled-weight/).
-
-### Tonnage vs counting sets
-
-Tonnage is one way to measure volume. Programs and coaches also talk about volume as a number of hard sets per lift or per week. The two answer different questions: the set count says how much hard work you did, the tonnage says how much weight you moved. Tonnage goes up when you add reps at the same weight, so a bigger number is not always a sign you got stronger. For that, look at your records: [what a PR is in the gym](https://loadpr.com/guide/what-is-a-pr/) explains weight PRs and rep PRs.
-
-### Common mistakes
-
-- **Leaving out the reps.** 3 sets at 225 lb is not 675 lb of volume; with 5 reps a set it is 3,375 lb.
-- **Using the planned reps on a plus set.** 230 lb for 8 is 1,840 lb, not the 1,150 lb of the minimum 5.
-- **Mixing kg and lb in one total.** Convert first: 2,500 kg is 5,511.56 lb.
-- **Switching the warm-up rule.** Counting warm-ups only some days adds 2,015 lb to a 225 lb squat day that never happened.
-- **Comparing different lifts.** A deadlift day and an arm day can't be compared by tonnage; compare the same lift from week to week.
-
-### FAQ
-
-**How do you calculate training volume?**
-Multiply sets × reps × weight for each exercise, then add the exercises together. 3 sets of 5 at 225 lb is 3,375 lb.
-
-**What is tonnage in weight training?**
-The total weight you lifted, counting every rep: sets × reps × weight for each exercise, added up. Squats 3 × 5 at 225 lb, bench 3 × 8 at 155 lb and rows 3 × 10 at 115 lb come to 10,545 lb.
-
-**How do you calculate volume when the weight changes every set?**
-Work out each set on its own and add them. 175 lb × 5, 205 lb × 5 and 230 lb × 5 is 875 + 1,025 + 1,150 = 3,050 lb.
-
-**Should I include warm-ups in my total volume?**
-Either way works if you keep the same rule. Warm-ups of 90 lb × 5, 135 lb × 5, 170 lb × 3 and 190 lb × 2 add 2,015 lb, so 3 × 5 at 225 lb goes from 3,375 lb to 5,390 lb.
 
 ---
 
@@ -2111,9 +1792,9 @@ After two months or more, 70% is 157.5 lb, loaded as 155 lb: a 45 and a 10 on ea
 
 ### Restarting a linear program or 5/3/1
 
-Programs that add weight every session, such as 5×5 routines, already have the tool you need: the regular increase. Drop the weight by the rule above and let the program's own 5 lb (2.5 kg) jumps carry you back. There is nothing extra to plan. If the weight stops going up even without a break, see [what to do when you stall on 5x5](https://loadpr.com/guide/stalled-on-5x5/).
+Programs that add weight every session, such as 5×5 routines, already have the tool you need: the regular increase. Drop the weight by the rule above and let the program's own 5 lb (2.5 kg) jumps carry you back. There is nothing extra to plan. If the weight stops going up even without a break, see [what to do when you stall](https://loadpr.com/guide/how-much-weight-to-add/).
 
-Percentage programs work from a max instead of a working weight, so the reset goes on that number. In 5/3/1 it goes on the training max: a 225 lb training max cut by 10% becomes 202.5 lb, and every set of the next cycle is taken from it. [When to lower your 5/3/1 training max](https://loadpr.com/guide/lower-531-training-max/) covers that case, including how to pick the number from your first set back.
+Percentage programs work from a max instead of a working weight, so the reset goes on that number. In 5/3/1 it goes on the training max: a 225 lb training max cut by 10% becomes 202.5 lb, and every set of the next cycle is taken from it. [The 5/3/1 training max](https://loadpr.com/guide/531-training-max/) covers that case, including how to pick the number from your first set back.
 
 ### The same in kilos: a 100 kg bench press
 
@@ -2154,7 +1835,7 @@ About 80% of your last working weight is a common starting point: 180 lb from 22
 
 URL: https://loadpr.com/guide/fractional-plates/
 
-Updated 2026-12-04
+Updated 2026-12-21
 
 **Short answer: fractional plates are plates lighter than 2.5 lb (or lighter than 1.25 kg), and they cut the smallest jump on the bar from 5 lb to 2.5 lb, 2 lb or 1 lb.** A pair of 1.25 lb plates adds 2.5 lb, a pair of 1 lb plates adds 2 lb and a pair of 0.5 lb plates adds 1 lb. They are also sold as micro plates or microplates, and they matter most on the overhead press and bench press, where a 5 lb jump is a big share of the weight.
 
@@ -2200,6 +1881,13 @@ In a kilo gym the smallest standard plate is 1.25 kg, so the bar moves in 2.5 kg
 
 Olympic weightlifting competition sets include 0.5, 1, 1.5, 2 and 2.5 kg change plates, which is how a competition bar goes up 1 kg at a time; [Olympic plate colors](https://loadpr.com/guide/olympic-plate-colors/) shows how they are marked. A 0.5 kg plate is 1.10 lb and a 0.25 kg plate is 0.55 lb, close to the 1 lb and 0.5 lb plates of a pound set. A 1.25 lb plate is 0.57 kg.
 
+### If your gym's smallest plate is a 5
+
+Every plate goes on both sides, so without 2.5s the bar moves in 10 lb steps. On a 45 lb bar you can load 135, 145 and 155 lb, but never 140 or 150 lb: a 190 lb target becomes 185 lb (a 45 and a 25 on each side) or 195 lb (a 45, a 25 and a 5). Some gyms have only 45s and 25s; with four of each, the loads on a 45 lb bar are 95, 135, 145, 185, 225, 235, 275 and 325 lb, with jumps of up to 50 lb between them.
+
+- **Add reps before weight.** Stay at a load, say 135 lb, until you reach the top of your rep range, then move to 145 lb and start again at the bottom of the range.
+- **Buy a pair of 2.5s before 1.25s.** 2.5s bring back 5 lb steps: 140 lb becomes a 45 and a 2.5 on each side. A pair of 1.25s alone adds loads like 137.5 lb (a 45 and a 1.25), but 140 lb still can't be loaded.
+
 ### Are fractional plates worth it?
 
 They are worth it when a 5 lb jump is the thing stopping you:
@@ -2208,7 +1896,7 @@ They are worth it when a 5 lb jump is the thing stopping you:
 - **The lift is light.** At 100 lb or less, 5 lb is 5% of the bar or more.
 - **Your program uses small steps or percentages.** Targets that fall between the 5 lb steps are [weights you can't load exactly](https://loadpr.com/guide/cant-load-exact-weight/) with standard plates.
 
-You can wait when you still add 5 lb every session, or when the lift is a squat or deadlift, where 5 lb is a small share of the bar. And if your gym's smallest plate is a 5, fix that first: see [what to do when your gym has no 2.5 lb plates](https://loadpr.com/guide/gym-has-no-2-5-lb-plates/). The free alternative is to add a rep at the same weight before you add weight.
+You can wait when you still add 5 lb every session, or when the lift is a squat or deadlift, where 5 lb is a small share of the bar. And if your gym's smallest plate is a 5, a pair of 2.5s comes first, as above. The free alternative is to add a rep at the same weight before you add weight.
 
 ### Before you buy
 
@@ -2242,7 +1930,7 @@ Plates lighter than 2.5 lb (or lighter than 1.25 kg), also called micro plates. 
 Yes, if 5 lb jumps have stalled your overhead press or bench press: 5 lb is 5% of a 100 lb press, and a pair of 1 lb plates is a 2% jump. On a 400 lb deadlift 5 lb is only 1.25%, so they matter less.
 
 **How much do 0.5 kg change plates add to the bar?**
-1 kg per pair. A 40 kg bar becomes 41 kg with a 10 and a 0.5 on each side of a 20 kg bar, instead of jumping to 42.5 kg.
+1 kg per pair. A 40 kg load becomes 41 kg with a 10 and a 0.5 on each side of a 20 kg bar, instead of jumping to 42.5 kg.
 
 **Are micro plates and fractional plates the same thing?**
 Yes. Both names mean plates lighter than the 2.5 lb or 1.25 kg plate, used to add 0.5 to 2.5 lb (or 0.5 to 1 kg) to the bar at a time.
@@ -2278,6 +1966,7 @@ The obvious first buy is one pair of every size: 45, 25, 10, 5 and 2.5 lb. On a 
 
 - **85 lb** can't be loaded. The nearest loads are 80 lb (10, 5 and 2.5 on each side) and 95 lb (a 25 on each side).
 - **90 lb** can't be loaded either, with the same 80 and 95 lb on each side of it.
+- **175 and 180 lb** have the same hole above the 45s: 65 and 67.5 lb per side can't be made either.
 
 Those are the weights where an overhead press or a beginner's bench often sits. A second pair of 10s fills the hole: 85 lb becomes two 10s on each side, and every 5 lb step from 45 to 240 lb works.
 
@@ -2285,7 +1974,7 @@ Those are the weights where an overhead press or a beginner's bench often sits. 
 
 Kilo plate sizes fit together without that gap. One pair each of 20, 10, 5, 2.5 and 1.25 kg plates on a 20 kg bar loads every 2.5 kg step up to **97.5 kg**, because each plate is only one small step heavier than all the smaller ones together. For example, 57.5 kg is 10, 5, 2.5 and 1.25 on each side, and 77.5 kg is 20, 5, 2.5 and 1.25.
 
-A second pair of 20s takes the set to **137.5 kg**, with 100 kg loaded as two 20s on each side. Plates are made in both units; buy the unit you think in, so your totals stay round. If you mix them, see [kg plates in a lb gym](https://loadpr.com/plate-calculator/kg-plates-in-a-lb-gym/).
+A second pair of 20s takes the set to **137.5 kg**, with 100 kg loaded as two 20s on each side. Plates are made in both units; buy the unit you think in, so your totals stay round. If you mix them, see [how much a plate weighs](https://loadpr.com/guide/how-much-does-a-plate-weigh/).
 
 ### How many 45s you need as you get stronger
 
@@ -2294,11 +1983,11 @@ Once the change plates are covered, only the big plates limit your top end. With
 | Pairs of 45s | Heaviest load | Reaches |
 |---|---|---|
 | 1 | 240 lb | 225 lb |
-| 2 | 330 lb | 315 lb (three 45s on each side) |
-| 3 | 420 lb | 405 lb (four 45s on each side) |
+| 2 | 330 lb | 315 lb (two 45s, a 25 and two 10s on each side) |
+| 3 | 420 lb | 405 lb (three 45s, a 25 and two 10s on each side) |
 | 4 | 510 lb | beyond 405 lb |
 
-Buy for your heaviest lift, usually the deadlift. If it is 300 lb today, two pairs of 45s cover it, with room to grow to 330 lb. Count both sides: 315 lb with three 45s on each side means six 45 lb plates.
+Buy for your heaviest lift, usually the deadlift. If it is 300 lb today, two pairs of 45s cover it, with room to grow to 330 lb. Count both sides: three 45s on each side means six 45 lb plates, three pairs.
 
 ### Count plates, not pairs, before you add more
 
@@ -2307,7 +1996,7 @@ A plate only helps when it has a partner. Three 10s are still one pair, because 
 ### Before you buy
 
 - **Match the hole to the bar.** Olympic plates have a 2-inch hole and standard plates a 1-inch one; they don't swap. See [Olympic vs standard plates](https://loadpr.com/guide/olympic-vs-standard-plates/).
-- **Don't skip the 2.5s.** Without them the bar moves in 10 lb steps; [what you can load with no 2.5 lb plates](https://loadpr.com/guide/gym-has-no-2-5-lb-plates/) shows the gaps.
+- **Don't skip the 2.5s.** Without them the bar moves in 10 lb steps; [fractional plates and small jumps](https://loadpr.com/guide/fractional-plates/) shows the gaps.
 - **Leave smaller plates for later.** 1.25 lb and smaller plates are useful once 5 lb jumps stall a lift: see [fractional plates](https://loadpr.com/guide/fractional-plates/).
 - **Know your bar's weight.** Every total above assumes a 45 lb (or 20 kg) bar; with a different bar, the totals shift by the difference. See [how much a barbell weighs](https://loadpr.com/guide/barbell-weights/).
 
@@ -2315,7 +2004,7 @@ A plate only helps when it has a partner. Three 10s are still one pair, because 
 
 - **Buying single plates.** One 45 can't go on the bar alone; you need one for each side.
 - **Buying only big plates.** Four 45s and nothing smaller load 135 and 225 lb and nothing in between.
-- **One pair of 10s in pounds.** It leaves 85 and 90 lb out of reach; a second pair fixes it.
+- **One pair of 10s in pounds.** It leaves 85, 90, 175 and 180 lb out of reach; a second pair fixes it.
 - **Buying for a max you don't have yet.** Start with the set that covers today's heaviest lift and add pairs of 45s (or 20s) as you get there.
 
 ### FAQ
@@ -2327,7 +2016,7 @@ For a 45 lb bar: one pair of 45s, one pair of 25s, two pairs of 10s, one pair of
 12 plates make a full pound starter set that loads up to 240 lb. In kilos, 10 plates (a pair each of 20, 10, 5, 2.5 and 1.25 kg) load every 2.5 kg step up to 97.5 kg on a 20 kg bar.
 
 **Why buy two pairs of 10 lb plates?**
-With one pair, 85 and 90 lb can't be loaded on a 45 lb bar: the set jumps from 80 lb to 95 lb. Two pairs of 10s load 85 lb as two 10s on each side.
+With one pair, 85, 90, 175 and 180 lb can't be loaded on a 45 lb bar: the set jumps from 80 lb to 95 lb and from 170 lb to 185 lb. Two pairs of 10s load 85 lb as two 10s on each side.
 
 **How many pairs of 45 lb plates does a home gym need?**
 It depends on your heaviest lift. With the smaller plates, one pair reaches 240 lb, two pairs 330 lb, three pairs 420 lb and four pairs 510 lb.
@@ -2337,100 +2026,11 @@ One pair each of 20, 10, 5, 2.5 and 1.25 kg plates loads every 2.5 kg step up to
 
 ---
 
-## How do you load plates for every set without stripping the bar?
-
-URL: https://loadpr.com/guide/load-plates-without-stripping/
-
-Updated 2026-12-11
-
-**Short answer: pick warm-up weights that are the first plates of your work set, loaded heaviest first, so every set only adds plates.** For a 315 lb work set (three 45s on each side of a 45 lb bar), warm up with the empty bar, then 135 lb (one 45), 225 lb (two 45s) and 315 lb: three plate moves on each side for the whole session. A percentage ramp to the same 315 lb takes 19 moves on each side, because nearly every set needs a different mix of plates.
-
-### Example: warming up to 315 lb without stripping
-
-Start from the work set and read its plates from the inside out: 45, 45 and 45 on each side. Every warm-up is that stack cut short:
-
-| Set | Plates on each side | Change |
-|---|---|---|
-| 45 lb (empty bar) | none | none |
-| 135 lb | 45 | add a 45 |
-| 225 lb | 45, 45 | add a 45 |
-| 315 lb | 45, 45, 45 | add a 45 |
-
-Nothing comes off the bar until the work is done. A 45 goes on each end, so every step adds 90 lb. A "plate move" here is one plate put on or taken off one side; the other side gets the same move.
-
-### Why percentage ramps make you strip the bar
-
-A ramp of 40, 60, 75 and 85% of 315 lb gives 125, 190, 235 and 270 lb, the ramp in [how many warm-up sets to do](https://loadpr.com/guide/warm-up-sets/). Each weight is fine on its own, but their plates don't build on each other:
-
-| Set | Plates on each side | Moves per side |
-|---|---|---|
-| 125 lb | 35, 5 | 2 (add 35 and 5) |
-| 190 lb | 45, 25, 2.5 | 5 (off 5 and 35, add 45, 25 and 2.5) |
-| 235 lb | 45, 45, 5 | 4 (off 2.5 and 25, add 45 and 5) |
-| 270 lb | 45, 45, 10, 10, 2.5 | 4 (off 5, add 10, 10 and 2.5) |
-| 315 lb | 45, 45, 45 | 4 (off 2.5, 10 and 10, add 45) |
-
-That is 19 moves on each side, 38 plates handled in all, against 3 on each side for the plate-by-plate ladder. The rest you meant to spend recovering goes to the plate tree.
-
-### Smaller jumps: one plate you take off again
-
-Jumps of 90 lb are big on a bench press or right before a heavy single. Add a smaller plate on the outside for an extra set, and take off only that plate before the next 45:
-
-- 135 lb: a 45 on each side.
-- 185 lb: add a 25.
-- 225 lb: take off the 25, add a 45.
-- 275 lb: add a 25.
-- 315 lb: take off the 25, add a 45.
-
-Seven moves on each side for five loaded sets, with jumps of 40 or 50 lb, and you only ever touch the outermost plate.
-
-### Load the work set with smaller plates
-
-Most loads can be built more than one way. 205 lb is a 45 and a 35 on each side, which leaves only 135 lb on the way up. Build it as a 45, a 25 and a 10 instead and the same work set hands you two warm-ups: 135 lb (45), 185 lb (45, 25) and then 205 lb (45, 25, 10). Still three moves on each side, with jumps of 50 and 20 lb. It works when the rack has enough of the smaller plates; [how to count the weight on a barbell](https://loadpr.com/guide/count-weight-on-a-barbell/) shows more of these equal loads.
-
-### The same ladder in kilos
-
-A 140 kg work set on a 20 kg bar is 25, 25 and 10 on each side. The ladder is the 20 kg bar, 70 kg (a 25), 120 kg (two 25s) and 140 kg (add the 10): three moves on each side. The percentage ramp to 140 kg, 55, 85, 105 and 120 kg, takes 15.
-
-For a smaller jump, put a 10 on after the first 25 for 90 kg, then take it off and add the second 25 for 120 kg, and put the 10 back for 140 kg. That is five moves on each side for four loaded sets.
-
-### Back-off sets: take plates off the outside
-
-After the top set, plan back-off sets the same way in reverse: pick a weight you reach by removing the outer plates. From 315 lb, taking one 45 off each side leaves 225 lb, one move on each side. From 275 lb (45, 45, 25), taking off the 25 also leaves 225 lb.
-
-### Heaviest plate first
-
-The whole trick depends on loading order: the heaviest plate goes on first, nearest the middle of the bar, and the smaller ones go outside it. Then the plates you change most often are the ones you can reach. The [plate calculator](https://loadpr.com/plate-calculator/) lists the plates for any load in that order, so its list for your work set, read from the top, is your warm-up ladder. The LoadPR app draws one side of the bar the same way, heaviest first; it doesn't plan warm-ups, so type in each weight of the ladder.
-
-### Common mistakes
-
-- **Picking warm-ups by percentage alone.** 190 and 235 lb look tidy on paper and cost four or five plate moves each in the rack.
-- **Putting a small plate inside a big one.** A 10 loaded before a 45 means stripping the 45 to change it.
-- **Jumping too far before a heavy single.** Add an outer plate for an extra set, as in 185 and 275 lb above.
-- **Forgetting the other side.** Three moves on each side are six plates in your hands.
-- **Starting a deadlift from the empty bar.** It sits too low to pull from; start at one plate on each side, 135 lb or 70 kg with 25 kg plates.
-
-### FAQ
-
-**How do I load plates for every set without stripping the bar?**
-Warm up with the work set's own plates, heaviest first, adding one plate per side each set. Before 315 lb: the empty bar, 135 lb, 225 lb, then 315 lb.
-
-**What order should plates go on the bar for warm-up sets?**
-Heaviest first, nearest the middle, with smaller plates outside. Then each warm-up only adds plates, or swaps the outermost one.
-
-**How many plate changes does a warm-up take?**
-A 40, 60, 75 and 85% ramp to 315 lb takes 19 plate moves on each side. Warming up at 135, 225 and 315 lb takes 3.
-
-**How do I warm up to 140 kg without stripping the bar?**
-Use the 20 kg bar, then 70 kg (a 25 kg plate on each side), 120 kg (two 25s), then add a 10 for 140 kg: three plate moves on each side.
-
----
-
 ## How much weight should you add each week?
 
 URL: https://loadpr.com/guide/how-much-weight-to-add/
 
-Updated 2026-12-14
+Updated 2026-12-21
 
 **Short answer: a common rule for beginners is to add weight every session, 5 lb (2.5 kg) on the bench press and overhead press and 5 to 10 lb (2.5 to 5 kg) on the squat and deadlift, as long as you got every rep last time.** Training a lift three times a week, 5 lb a session is 15 lb a week. When those jumps start to fail, slow down: make the jumps smaller, or add weight once a week instead of every session.
 
@@ -2480,21 +2080,21 @@ Double progression means you keep the weight until you reach the top of a rep ra
 
 The step looks backwards on paper but is not: 135 lb for 12 is an estimated 189 lb max by the Epley formula, and 140 lb for 8 is 177.33 lb. The heavier weight starts easier, which leaves room to add reps for several sessions before the next jump. It needs no extra plates, so it suits lifts where the smallest jump your gym allows is too big.
 
-### What to do when you stall
+### When you stall
 
-A missed rep once is a bad day; missing the same weight twice is a stall. Say you missed reps at 185 lb for 3 sets of 5 (a 45 and a 25 on each side) in two sessions in a row. Three common fixes, mildest first:
+A missed rep once is a bad day; missing the same weight session after session is a stall. Many programs give a weight three tries before they drop it. Say you keep missing reps at 185 lb for 3 sets of 5 (a 45 and a 25 on each side). Common fixes, mildest first:
 
 - **Repeat the weight.** Stay at 185 lb until you get all 15 reps, then move on.
 - **Halve the jump.** Instead of 190 lb, load 187.5 lb: a 45, a 25 and a 1.25 lb plate on each side. That needs plates smaller than 2.5 lb; see [fractional plates](https://loadpr.com/guide/fractional-plates/).
-- **Drop back and build again.** Take about 10% off: 185 × 90% = 166.5 lb, loaded as 165 lb (a 45, a 10 and a 5 on each side), then add weight from there. It is the same reset used to [lower a 5/3/1 training max](https://loadpr.com/guide/lower-531-training-max/).
+- **Drop back and build again.** After the third failed try, take about 10% off: 185 × 90% = 166.5 lb, loaded as 165 lb (a 45, a 10 and a 5 on each side), then add weight from there. It is the same reset used to lower a [5/3/1 training max](https://loadpr.com/guide/531-training-max/).
 
-Check the plain causes too: short sleep, too little food and skipped sessions stall a lift as surely as a jump that is too big.
+Drop only the lift that stalled; the others keep their normal jumps. If the same lift stalls again near the same weight after a reset, adding weight every session has run its course for it: do fewer sets (3 sets of 5 instead of 5 sets of 5), or add weight once a week instead of every session. Check the plain causes too: short sleep, too little food and skipped sessions stall a lift as surely as a jump that is too big.
 
 ### When to switch to smaller plates
 
 A jump that is easy on a squat can be large on a press, because the same 5 lb is a bigger share of a lighter bar. 5 lb is 5% of a 100 lb overhead press, and in kilos 2.5 kg is 6.25% of a 40 kg press. That is usually where 5 lb jumps fail first.
 
-Standard pound plates stop at 2.5 lb, so from 100 lb (a 25 and a 2.5 on each side) the next load is 105 lb; 102.5 lb can't be built without a pair of 1.25 lb plates. Switch to smaller jumps when the lift is light and the 5 lb jump has failed more than once. If your gym's smallest plate is a 5, the bar moves in 10 lb steps; [what to do when your gym has no 2.5 lb plates](https://loadpr.com/guide/gym-has-no-2-5-lb-plates/) covers that case.
+Standard pound plates stop at 2.5 lb, so from 100 lb (a 25 and a 2.5 on each side) the next load is 105 lb; 102.5 lb can't be built without a pair of 1.25 lb plates. Switch to smaller jumps when the lift is light and the 5 lb jump has failed more than once. If your gym's smallest plate is a 5, the bar moves in 10 lb steps; [fractional plates and small jumps](https://loadpr.com/guide/fractional-plates/) covers that case.
 
 ### The same in kilos: a 60 kg squat
 
@@ -2530,532 +2130,6 @@ When you complete every rep of every set at the current weight. If you miss the 
 
 **How much weight should I add in kg?**
 2.5 kg a session on the bench and press, 2.5 to 5 kg on the squat and deadlift. A 2.5 kg jump is a 1.25 kg plate on each side; from 60 kg, twelve sessions reach 87.5 kg.
-
----
-
-## Stalled on 5x5: what should you do next?
-
-URL: https://loadpr.com/guide/stalled-on-5x5/
-
-Updated 2026-12-16
-
-**Short answer: when you stall on 5×5, repeat the weight first; if you miss it three sessions in a row, deload about 10% and build back up, and after a second reset on the same lift, move to a program that adds weight less often, such as 5/3/1.** A stalled 225 lb squat deloads to 202.5 lb, loaded as 200 lb. To switch to 5/3/1 instead, estimate a max from your last full 5×5 weight and take 90%: 225 lb for 5 gives a 236.25 lb training max.
-
-### Example: deloading a stalled 225 lb squat
-
-You squat 5 sets of 5 at 225 lb, two 45s on each side of a 45 lb bar, and miss reps three sessions running. Reset it in three steps:
-
-- Take 10% off: 225 × 90% = **202.5 lb**.
-- Round to a load you can build. 202.5 lb sits between 200 and 205 lb; after a stall the lower one is the sensible pick: **200 lb**, a 45, a 25, a 5 and a 2.5 on each side.
-- Add 5 lb a session as before: 205, 210, 215, 220, then 225 lb in the sixth session, and 230 lb after that.
-
-Every session on the way back is a weight you have already done for 5×5, so you meet 225 lb again with five sessions of practice behind you instead of a fourth failed attempt.
-
-### A stall or a bad day?
-
-One missed rep is a bad day. Missing the same weight session after session is a stall. Many 5×5 programs give a weight three tries before they deload: repeat it while you get closer to all 25 reps, and deload only when the third try fails too. Before you blame the program, check the plain causes: short sleep, too little food and missed sessions stall a lift as surely as a jump that is too big.
-
-Deload only the lift that stalled. If your squat missed reps but your bench and deadlift still went up, those keep their normal jumps.
-
-### What next after the second deload
-
-A deload buys a few more weeks of jumps. When the same lift stalls near the same weight again, adding weight every session has run its course for that lift. Common next steps, mildest first:
-
-- **Fewer sets.** Drop from 5 sets of 5 to 3 sets of 5 and keep adding weight each session while it works.
-- **Smaller or slower jumps.** Add weight once a week instead of every session, or use smaller plates on the press and bench; see [how much weight to add each week](https://loadpr.com/guide/how-much-weight-to-add/) and [fractional plates](https://loadpr.com/guide/fractional-plates/).
-- **A program that adds weight once a cycle.** 5/3/1 adds 10 lb (5 kg) to the squat and deadlift training max and 5 lb (2.5 kg) to the bench and press after each four-week cycle.
-
-### Switching from 5×5 to 5/3/1: your training max
-
-5/3/1 takes every set from a training max, 90% of your 1RM in the original program. You don't need to test a max after 5×5. Use the last weight you completed for all 5 sets of 5, not the weight you failed, estimate a 1RM from it with the Epley formula, then take 90%:
-
-| Lift | Last full 5×5 | Estimated 1RM | Training max (90%) |
-|---|---|---|---|
-| Overhead press | 95 lb | 110.83 lb | 99.75 lb |
-| Bench press | 135 lb | 157.5 lb | 141.75 lb |
-| Squat | 225 lb | 262.5 lb | 236.25 lb |
-| Deadlift (top set of 5) | 275 lb | 320.83 lb | 288.75 lb |
-
-A 5×5 weight is rarely an all-out set of 5, so the estimate tends to sit below your real max. For a training max that is fine: 5/3/1 wants a number you can beat. [The 5/3/1 training max](https://loadpr.com/guide/531-training-max/) explains the 90% and 85% versions, and the [1RM calculator](https://loadpr.com/1rm-calculator/) gives the estimate for any set.
-
-### Your first 5/3/1 cycle from a 225 lb squat
-
-From the 236.25 lb training max, rounded to pound plates on a 45 lb bar:
-
-| Week | Set 1 | Set 2 | Set 3 |
-|---|---|---|---|
-| 1 (5s) | 65% × 5: 155 lb | 75% × 5: 175 lb | 85% × 5+: 200 lb |
-| 2 (3s) | 70% × 3: 165 lb | 80% × 3: 190 lb | 90% × 3+: 215 lb |
-| 3 (5/3/1) | 75% × 5: 175 lb | 85% × 3: 200 lb | 95% × 1+: 225 lb |
-| 4 (deload) | 40% × 5: 95 lb | 50% × 5: 120 lb | 60% × 5: 140 lb |
-
-The heaviest set of the cycle, week 3's 95% single, is 224.44 lb exact and 225 lb on the bar: your old 5×5 weight, as a plus set where every rep past the first counts. After the cycle the squat training max goes up 10 lb, to 246.25 lb. The [5/3/1 calculator](https://loadpr.com/531-calculator/) builds the same four weeks for any lift, with the plates for every set.
-
-### The same in kilos: a 100 kg squat
-
-Stalled at 100 kg for 5×5? The deload is 100 × 90% = **90 kg**, a 25 and a 10 on each side of a 20 kg bar, then 2.5 kg a session back up. To switch to 5/3/1 instead, 100 kg for 5 estimates 116.67 kg, and 90% of that is a **105 kg** training max. Week 1's 85% plus set is 89.25 kg, loaded as 90 kg, and week 3's 95% single is 99.75 kg, loaded as 100 kg. After the cycle the training max goes up 5 kg, to 110 kg.
-
-### Common mistakes
-
-- **Deloading after one bad session.** Repeat the weight first; one miss is not a stall.
-- **Setting the training max from the failed weight.** Use the last weight you finished for all 25 reps.
-- **Deloading every lift.** Only the lift that stalled goes down.
-- **Staying at the deload weight.** 200 lb is a new starting point; add 5 lb from the next session.
-- **Taking 5/3/1 percentages from the 1RM.** They come from the training max: 85% of 236.25 lb is 200.81 lb, loaded as 200 lb.
-- **Loading the exact number.** 202.5 lb can't be built with standard plates; 200 lb can. See [why you can't load an exact weight](https://loadpr.com/guide/cant-load-exact-weight/).
-
-### Sources
-
-- [One-repetition maximum: estimation formulas (Wikipedia)](https://en.wikipedia.org/wiki/One-repetition_maximum)
-- [Jim Wendler, “5/3/1 for a Beginner” (JimWendler.com)](https://www.jimwendler.com/blogs/jimwendler-com/101065094-5-3-1-for-a-beginner)
-
-### FAQ
-
-**What should I do when I stall on 5x5?**
-Repeat the weight. If you miss it three sessions in a row, deload about 10% and build back up: a 225 lb squat becomes 202.5 lb, loaded as 200 lb, then 5 lb more each session.
-
-**How much do you deload on 5x5?**
-About 10% of the stalled weight, rounded to a load you can build: 225 lb becomes 200 lb, and 100 kg becomes 90 kg.
-
-**What do you run after a 5x5 program stops working?**
-Something that adds weight less often: fewer sets, weekly jumps, or 5/3/1, which adds 10 lb (5 kg) to the squat and deadlift training max and 5 lb (2.5 kg) to the bench and press each cycle.
-
-**How do I convert my 5x5 weights to a 5/3/1 training max?**
-Estimate a 1RM from your last full 5×5 weight, then take 90%. 225 lb for 5 is about 262.5 lb by Epley, so the training max is 236.25 lb and week 1's top set is 200 lb.
-
-# Guides
-
-## What can you load when your gym has no 2.5 lb plates?
-
-URL: https://loadpr.com/guide/gym-has-no-2-5-lb-plates/
-
-
-
-### FAQ
-
-**What weights can you load with no 2.5 lb plates?**
-With 45, 35, 25, 10 and 5 lb plates on a 45 lb bar, every total ends in 5 and moves in 10 lb steps: 135, 145, 155 lb. 140, 150 and 190 lb can't be loaded.
-
-**How do you progress without 2.5 lb plates?**
-Add reps before you add weight. Stay at a load, for example 135 lb, until you reach the top of your rep range, then jump 10 lb to 145 lb and start again at the bottom of the range.
-
-**What can you load with only 45s and 25s?**
-On a 45 lb bar with four of each: 95, 135, 145, 185, 225 and 235 lb. A 155 lb target becomes 145 lb (two 25s per side) or 185 lb (a 45 and a 25 per side).
-
-**Which plates should you buy if your gym has no 2.5s?**
-A pair of 2.5 lb plates. It brings back 5 lb steps, so 140 lb (a 45 and a 2.5 per side) and 190 lb (a 45, a 25 and a 2.5 per side) become loadable.
-
-# Tool variations
-
-## How do you turn an AMRAP set into a 1RM?
-
-URL: https://loadpr.com/1rm-calculator/amrap-to-1rm/
-
-To estimate your max from an AMRAP set, put the weight and the number of full reps into a 1RM formula. 225 lb for 8 reps gives an estimated 1RM of 285 lb by Epley, which is 225 × (1 + 8 ÷ 30), and 279.31 lb by Brzycki. Enter your own set in the calculator below.
-
-### Example: 225 lb for 8 reps
-
-Your AMRAP set is 225 lb and you get 8 full reps before the bar stops moving. Run it through the two most used formulas:
-
-- **Epley:** 225 × (1 + 8 ÷ 30) = **285 lb**
-- **Brzycki:** 225 × 36 ÷ (37 − 8) = **279.31 lb**
-
-Both are estimates of the single you could lift that day, not a weight you have lifted. Pick one formula and keep it, so the next AMRAP set compares with this one.
-
-### One weight, any number of reps: 225 lb
-
-An AMRAP set fixes the weight and lets the reps decide the estimate. Here is 225 lb at different rep counts:
-
-| Reps at 225 lb | Epley | Brzycki |
-|---|---|---|
-| 3 | 247.5 lb | 238.24 lb |
-| 5 | 262.5 lb | 253.13 lb |
-| 8 | 285 lb | 279.31 lb |
-| 10 | 300 lb | 300 lb |
-| 12 | 315 lb | 324 lb |
-
-By Epley every extra rep at 225 lb adds 7.5 lb to the estimate: 7 reps give 277.5 lb and 8 reps give 285 lb. The two formulas meet at 10 reps. Below that Brzycki is the more cautious one, above it the more generous.
-
-### The same in kilos: 100 kg for 8 reps
-
-An AMRAP set of 100 kg for 8 reps estimates **126.67 kg** by Epley and **124.14 kg** by Brzycki. Had you stopped at 5 reps with the same bar, the estimates would be 116.67 kg and 112.5 kg. Estimate in the unit you lifted in; the formulas work the same in kg and lb.
-
-### AMRAP sets in 5/3/1
-
-In 5/3/1 the last set of weeks 1 to 3 is a plus set: 85% × 5+, 90% × 3+ and 95% × 1+ of the training max, with as many good reps as you can. A plus set is an AMRAP set, so the same formulas turn it into an estimated max, and lifters often compare that estimate from cycle to cycle to see whether they are getting stronger. The program's weights themselves still come from the training max, not from this estimate: see [the 5/3/1 training max](https://loadpr.com/guide/531-training-max/), or build a whole cycle with the [5/3/1 calculator](https://loadpr.com/531-calculator/).
-
-### Getting an honest estimate from an AMRAP
-
-- **Count only full reps you finished on your own.** A rep the spotter helped with is not a rep. At 225 lb, counting it as the 8th moves the Epley estimate from 277.5 lb to 285 lb.
-- **Stop at the last good rep.** Reps with your form breaking down make a bigger number you cannot repeat next time.
-- **Keep the set under about 12 reps.** At 225 lb for 15 reps, Epley gives 337.5 lb and Brzycki 368.18 lb. The longer the set, the more it tests endurance rather than strength.
-- **Stay with one formula.** Switching formulas changes the number when your strength has not: 225 lb for 5 reps is 262.5 lb by Epley and 253.13 lb by Brzycki.
-
-The guide [how 1RM is calculated](https://loadpr.com/guide/how-to-calculate-1rm/) compares the four formulas in the calculator, and the [rep max chart](https://loadpr.com/guide/rep-max-chart/) runs them backwards, from a max to the weight for each rep count.
-
-### AMRAP sets in the LoadPR app
-
-The LoadPR app estimates a 1RM from your logged sets with the Epley formula by default. With LoadPR+ you can pick another formula, such as Brzycki. Your current PR stays separate from the estimate: it is the heaviest weight you have logged, not a formula result. More in [PR tracking](https://loadpr.com/features/pr-tracking/).
-
-### FAQ
-
-**How do I estimate my 1RM from an AMRAP set?**
-Multiply the weight by (1 + reps ÷ 30), the Epley formula. An AMRAP of 225 lb for 8 reps gives an estimated 1RM of 285 lb.
-
-**What is my max if I can do 225 lb for 5 reps?**
-About 262.5 lb by Epley and 253.13 lb by Brzycki.
-
-**What is my 1RM if I lift 100 kg for 8 reps?**
-About 126.67 kg by Epley and 124.14 kg by Brzycki.
-
-**Does a rep with a spotter's help count in an AMRAP set?**
-No. Count only reps you finished on your own. A spotted 8th rep at 225 lb would lift the Epley estimate from 277.5 lb to 285 lb.
-
-**Is a 15-rep AMRAP set good for estimating a 1RM?**
-It is less reliable than a shorter set. For 225 lb lifted 15 times, Epley gives 337.5 lb and Brzycki gives 368.18 lb.
-
----
-
-## Loading kg plates in a lb gym
-
-URL: https://loadpr.com/plate-calculator/kg-plates-in-a-lb-gym/
-
-A 20 kg plate weighs 44.09 lb, not 45 lb, so kg plates on a pound bar never add up to a round pound number. Two 20 kg plates on each side of a 45 lb bar make 221.37 lb (100.41 kg), not 225 lb. Count the 45 lb bar as 20.41 kg, work in kilos, and convert the total once at the end. The calculator below opens in kg with 100 kg on a 20 kg bar.
-
-### Example: two 20 kg plates on each side of a 45 lb bar
-
-Your gym has pound bars, but the bumpers on the platform are kilo plates. You put two blue 20 kg plates on each side of a 45 lb bar. Count it in kilos first:
-
-- The bar: 45 lb is **20.41 kg**.
-- The plates: 2 × (20 + 20) = 80 kg.
-- The total: 20.41 + 80 = **100.41 kg**, which is **221.37 lb**.
-
-That is the bar most lifters would call "two plates", but it is not 225 lb. Log it as 221.37 lb, or as 100.41 kg if your program is in kilos.
-
-### 20 kg plates vs 45 lb plates on a 45 lb bar
-
-The gap grows with every pair you add, because each 20 kg plate is 44.09 lb:
-
-| Per side | With 20 kg plates | With 45 lb plates |
-|---|---|---|
-| 1 plate | 133.18 lb (60.41 kg) | 135 lb |
-| 2 plates | 221.37 lb (100.41 kg) | 225 lb |
-| 3 plates | 309.55 lb (140.41 kg) | 315 lb |
-| 4 plates | 397.74 lb (180.41 kg) | 405 lb |
-
-At four plates a side the kilo bar is 397.74 lb against 405 lb for the pound bar. That matters when you compare a lift with a PR set on pound plates.
-
-### Loading a pound target with kg plates
-
-Your program says 225 lb, and the only plates free are kilo plates. 225 lb is 102.06 kg. On a 45 lb bar (20.41 kg) with standard kg plates, the two nearest loads are:
-
-- **100.41 kg (221.37 lb)**: a 25 and a 15 on each side, or two 20s.
-- **102.91 kg (226.88 lb)**: a 25, a 15 and a 1.25 on each side.
-
-No mix of kg plates makes exactly 225 lb, so pick the closer side for your set. In the calculator, switch to kg, choose a custom bar of 20.41 kg and enter 102.06 as the target to see both options.
-
-### A kilo program on a pound bar
-
-If your program is written in kilos, load the plates as if the bar were 20 kg and remember the bar is a little heavier. For 100 kg, a 25 and a 15 on each side make 100 kg on a 20 kg bar and **100.41 kg** on a 45 lb bar. For most sets that difference doesn't matter. Just log the real total so your next PR compares like with like.
-
-### Mixing kg and lb plates on one bar
-
-When the rack runs out, you may end up with a kilo bumper and a pound plate on the same side. Convert each plate to one unit before you add. A 45 lb bar with a 20 kg bumper and a 25 lb plate on each side:
-
-- One side: 44.09 + 25 lb.
-- Total: 45 + 2 × (44.09 + 25) = **183.18 lb**, which is 83.09 kg.
-
-Load the same plates in the same order on both sides so the bar stays balanced. [What's on the bar](https://loadpr.com/whats-on-the-bar/) adds up a loaded bar for you, and [how to count the weight on a barbell](https://loadpr.com/guide/count-weight-on-a-barbell/) covers the method.
-
-### Kilo plates in pounds
-
-The plates you will meet most often in a mixed gym: a 20 kg plate is 44.09 lb and a 25 kg plate is 55.12 lb, so the red 25 is heavier than a 45 lb plate. The full list for every plate, from 1.25 kg to 45 lb, is in [how much a plate weighs](https://loadpr.com/guide/how-much-does-a-plate-weigh/), and the [kg to lb converter](https://loadpr.com/kg-to-lb/) handles any other weight.
-
-### Common mistakes
-
-- **Counting a 20 kg plate as 45 lb.** It is 44.09 lb, and with four on each side the bar is 397.74 lb, not 405 lb.
-- **Forgetting the bar is in pounds.** A 45 lb bar is 20.41 kg, not 20 kg.
-- **Rounding each plate.** Convert the total once at the end instead of rounding every plate, so the errors don't stack.
-- **Logging the program weight instead of the bar.** If you loaded 221.37 lb, log 221.37 lb, not 225 lb.
-- **Uneven sides.** A kilo plate on one side and a pound plate on the other leaves the bar off balance. Match the plates on both ends.
-
-### FAQ
-
-**Can you use kg plates on a lb bar?**
-Yes. Olympic kilo and pound plates fit the same bar; only the totals change. Two 20 kg plates on each side of a 45 lb bar make 221.37 lb (100.41 kg).
-
-**How much is two 20 kg plates on each side of a 45 lb bar?**
-221.37 lb, which is 100.41 kg: 20.41 kg of bar plus 80 kg of plates. Two 45 lb plates on each side would be 225 lb.
-
-**How do I load 225 lb with kg plates?**
-You can't make it exactly. On a 45 lb bar, a 25 and a 15 kg plate on each side make 221.37 lb, and adding a 1.25 kg plate on each side makes 226.88 lb.
-
-**Can you mix kg and lb plates on the same bar?**
-Yes, as long as both sides match. Convert each plate first: a 20 kg bumper and a 25 lb plate on each side of a 45 lb bar make 183.18 lb.
-
----
-
-## What percentage is Boring But Big in 5/3/1?
-
-URL: https://loadpr.com/531-calculator/boring-but-big-percentages/
-
-Boring But Big (BBB) is 5 sets of 10 reps at 50% of your 5/3/1 training max, done after the main sets of the day. With a 315 lb squat max the training max is 283.5 lb, so every BBB set is 141.75 lb exact, loaded as 140 lb: a 45 and a 2.5 on each side of a 45 lb bar. The calculator below adds the BBB sets to every week when you pick Boring But Big as the supplemental work.
-
-### Example: BBB weights from a 315 lb squat
-
-Your squat max is 315 lb. Work out the BBB weight in three steps:
-
-- Take the training max, 90% of the 1RM: 315 × 90% = **283.5 lb**.
-- Take 50% of the training max: 283.5 × 50% = 141.75 lb.
-- Round to a weight you can load: **140 lb**, a 45 and a 2.5 on each side of a 45 lb bar.
-
-That is 5 sets of 10 at 140 lb, 50 reps in all, after the main sets. The BBB weight stays the same in weeks 1, 2 and 3 while the main sets change:
-
-| Week | Top set | BBB |
-|---|---|---|
-| 1 (5s) | 85% × 5+: 240 lb | 5 × 10 at 140 lb |
-| 2 (3s) | 90% × 3+: 255 lb | 5 × 10 at 140 lb |
-| 3 (5/3/1) | 95% × 1+: 270 lb | 5 × 10 at 140 lb |
-| 4 (deload) | 60% × 5: 170 lb | none |
-
-The deload week keeps only its three light sets, with no supplemental work.
-
-### BBB at 50, 60 and 70%
-
-Some versions of Boring But Big raise the percentage over consecutive cycles, for example 50%, then 60%, then 70% of the training max, so the 5 sets of 10 get heavier while the main work goes on. Use the percentage your version of the program prescribes. From the same 283.5 lb training max, rounded to pound plates on a 45 lb bar:
-
-| BBB at | Exact weight | Load | Plates on each side |
-|---|---|---|---|
-| 50% of TM | 141.75 lb | 140 lb | 45, 2.5 |
-| 60% of TM | 170.1 lb | 170 lb | 45, 10, 5, 2.5 |
-| 70% of TM | 198.45 lb | 200 lb | 45, 25, 5, 2.5 |
-
-The 5/3/1 calculator below uses 50%. For 60% or 70%, type your training max into the [1RM percentage calculator](https://loadpr.com/1rm-percentage-calculator/) and read the row you need.
-
-### The same in kilos: a 140 kg squat
-
-A 140 kg squat max gives a training max of 140 × 90% = **126 kg**. With kilo plates on a 20 kg bar:
-
-| BBB at | Exact weight | Load | Plates on each side |
-|---|---|---|---|
-| 50% of TM | 63 kg | 62.5 kg | 20, 1.25 |
-| 60% of TM | 75.6 kg | 75 kg | 25, 2.5 |
-| 70% of TM | 88.2 kg | 87.5 kg | 25, 5, 2.5, 1.25 |
-
-After the cycle the squat training max goes up 5 kg to 131 kg, and the BBB sets are worked out again from the new number.
-
-### Training max at 85%
-
-If you set the training max at 85% of your 1RM, as Wendler's later books often do, the BBB sets come out lighter too. From the same 315 lb squat the training max is 267.75 lb, and 50% of it is 133.88 lb, loaded as **135 lb**: one 45 on each side. The [5/3/1 training max guide](https://loadpr.com/guide/531-training-max/) compares the 90% and 85% versions.
-
-### Boring But Big vs First Set Last
-
-Both are supplemental work after the main sets. Boring But Big is 5 sets of 10 at a fixed percentage of the training max, so it adds volume at a light weight. [First Set Last](https://loadpr.com/531-calculator/fsl-and-joker-sets/) repeats the first working set of the week for 5 sets of 5: 65% in week 1, 70% in week 2 and 75% in week 3, so it is heavier but has half the reps. From the 283.5 lb training max, week 1 FSL is 5 × 5 at 185 lb against BBB's 5 × 10 at 140 lb. Neither runs in the deload week.
-
-### Common mistakes with BBB
-
-- **Taking 50% of the 1RM.** 50% of a 315 lb max is 157.5 lb, loaded as 160 lb, 20 lb heavier than the program's 140 lb. BBB comes from the training max.
-- **Raising the BBB weight every week.** The main sets climb from week 1 to week 3; the BBB weight stays the same until the training max changes.
-- **Doing BBB in the deload week.** The deload is only its three light sets.
-- **Loading the exact number.** 141.75 lb can't go on a bar; 140 lb can.
-- **Keeping an old training max.** When the training max goes up after a cycle, work the BBB sets out again from it. If the main sets stall instead, [lower the training max](https://loadpr.com/guide/lower-531-training-max/) and the BBB weight drops with it.
-
-### FAQ
-
-**What percentage is Boring But Big?**
-5 sets of 10 at 50% of the 5/3/1 training max. From a 315 lb squat max the training max is 283.5 lb, so BBB is 141.75 lb, loaded as 140 lb.
-
-**Is Boring But Big a percentage of the training max or the 1RM?**
-Of the training max. 50% of a 315 lb max would be 157.5 lb; 50% of its 283.5 lb training max is 141.75 lb, loaded as 140 lb.
-
-**What are the BBB weights for a 140 kg squat?**
-The training max is 126 kg, so 50% is 63 kg, loaded as 62.5 kg. At 60% it is 75 kg and at 70% it is 87.5 kg on the bar.
-
-**Do you do Boring But Big in the deload week?**
-No. The deload week keeps only its three light sets at 40%, 50% and 60% of the training max: 115, 140 and 170 lb from a 283.5 lb training max.
-
----
-
-## How do First Set Last and Joker sets work in 5/3/1?
-
-URL: https://loadpr.com/531-calculator/fsl-and-joker-sets/
-
-First Set Last (FSL) is supplemental work in 5/3/1: after the main sets you go back to the first working set of the week and repeat it, most often for 5 sets of 5, at 65% of the training max in week 1, 70% in week 2 and 75% in week 3. Joker sets are optional heavier sets after the top set, in jumps of about 5 to 10% of the training max, for the same reps as the top set. From a 405 lb deadlift max the training max is 364.5 lb, so week 1 FSL is 5 × 5 at 235 lb, and a Joker single at 100% in week 3 is 365 lb. The calculator below adds the FSL sets to every week when you pick First Set Last as the supplemental work.
-
-### Example: FSL weights from a 405 lb deadlift
-
-Your deadlift max is 405 lb. Work out the First Set Last weight in three steps:
-
-- Take the training max, 90% of the 1RM: 405 × 90% = **364.5 lb**.
-- Take the week's first-set percentage of the training max: in week 1, 364.5 × 65% = 236.93 lb.
-- Round to a weight you can load: **235 lb**, two 45s and a 5 on each side of a 45 lb bar.
-
-Unlike Boring But Big, the FSL weight changes every week, because the first set of each week changes:
-
-| Week | First set | FSL | Plates on each side |
-|---|---|---|---|
-| 1 (5s) | 65%: 236.93 lb | 5 × 5 at 235 lb | 45, 45, 5 |
-| 2 (3s) | 70%: 255.15 lb | 5 × 5 at 255 lb | 45, 45, 10, 5 |
-| 3 (5/3/1) | 75%: 273.38 lb | 5 × 5 at 275 lb | 45, 45, 25 |
-| 4 (deload) | none | none | none |
-
-In weeks 2 and 3 the FSL sets are 5 reps, even though the first set of week 2 is done for 3. Some versions of the program change the sets and reps of FSL; the weight is always the first set's percentage.
-
-### What Joker sets are
-
-Joker sets are extra sets after the last main set, added only on days when the top set moves fast and feels easy. Each one is heavier than the set before it, and you do the same reps as the week's top set: triples in the 3s week, singles in the 5/3/1 week, where most versions use them. You stop as soon as the bar slows down or your form changes, so a day can have one Joker set, a few or none. They are optional, and they never change the training max: that still goes up by the normal 5 or 10 lb after the cycle.
-
-### Joker set weights from a 364.5 lb training max
-
-Jumps of 5% of the training max, rounded to pound plates on a 45 lb bar:
-
-| Set | Exact weight | Load | Plates on each side |
-|---|---|---|---|
-| Week 2 top set, 90% × 3+ | 328.05 lb | 330 lb | 45, 45, 45, 5, 2.5 |
-| Joker, 95% × 3 | 346.28 lb | 345 lb | 45, 45, 45, 10, 5 |
-| Joker, 100% × 3 | 364.5 lb | 365 lb | 45, 45, 45, 25 |
-| Week 3 top set, 95% × 1+ | 346.28 lb | 345 lb | 45, 45, 45, 10, 5 |
-| Joker, 100% × 1 | 364.5 lb | 365 lb | 45, 45, 45, 25 |
-| Joker, 105% × 1 | 382.73 lb | 385 lb | 45, 45, 45, 35 |
-
-Even the 105% single, 385 lb, is still 20 lb under the 405 lb max. For other percentages, type your training max into the [1RM percentage calculator](https://loadpr.com/1rm-percentage-calculator/) and read the row you need.
-
-### The order of a day with Joker sets and FSL
-
-Joker sets come straight after the main sets, and FSL comes last. Week 3 of the deadlift from the 364.5 lb training max:
-
-- Warm-ups: 145 lb × 5, 180 lb × 5, 220 lb × 3.
-- Main sets: 275 lb × 5, 310 lb × 3, 345 lb × 1+.
-- Joker sets, if the single was fast: 365 lb × 1, then 385 lb × 1.
-- First Set Last: 5 × 5 at 275 lb.
-
-Doing FSL before the Joker sets would tire you for the heavy singles, which is why it goes at the end.
-
-### The same in kilos: a 140 kg squat
-
-A 140 kg squat max gives a training max of 140 × 90% = **126 kg**. With kilo plates on a 20 kg bar, FSL is 5 × 5 at 82.5 kg in week 1 (exact 81.9 kg), 87.5 kg in week 2 (88.2 kg) and 95 kg in week 3 (94.5 kg). Week 3's top single at 95% is 120 kg, and Joker singles at 100% and 105% are 125 kg (25, 25 and 2.5 on each side) and 132.5 kg (exact 132.3 kg).
-
-### FSL vs Boring But Big
-
-Both are supplemental work done after the main sets. From the same 364.5 lb training max, week 1 FSL is 5 × 5 at 235 lb, while [Boring But Big](https://loadpr.com/531-calculator/boring-but-big-percentages/) is 5 × 10 at 50%, 182.25 lb exact, loaded as 180 lb. FSL is heavier with half the reps; BBB adds more volume at a light weight. Neither runs in the deload week.
-
-### Common mistakes with FSL and Joker sets
-
-- **Taking FSL from the 1RM.** 65% of a 405 lb max is 263.25 lb, loaded as 265 lb, 30 lb more than the program's 235 lb. FSL comes from the training max.
-- **Keeping week 1's FSL weight all cycle.** It follows the first set: 235, 255 and 275 lb from a 364.5 lb training max.
-- **Doing Joker sets after a slow top set.** They are for days when the top set was easy. After a grinding single, go straight to FSL.
-- **Raising the training max from a Joker single.** A 385 lb single doesn't change the 364.5 lb training max; add the normal increase after the cycle.
-- **Loading the exact number.** 382.73 lb can't go on a bar; 385 lb can.
-
-### FAQ
-
-**What is First Set Last in 5/3/1?**
-Supplemental work that repeats the first working set of the week, most often for 5 sets of 5: 65%, 70% and 75% of the training max in weeks 1 to 3. From a 364.5 lb training max that is 235, 255 and 275 lb.
-
-**What percentage are 5/3/1 Joker sets?**
-Jumps of about 5 to 10% of the training max above the top set, for the same reps. After a 95% single from a 364.5 lb training max, Joker singles at 100% and 105% are 365 lb and 385 lb.
-
-**Do Joker sets come before or after First Set Last?**
-Before. The order is warm-ups, main sets, Joker sets, then FSL: in week 3 from a 364.5 lb training max, 345 lb × 1+, Jokers at 365 and 385 lb, then 5 × 5 at 275 lb.
-
-**What are the FSL weights for a 140 kg squat?**
-The training max is 126 kg, so FSL is 5 × 5 at 82.5 kg in week 1, 87.5 kg in week 2 and 95 kg in week 3, on a 20 kg bar.
-
----
-
-## What are the warm-up sets in 5/3/1?
-
-URL: https://loadpr.com/warmup-calculator/wendler-531-warm-up-sets/
-
-The 5/3/1 warm-up is three sets before the main sets: 40% of the training max for 5 reps, 50% for 5 and 60% for 3. From a 405 lb deadlift max the training max is 364.5 lb, so the warm-ups are 145 lb × 5, 180 lb × 5 and 220 lb × 3, loaded on a 45 lb bar. They are the same in weeks 1, 2 and 3; only the main sets change. The warmup calculator below builds a general ramp from any weight; the steps further down show how to read the 5/3/1 sets from it.
-
-### Example: warm-ups for a 405 lb deadlift
-
-Your deadlift max is 405 lb. Work out the warm-ups in three steps:
-
-- Take the training max, 90% of the 1RM: 405 × 90% = **364.5 lb**.
-- Take 40%, 50% and 60% of the training max: 145.8, 182.25 and 218.7 lb.
-- Round each to a weight you can load with pound plates on a 45 lb bar.
-
-| Warm-up | Exact weight | Load × reps | Plates on each side |
-|---|---|---|---|
-| 40% of TM | 145.8 lb | 145 lb × 5 | 45, 5 |
-| 50% of TM | 182.25 lb | 180 lb × 5 | 45, 10, 10, 2.5 |
-| 60% of TM | 218.7 lb | 220 lb × 3 | 45, 35, 5, 2.5 |
-
-The first main set of week 1 is 65% × 5, 235 lb (45, 45 and 5 on each side), so the last warm-up leaves a 15 lb jump to the work.
-
-### The warm-ups in every week of the cycle
-
-The warm-up stays the same while the main sets climb. From the same 364.5 lb training max:
-
-| Week | Warm-ups | Main sets |
-|---|---|---|
-| 1 (5s) | 145 × 5, 180 × 5, 220 × 3 | 235 × 5, 275 × 5, 310 × 5+ |
-| 2 (3s) | 145 × 5, 180 × 5, 220 × 3 | 255 × 3, 290 × 3, 330 × 3+ |
-| 3 (5/3/1) | 145 × 5, 180 × 5, 220 × 3 | 275 × 5, 310 × 3, 345 × 1+ |
-| 4 (deload) | none | 145 × 5, 180 × 5, 220 × 5 |
-
-All weights in lb. The deload week has no separate warm-up: its three sets are the same 40%, 50% and 60% of the training max, with 5 reps on the last set instead of 3. The [5/3/1 calculator](https://loadpr.com/531-calculator/) lists the warm-ups above the main sets of weeks 1 to 3, with the plates for each.
-
-### Using the warmup calculator for 5/3/1
-
-The calculator on this page builds a general ramp: 40%, 60%, 75% and 85% of the weight you enter. To read the 5/3/1 warm-ups from it, enter your training max, not your work set. From 364.5 lb it gives 145 lb at 40% and 220 lb at 60%, the first and last 5/3/1 warm-ups. Then:
-
-- add the 50% set in between yourself: 180 lb for 5;
-- do the 60% set for 3 reps, not 5;
-- skip the 75% and 85% rows, because in 5/3/1 those weights belong to the main sets.
-
-To get every warm-up and main set with their plates in one table instead, use the [5/3/1 calculator](https://loadpr.com/531-calculator/).
-
-### The same in kilos: a 140 kg squat
-
-A 140 kg squat max gives a training max of 140 × 90% = **126 kg**. With kilo plates on a 20 kg bar:
-
-| Warm-up | Exact weight | Load × reps | Plates on each side |
-|---|---|---|---|
-| 40% of TM | 50.4 kg | 50 kg × 5 | 15 |
-| 50% of TM | 63 kg | 62.5 kg × 5 | 20, 1.25 |
-| 60% of TM | 75.6 kg | 75 kg × 3 | 25, 2.5 |
-
-The first main set of week 1 is 65%, 82.5 kg.
-
-### Bench press: warm-ups from a 225 lb max
-
-The warm-up works the same for the upper-body lifts. A 225 lb bench max gives a 202.5 lb training max, so the warm-ups are **80 lb × 5** (10, 5 and 2.5 on each side), **100 lb × 5** (25 and 2.5) and **120 lb × 3** (35 and 2.5). The exact values are 81, 101.25 and 121.5 lb.
-
-### Training max at 85%
-
-If you set the training max at 85% of your 1RM, as Wendler's later books often do, the warm-ups come out lighter too. From the 405 lb deadlift the training max is 344.25 lb, and the warm-ups are 140 lb × 5 (45 and 2.5 on each side), 170 lb × 5 (45, 10, 5 and 2.5) and 205 lb × 3 (45 and 35). The [5/3/1 training max guide](https://loadpr.com/guide/531-training-max/) compares the 90% and 85% versions.
-
-### After the cycle the warm-ups go up
-
-The warm-ups follow the training max. When the deadlift training max goes up 10 lb, from 364.5 to 374.5 lb, the next cycle's warm-ups are 150 lb × 5, 185 lb × 5 and 225 lb × 3: a 45 and a 25 on each side for the second set, and two 45s for the third.
-
-### Common mistakes with 5/3/1 warm-ups
-
-- **Taking the percentages from the 1RM.** 40%, 50% and 60% of a 405 lb max are 162, 202.5 and 243 lb, each heavier than the program's 145.8, 182.25 and 218.7 lb. The warm-ups come from the training max.
-- **Doing the last warm-up for 5.** In weeks 1 to 3 the 60% set is 3 reps; 5 reps at 60% belongs to the deload week.
-- **Adding a warm-up to the deload.** The deload sets already are the 40%, 50% and 60% weights.
-- **Loading the exact number.** 182.25 lb can't go on a bar; 180 lb can.
-- **Keeping last cycle's warm-ups.** Work them out again whenever the training max changes.
-
-### FAQ
-
-**What are the 5/3/1 warm-up percentages?**
-40% of the training max for 5 reps, 50% for 5 and 60% for 3. From a 364.5 lb training max that is 145, 180 and 220 lb.
-
-**Are 5/3/1 warm-ups a percentage of the training max or the 1RM?**
-Of the training max. From a 405 lb deadlift max the training max is 364.5 lb, so the warm-ups are 145, 180 and 220 lb, not 162, 202.5 and 243 lb.
-
-**What are the 5/3/1 warm-ups for a 140 kg squat?**
-The training max is 126 kg, so the warm-ups are 50 kg × 5, 62.5 kg × 5 and 75 kg × 3 on a 20 kg bar.
-
-**Do you do the 5/3/1 warm-up sets in the deload week?**
-No. The deload week's three sets are 40%, 50% and 60% of the training max for 5 reps each: 145, 180 and 220 lb from a 364.5 lb training max.
-
-**What plates go on the bar for 5/3/1 warm-ups from a 405 lb deadlift?**
-On a 45 lb bar, each side: 45 and 5 for 145 lb; 45, 10, 10 and 2.5 for 180 lb; 45, 35, 5 and 2.5 for 220 lb.
 
 # App features
 
