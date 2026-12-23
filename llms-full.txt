@@ -308,9 +308,9 @@ It depends on the machine. Many are around 15–25 lb, and counterbalanced ones 
 
 URL: https://loadpr.com/guide/plates-on-each-side/
 
-Updated 2026-12-07
+Updated 2026-12-23
 
-**Short answer: 6 plates on each side is 585 lb (265.35 kg): six 45 lb plates on each side of a 45 lb bar.** Fewer plates work the same way: 1 plate on each side is 135 lb, 2 plates are 225 lb, 3 plates are 315 lb, 4 plates are 405 lb and 5 plates are 495 lb. In the gym, "a plate" means one 45 lb plate (a 20 kg plate in a kilo gym), and lifters count the plates on one side of the bar. In kilos, 2 plates on each side of a 20 kg bar is 100 kg, and 6 plates on each side is 260 kg.
+**Short answer: 6 plates on each side is 585 lb (265.35 kg): six 45 lb plates on each side of a 45 lb bar.** Fewer plates work the same way: 4 plates on each side is 405 lb (183.7 kg), and 1 plate is 135 lb, 2 plates are 225 lb, 3 plates are 315 lb and 5 plates are 495 lb. In the gym, "a plate" means one 45 lb plate (a 20 kg plate in a kilo gym), and lifters count the plates on one side of the bar. In kilos, 2 plates on each side of a 20 kg bar is 100 kg, and 6 plates on each side is 260 kg.
 
 ### How to work it out: 3 plates on each side
 
@@ -321,6 +321,18 @@ Add the plates on one side, double that for both sides, then add the bar:
 - Add the bar: 270 + 45 = **315 lb**.
 
 The same steps work for any count: 1 plate is 45 + 2 × 45 = 135 lb, and 2 plates are 45 + 2 × 90 = 225 lb. Every extra 45 lb plate on each side adds 90 lb to the bar, because it goes on both ends.
+
+### How much is 4 plates on each side?
+
+**4 plates on each side is 405 lb** (183.7 kg): four 45 lb plates on each side of a 45 lb bar, eight plates on the bar in all.
+
+- Plates on one side: 4 × 45 = 180 lb.
+- Both sides: 2 × 180 = 360 lb.
+- Add the bar: 360 + 45 = **405 lb**.
+
+A 4 plate bench press, squat or deadlift is the same 405 lb when the bar is a 45 lb Olympic bar. On a 33 lb (15 kg) women's bar, four 45s on each side are 393 lb. In a kilo gym, four 20 kg plates on each side of a 20 kg bar make 180 kg, which is 396.83 lb.
+
+"4 red plates on each side" means 25 kg plates, which are red in the competition colors (see [Olympic plate colors](https://loadpr.com/guide/olympic-plate-colors/)). Four 25 kg plates on each side of a 20 kg bar make 220 kg, which is 485.02 lb. On a plate-loaded leg press there is no bar, so four 45s on each side are 360 lb of plates plus the sled.
 
 ### Plates on each side in pounds
 
