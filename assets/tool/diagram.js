@@ -3,9 +3,9 @@ import { colorFor } from '../engine/presets.js';
 const esc = (str) => String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 
 // The app's plate visual (Disques/.../PlateVisualView.swift) as an SVG string:
-// ONE side of the bar, sleeve → collar → plates smallest to largest, every
-// plate sized by sqrt(weight / reference) in both height and width, so the
-// biggest plate sits on the outside. Same metrics as the app: 120 pt max
+// ONE side of the bar, collar → plates largest to smallest, the way a bar is
+// loaded: the heaviest plate against the collar, change plates outside. Every
+// plate is sized by sqrt(weight / reference) in both height and width. Same metrics as the app: 120 pt max
 // height, 40 pt max width, 3 pt between plates, 6 pt corners, a light material
 // wash, a thin white edge (stronger in dark mode, see .plate-edge in site.css)
 // and a soft glow in the plate's own color.
@@ -24,13 +24,13 @@ function size(w, ref, max, min) {
 
 export function renderDiagram(plates, { unit = 'kg', label = '' } = {}) {
   const ref = unit === 'lb' ? 45 : 20;
-  const asc = [...plates].sort((a, b) => a - b);
+  const order = [...plates].sort((a, b) => b - a);
   const H = MAX_H * 1.2;
   const cy = H / 2;
 
   let x = SLEEVE_W + COLLAR_W + COLLAR_GAP;
   const glows = new Map();
-  const rects = asc.map((w, i) => {
+  const rects = order.map((w, i) => {
     const pw = size(w, ref, MAX_W, MIN_W);
     const ph = size(w, ref, MAX_H, MIN_H);
     const fill = colorFor(w, unit);

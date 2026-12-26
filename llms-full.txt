@@ -26,6 +26,23 @@ A barbell is loaded symmetrically: every plate you put on one side goes on the o
 
 Under the IWF standard, competition plates follow a color code: **25 kg red, 20 kg blue, 15 kg yellow, 10 kg green**. Our diagram uses the LoadPR app's own colors instead (25 kg blue, 20 kg teal, 15 kg yellow, 10 kg orange), so it matches what you see in the app.
 
+### FAQ
+
+**How do I work out plates per side by hand?**
+Subtract the bar from the target and halve what is left. Then fill that number with plates, heaviest first.
+
+**Which plate goes on the bar first?**
+The heaviest, against the collar, then the next size down. The small change plates go on last, so they are the first to come off when the weight changes.
+
+**What if my gym has no 35 lb plates?**
+Open Available plates and untick the 35. The calculator builds the load from the plates that are left.
+
+**Does the calculator count the collars?**
+Only if you enter them. Type the weight of one collar in the collars field, or leave it at zero for light spring clips.
+
+**Can I send a load to my training partner?**
+Yes. Copy link to this load gives you a link that opens the calculator on the same weight.
+
 ---
 
 ## One-rep max (1RM) calculator
@@ -46,6 +63,20 @@ An AMRAP set (as many reps as possible) is exactly the weight and reps this calc
 - **Stop at the last good rep.** Reps with your form breaking down make a bigger number you can't repeat next time.
 - **Keep the set under about 12 reps.** Longer sets test endurance more than strength.
 
+### FAQ
+
+**How many reps should I enter in a 1RM calculator?**
+A set of 2 to 10 reps that was hard to finish. A single needs no formula: it is your 1RM.
+
+**Is an estimated max as good as a tested one?**
+No. It is a prediction from a set you finished. Use it to plan your training, and test a heavy single when you need the real number.
+
+**Can I use one estimate for every lift?**
+No. The formula works for any barbell lift, but a squat set says nothing about your bench. Enter each lift on its own.
+
+**What do I do with the percentage table?**
+Find the percentage your program asks for, read the weight in that row, and load the closest one your plates can make.
+
 ---
 
 ## Warmup set calculator
@@ -57,6 +88,20 @@ Enter your working weight and we'll build your warmup sets, rounded to the neare
 ### Why warm up progressively
 
 Raising the weight step by step primes your nervous system and joints without building fatigue. A good warmup doesn't tire you out: it leaves you ready for your working set.
+
+### FAQ
+
+**Which weight do I enter in the warmup calculator?**
+The weight of your first working set, not your max.
+
+**How long should I rest between warm-up sets?**
+While the bar is light, about as long as it takes to change the plates. Take a longer break before the first working set.
+
+**Can I skip a warm-up step?**
+Yes, when the working weight is light. If two steps round to almost the same load, do one of them.
+
+**Should I warm up the same way for every lift?**
+The first lift of the day needs the full ramp. For a second lift that uses the same muscles, one or two steps are often enough.
 
 ---
 
@@ -93,6 +138,20 @@ Convert between kilograms and pounds instantly. Perfect for reading a program wr
 
 A 45 lb plate (20.41 kg) is a bit heavier than a 20 kg plate, and the 1.25 kg plate, the smallest standard kilo plate, is slightly heavier than a 2.5 lb plate.
 
+### FAQ
+
+**How do I convert kg to lb in my head?**
+Double it and add 10%. 100 kg becomes 200 + 20 = 220 lb, and the exact number is 220.46 lb.
+
+**How do I convert lb to kg in my head?**
+Halve it and take off 10%. 225 lb becomes 112.5 − 11.25 = 101.25 kg, and the exact number is 102.06 kg.
+
+**Is 225 lb the same as 100 kg?**
+Close, but no. 225 lb is 102.06 kg, and 100 kg is 220.46 lb.
+
+**How much is a 2.5 kg plate in pounds?**
+5.51 lb. A pair, one on each side, adds 11.02 lb to the bar.
+
 ---
 
 ## 1RM percentage calculator
@@ -125,6 +184,20 @@ Each load is rounded to the nearest weight with standard plates on a 45 lb or 20
 
 Programs written in percentages often put heavy sets above 80% of your max and volume or technique work below it. Pick the range and step that match your program: 5% for a quick overview, 2.5% for finer steps.
 
+### FAQ
+
+**What is 75% of a 225 lb max?**
+168.75 lb. The closest load on a 45 lb bar is 170 lb: a 45, a 10, a 5 and a 2.5 on each side.
+
+**Should percentages come from a tested or an estimated max?**
+From the one your program names. If it doesn't say, the heaviest weight you have really lifted is the safer base.
+
+**Can I see 2.5% steps?**
+Yes. Set the step to 2.5% and choose where the table starts and ends.
+
+**Why does the table show two weights in each row?**
+The first is the exact percentage. The second is the closest weight your plates can make, and that is the one to load.
+
 ---
 
 ## What's on the bar? Loaded barbell calculator
@@ -151,6 +224,20 @@ Don't double one side. Add both sides separately, then the bar, and fix the load
 
 A 20 kg plate is 44.09 lb, so a bar loaded in kilos almost never reads as a round number in pounds. Convert every plate to one unit before you add: a 45 lb bar with one 20 kg plate on each side is 45 + 2 × 44.09 = **133.18 lb**, not 135 lb, or 20.41 + 2 × 20 = 60.41 kg. The total above is shown in both units so you can compare it with your program; [how much a plate weighs](https://loadpr.com/guide/how-much-does-a-plate-weigh/) lists every plate in both units.
 
+### FAQ
+
+**Do I add the bar myself?**
+No. Pick the bar and the calculator adds it. You only count the plates on one side.
+
+**How much is a bar with a 45 and a 25 on each side?**
+185 lb on a 45 lb bar: 70 lb on each side, 140 lb of plates, plus the bar.
+
+**What if I can't read the number on a plate?**
+Compare its size with a marked plate, or put it on a bathroom scale. Color only tells you the weight on competition plates.
+
+**What if the bar isn't 45 lb?**
+Pick another bar from the list, or choose Custom and type its weight.
+
 ---
 
 ## Home gym plate calculator
@@ -166,6 +253,20 @@ With two 25 kg and four 15 kg plates, 80 kg on a 20 kg bar needs 30 kg per side.
 ### Count plates, not pairs
 
 Enter the total number of plates you own of each size. Each side needs its own plate, so three 10 kg plates still give you one pair.
+
+### FAQ
+
+**Do I enter plates per side or in total?**
+In total. If you own four 10s, enter 4 and the calculator puts up to two on each side.
+
+**Why does it ignore my odd plate?**
+Each side needs its own. A plate without a twin can't go on a balanced bar.
+
+**What if my plates can't make the weight?**
+You get the closest load below and above. If one more pair would make it exact, the calculator names that pair.
+
+**Does the calculator remember my plates?**
+Yes, in this browser on this device. Nothing is sent anywhere.
 
 ---
 
@@ -193,23 +294,41 @@ Weeks 1 to 3 start with three warm-ups taken from the training max, not the 1RM:
 
 **Joker sets** are optional heavier sets after the top set, only on days when it moved fast: jumps of about 5 to 10% of the training max, for the same reps as the top set, stopping as soon as the bar slows. After week 3's 95% single of 345 lb, Jokers at 100% and 105% of the 364.5 lb training max are 365 and 385 lb. They never change the training max, which still goes up by the normal amount after the cycle. The order of a day: warm-ups, main sets, Joker sets, then FSL or BBB.
 
+### FAQ
+
+**Do I enter my real max or my training max?**
+Your real or estimated one-rep max. The calculator takes 90% of it, or 85% if you pick that. If you already know your training max, choose 100%.
+
+**What does the plus sign mean in 5/3/1?**
+On a 5+, 3+ or 1+ set, do at least that many reps, then as many more as you can with good form.
+
+**Does it work for all four main lifts?**
+Yes. Pick the lift, so the next cycle goes up by the right amount: 5 lb for the bench press and overhead press, 10 lb for the squat and deadlift.
+
+**What happens in week 4?**
+A deload: 40, 50 and 60% of the training max for 5 reps each, with no plus set.
+
 # Guides
 
 ## Olympic plate colors: the complete guide
 
 URL: https://loadpr.com/guide/olympic-plate-colors/
 
-Updated 2026-11-30
+Updated 2026-12-25
 
 Competition plates follow the color code of the International Weightlifting Federation (IWF). Knowing the colors lets you read the load on a bar without walking over to check the numbers. To turn the plates you see into a total, use [what's on the bar](https://loadpr.com/whats-on-the-bar/).
 
 ### Main plates
 
-- **25 kg — red** (55 lb)
-- **20 kg — blue** (44 lb)
-- **15 kg — yellow** (33 lb)
-- **10 kg — green** (22 lb)
-- **5 kg — white** (11 lb)
+The last column is what a 20 kg bar weighs with one plate of that color on each side.
+
+| Color | Weight | In pounds | 20 kg bar, one per side |
+|---|---|---|---|
+| Red | 25 kg | 55 lb | 70 kg |
+| Blue | 20 kg | 44 lb | 60 kg |
+| Yellow | 15 kg | 33 lb | 50 kg |
+| Green | 10 kg | 22 lb | 40 kg |
+| White | 5 kg | 11 lb | 30 kg |
 
 ### Change plates
 
@@ -2159,6 +2278,8 @@ That is all you need to load the bar. Put the plates from the drawing on one sle
 
 Under the drawing, LoadPR names the plate set it used, such as Standard (lbs), so you always know which bar and plates the answer assumes.
 
+It draws the bar for any of these:
+
 ### How the plates are chosen
 
 LoadPR takes the weight, removes the bar and splits what is left in two. Then it looks for plates that add up to exactly that amount per side. When more than one set of plates works, it picks the one with the most large plates, which is how most lifters load: big plates first, change plates last.
@@ -2184,10 +2305,6 @@ Two of each per side changes some answers compared with a gym that has a stack o
 If a target is heavier than the set can load, LoadPR shows the heaviest load the plates allow and adds a note with the real target, instead of quietly showing a smaller number.
 
 With LoadPR+ you set up your own gyms: the bar, the plates and how many of each the gym has. Every answer then uses the plates that are really on the rack.
-
-### When it helps
-
-Between sets, when the next weight is a number on a program and you have a minute and a half to get it on the bar. In a gym you do not know, where the plates are not the ones you are used to. When you train in pounds and the program is written in kilograms, or the other way round.
 
 ### On Apple Watch and with Siri
 
@@ -2643,10 +2760,6 @@ One difference is the base. The iPhone's percentage wheel works from the lift's 
 ### Requirements
 
 The watch app needs an Apple Watch with watchOS 11 or later, paired with an iPhone that runs LoadPR on iOS 26 or later. There is nothing extra to buy for it.
-
-### When it helps
-
-At the rack, with the phone in a bag or across the room. During percentage work, where the weight changes every set. With chalk on your hands, when a turn of the crown is easier than typing a number.
 
 ### FAQ
 

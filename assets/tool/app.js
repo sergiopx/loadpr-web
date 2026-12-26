@@ -4,6 +4,7 @@ import {
   KG_PLATES, LB_PLATES, BAR_PRESETS, colorFor, fiveThreeOne, TM_PERCENTS,
 } from '../engine/index.js';
 import { renderDiagram, groupPlates } from './diagram.js';
+import { heroPhone } from './hero.js';
 
 // Trust boundary: the only HTML this file injects is (a) SVG built by the engine
 // from numeric plate weights and (b) strings authored in our own locale JSON at
@@ -120,6 +121,9 @@ function shareButton(params) {
 
 // Re-render a widget from saved state (after a unit switch).
 function remount(root, mount) { root.innerHTML = ''; mount(root); }
+
+// Form and result: stacked, or side by side when the panel is wide (.lp-duo).
+const duo = (root, out, form) => root.append(h('div', { class: 'lp-duo' }, [form, out]));
 
 // ── shared equipment state ──────────────────────────────────────────────────
 // Unit, bar, collars and the plate inventory are shared by the plate
@@ -317,10 +321,10 @@ function mountOneRepMax(root) {
   };
   [weight, reps].forEach((el) => el.addEventListener('input', go));
   formula.addEventListener('change', go);
-  root.append(h('div', { class: 'lp-form' }, [
+  duo(root, out, h('div', { class: 'lp-form' }, [
     field(t.workingWeight || s.ui.targetWeight, weight), field(t.reps, reps), field(t.formula, formula),
     shareButton(() => (Number(weight.value) > 0 && Number(reps.value) >= 1 ? { w: weight.value, r: reps.value } : null)),
-  ]), out);
+  ]));
   go();
 }
 
@@ -358,11 +362,11 @@ function mountPercentTable(root) {
   };
   orm.addEventListener('input', () => { saveState({ pctOrm: orm.value }); go(); });
   [from, to, step].forEach((el) => el.addEventListener('change', go));
-  root.append(h('div', { class: 'lp-form' }, [
+  duo(root, out, h('div', { class: 'lp-form' }, [
     field(t.oneRm, orm),
     field(s.ui.unit, unitToggle(st, () => remount(root, mountPercentTable))),
     h('div', { class: 'lp-bar-group lp-pct-range' }, [field(t.from, from), field(t.to, to), field(t.step, step)]),
-  ]), out);
+  ]));
   go();
 }
 
@@ -402,7 +406,7 @@ function mountPlateReader(root) {
     remount(root, mountPlateReader);
   } }, s.ui.reset);
 
-  root.append(h('div', { class: 'lp-form' }, [
+  duo(root, out, h('div', { class: 'lp-form' }, [
     field(s.ui.unit, unitToggle(st, () => remount(root, mountPlateReader))),
     field(s.ui.bar, barSelect(st, compute)),
     field(s.ui.collar, collarInput(st, compute)),
@@ -412,7 +416,7 @@ function mountPlateReader(root) {
       h('div', { class: 'lp-step-grid' }, steppers),
       h('div', {}, reset),
     ]),
-  ]), out);
+  ]));
   compute();
 }
 
@@ -465,13 +469,13 @@ function mountHomeGym(root) {
     ]));
   }
 
-  root.append(h('div', { class: 'lp-form' }, [
+  duo(root, out, h('div', { class: 'lp-form' }, [
     field(t.owned, inventoryGrid(st, compute)),
     field(t.target, target),
     field(s.ui.unit, unitToggle(st, () => remount(root, mountHomeGym))),
     field(s.ui.bar, barSelect(st, compute)),
     field(s.ui.collar, collarInput(st, compute)),
-  ]), out);
+  ]));
   compute();
 }
 
@@ -481,10 +485,9 @@ function mountWarmup(root) {
   const out = h('div', { class: 'lp-out' });
   const st = loadState();
   let unit = st.unit || cfg.unitDefault || 'kg';
-  const weight = h('input', { type: 'number', step: '0.5', min: '0', inputmode: 'decimal', value: st.warmW || '' });
+  const weight = h('input', { type: 'number', step: '0.5', min: '0', inputmode: 'decimal', value: st.warmW ?? exampleTarget(unit) });
   const go = () => {
     const w = Number(weight.value);
-    saveState({ warmW: weight.value });
     if (!(w > 0)) { out.innerHTML = ''; return; }
     const sets = warmupSets(w, undefined, { roundTo: unit === 'lb' ? 5 : 2.5 });
     out.innerHTML = '';
@@ -495,8 +498,8 @@ function mountWarmup(root) {
       ]))),
     ]))));
   };
-  weight.addEventListener('input', go);
-  root.append(h('div', { class: 'lp-form' }, [field(t.workingWeight, weight)]), out);
+  weight.addEventListener('input', () => { saveState({ warmW: weight.value }); go(); });
+  duo(root, out, h('div', { class: 'lp-form' }, [field(t.workingWeight, weight)]));
   go();
 }
 
@@ -505,7 +508,7 @@ function mountConverter(root) {
   const t = s.tools.converter;
   const out = h('div', { class: 'lp-out' });
   let from = 'kg';
-  const value = h('input', { type: 'number', step: '0.5', min: '0', inputmode: 'decimal' });
+  const value = h('input', { type: 'number', step: '0.5', min: '0', inputmode: 'decimal', value: EXAMPLE_TARGET.kg });
   const swap = h('button', { type: 'button', class: 'lp-seg-btn on' });
   const go = () => {
     const v = Number(value.value);
@@ -522,7 +525,7 @@ function mountConverter(root) {
   };
   swap.addEventListener('click', () => { from = from === 'kg' ? 'lb' : 'kg'; go(); });
   value.addEventListener('input', go);
-  root.append(h('div', { class: 'lp-form' }, [field(t.from + ' / ' + t.to, h('div', { class: 'lp-bar-group' }, [value, swap]))]), out);
+  duo(root, out, h('div', { class: 'lp-form' }, [field(t.from + ' / ' + t.to, h('div', { class: 'lp-bar-group' }, [value, swap]))]));
   go();
 }
 
@@ -598,39 +601,40 @@ function mountFiveThreeOne(root) {
   max.addEventListener('input', () => { saveState({ w531: { ...loadState().w531, max: max.value } }); go(); });
   [tm, lift, supp].forEach((el) => el.addEventListener('change', go));
   warm.addEventListener('change', go);
-  root.append(h('div', { class: 'lp-form' }, [
+  duo(root, out, h('div', { class: 'lp-form' }, [
     field(t.max, max),
     field(t.tm, tm),
     field(s.ui.unit, unitToggle(st, () => remount(root, mountFiveThreeOne))),
     field(s.ui.bar, barSelect(st, go)),
     h('div', { class: 'lp-bar-group lp-pct-range' }, [field(t.lift, lift), field(t.supplemental, supp)]),
     h('label', { class: 'lp-inv-row lp-531-warm' }, [warm, h('span', {}, t.warmups)]),
-  ]), out);
+  ]));
   go();
 }
 
-// ── home gallery arrows ──────────────────────────────────────────────────────
-// The buttons ship hidden; they appear only when the row overflows, page one
-// screenful at a time, and disable at either end.
-function galleryArrows() {
-  const row = document.getElementById('home-shot-row');
-  const prev = document.getElementById('shot-prev');
-  const next = document.getElementById('shot-next');
-  const scroller = row?.parentElement;
-  if (!scroller || !prev || !next) return;
-  const update = () => {
-    const max = scroller.scrollWidth - scroller.clientWidth;
-    prev.hidden = next.hidden = max <= 1;
-    prev.disabled = scroller.scrollLeft <= 1;
-    next.disabled = scroller.scrollLeft >= max - 1;
-  };
-  const page = (dir) => scroller.scrollBy({ left: dir * scroller.clientWidth * 0.8,
-    behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
-  prev.addEventListener('click', () => page(-1));
-  next.addEventListener('click', () => page(1));
-  scroller.addEventListener('scroll', update, { passive: true });
-  addEventListener('resize', update);
-  update();
+// ── light/dark switch and phone menu ────────────────────────────────────────
+// The choice is kept in localStorage and applied before paint by the script in
+// <head> (layout.js THEME_BOOT). Without a choice the system setting decides.
+function themeSwitch() {
+  const btn = document.getElementById('theme-btn');
+  if (!btn) return;
+  const root = document.documentElement;
+  const isDark = () => (root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches);
+  const sync = () => btn.setAttribute('aria-pressed', String(isDark()));
+  btn.addEventListener('click', () => {
+    const next = isDark() ? 'light' : 'dark';
+    root.dataset.theme = next;
+    try { localStorage.setItem('loadpr.theme', next); } catch {}
+    document.querySelectorAll('meta[name=theme-color]').forEach((m) => { m.content = next === 'dark' ? '#000000' : '#ffffff'; });
+    sync();
+  });
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', sync);
+  sync();
+}
+// A link to a section of the same page leaves the menu open over it.
+function menuClose() {
+  const nav = document.getElementById('site-nav');
+  nav?.addEventListener('click', (e) => { if (e.target.closest('a')) { try { nav.hidePopover(); } catch {} } });
 }
 
 // ── boot ─────────────────────────────────────────────────────────────────────
@@ -641,7 +645,9 @@ const WIDGETS = {
 
 function boot() {
   if (!cfg.embed) languageSuggestion(); // an embed speaks its host page's language
-  galleryArrows();
+  themeSwitch();
+  menuClose();
+  heroPhone();
   const root = document.getElementById('lp-app');
   if (!root) return;
   root.classList.add('lp-ready');
