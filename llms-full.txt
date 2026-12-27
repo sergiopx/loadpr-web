@@ -357,9 +357,9 @@ Blue. It's the standard Olympic plate for most working loads.
 
 URL: https://loadpr.com/guide/barbell-weights/
 
-Updated 2026-12-09
+Updated 2026-12-26
 
-**Short answer: a standard Olympic barbell weighs 45 lb (20 kg).** That's the long bar in almost every gym's squat rack, bench press and deadlift platform. The women's Olympic bar weighs 33 lb (15 kg). Every other bar is in the table below.
+**Short answer: a standard Olympic barbell weighs 45 lb (20 kg).** That's the squat bar on the rack, the bench press bar and the deadlift bar in almost every gym. The women's Olympic bar weighs 33 lb (15 kg). Every other bar is in the table below.
 
 ### Barbell weights at a glance
 
@@ -382,9 +382,31 @@ Almost always, yes. The long bar with rotating sleeves in the squat rack and on 
 
 An EZ curl bar (the short, zig-zag bar for curls, skull crushers and the preacher bench) weighs 15–25 lb (7–11 kg). Olympic EZ bars with 2-inch sleeves, the kind most gyms have, are about 22 lb (10 kg); standard 1-inch home EZ bars are about 15 lb (7 kg). Many have the weight stamped on the end; if yours doesn't, weigh it or ask the staff.
 
-### Bench press and squat bars
+### How much does the bar on a squat rack weigh?
 
-Both use the same 45 lb (20 kg) Olympic bar unless your gym has a specialty bar, and the bar counts toward your total: an empty bar on the bench is already 45 lb. Some dedicated powerlifting squat bars are thicker and weigh 55 lb (25 kg); deadlift bars are usually 45 lb (20 kg).
+The bar on a squat rack weighs 45 lb (20 kg) in almost every gym. It is the same Olympic bar used for the bench press, and it counts toward your total: an empty bar is already a 45 lb squat. Three other bars turn up on racks:
+
+- **Women's Olympic bar:** 33 lb (15 kg), a little shorter and thinner.
+- **Powerlifting squat bar:** thicker and stiffer, often 55 lb (25 kg).
+- **Safety squat bar:** the one with shoulder pads and handles, 55–70 lb (25–32 kg) depending on the model.
+
+The same 45 lb plates give a different squat on each bar:
+
+| 45s per side | Women's bar (33 lb) | Olympic bar (45 lb) | Squat bar (55 lb) |
+|---|---|---|---|
+| Empty | 33 lb | 45 lb | 55 lb |
+| 1 | 123 lb | 135 lb | 145 lb |
+| 2 | 213 lb | 225 lb | 235 lb |
+
+If the bar slides on fixed rails, it is a Smith machine, not a squat rack, and its bar is often lighter: see [how much a Smith machine bar weighs](https://loadpr.com/guide/smith-machine-bar-weight/).
+
+### How heavy is a women's barbell?
+
+A women's Olympic barbell weighs 33 lb (15 kg), 12 lb less than the 45 lb bar. It takes the same 2-inch plates, so the two are easy to mix up on a rack. Check the end cap, or compare them side by side: the women's bar is about 6.6 ft long instead of 7.2 ft, and its shaft is slightly thinner. One 45 lb plate on each side makes 123 lb, not 135 lb. Lighter technique bars, 15–33 lb (7–15 kg), are made for learning the lifts.
+
+### How much does a 7-foot bar weigh?
+
+A 7-foot Olympic bar, with 2-inch rotating sleeves, weighs 45 lb (20 kg). Length alone doesn't settle it: a long bar with 1-inch ends is a standard bar and usually weighs less, so look at the sleeves first and then for a weight stamped on the end.
 
 ### The bar counts in every total
 
@@ -408,6 +430,9 @@ If you don't know your bar's exact weight, pick "Custom" in the calculator and e
 
 **How much does a standard barbell weigh?**
 A standard men's Olympic barbell weighs 45 lb (20 kg). The women's Olympic bar weighs 33 lb (15 kg).
+
+**How much is the bar on a squat rack?**
+45 lb (20 kg) in almost every gym. With one 45 lb plate on each side, the squat is 135 lb. A dedicated powerlifting squat bar is often 55 lb (25 kg).
 
 **Does the bar count toward the total weight?**
 Yes. A 45 lb bar with one 45 lb plate on each side is 135 lb in total.
