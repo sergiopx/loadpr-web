@@ -1242,6 +1242,10 @@ A max you lifted is your 1-rep PR for that lift. In the LoadPR app, log it as an
 - **Changing the standard.** A higher squat or a bounced bench gives a bigger number that you cannot repeat.
 - **Testing too often.** Between tests, estimate your max from a hard set instead.
 
+### Sources
+
+- [One-repetition maximum: estimation formulas (Wikipedia)](https://en.wikipedia.org/wiki/One-repetition_maximum)
+
 ### FAQ
 
 **How do you warm up for a 1RM test?**
@@ -1582,6 +1586,10 @@ Programs written in kilos rarely land on pound steps. 100 kg is 220.46 lb, and t
 - **Assuming the gym has every plate.** Without 2.5s or with only one pair, the steps get bigger. Count what is on the rack.
 - **Chasing the exact number.** A 2 lb difference from the target is noise for most sets; load the nearest weight and lift.
 
+### Sources
+
+- [Pound (mass): 1 lb = 0.45359237 kg (Wikipedia)](https://en.wikipedia.org/wiki/Pound_(mass))
+
 ### FAQ
 
 **Why can't I load an exact weight on a barbell?**
@@ -1682,6 +1690,11 @@ To work out the plates for a target, pick "Custom" as the bar in the [plate calc
 - **Switching rules.** Counting the bar one week and plates only the next makes your log look like a 15 or 25 lb jump that never happened.
 - **Assuming every Smith machine is the same.** Counterbalanced and non-counterbalanced machines feel different, even in the same gym.
 
+### Sources
+
+- [Smith machine (Wikipedia)](https://en.wikipedia.org/wiki/Smith_machine)
+- [Barbell (Wikipedia)](https://en.wikipedia.org/wiki/Barbell)
+
 ### FAQ
 
 **Does the Smith machine bar count toward the weight?**
@@ -1768,6 +1781,11 @@ In a kilo gym it works the same. If the label gives the sled as 50 kg and you lo
 - **Switching rules.** Counting the sled one week and plates only the next makes a jump in your log that never happened.
 - **Comparing machines.** Two leg presses with the same plates can have different sleds and angles; keep a record for each one.
 - **Comparing the leg press with the squat.** The angle and the sled make the numbers different lifts.
+
+### Sources
+
+- [Leg press (Wikipedia)](https://en.wikipedia.org/wiki/Leg_press)
+- [Barbell (Wikipedia)](https://en.wikipedia.org/wiki/Barbell)
 
 ### FAQ
 
@@ -2162,6 +2180,10 @@ A plate only helps when it has a partner. Three 10s are still one pair, because 
 - **Buying only big plates.** Four 45s and nothing smaller load 135 and 225 lb and nothing in between.
 - **One pair of 10s in pounds.** It leaves 85, 90, 175 and 180 lb out of reach; a second pair fixes it.
 - **Buying for a max you don't have yet.** Start with the set that covers today's heaviest lift and add pairs of 45s (or 20s) as you get there.
+
+### Sources
+
+- [Barbell (Wikipedia)](https://en.wikipedia.org/wiki/Barbell)
 
 ### FAQ
 
