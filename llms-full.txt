@@ -32,7 +32,7 @@ Under the IWF standard, competition plates follow a color code: **25 kg red, 20 
 Subtract the bar from the target and halve what is left. Then fill that number with plates, heaviest first.
 
 **Which plate goes on the bar first?**
-The heaviest, against the collar, then the next size down. The small change plates go on last, so they are the first to come off when the weight changes.
+The heaviest, nearest the middle of the bar, then the next size down. The small change plates go on last, so they are the first to come off when the weight changes.
 
 **What if my gym has no 35 lb plates?**
 Open Available plates and untick the 35. The calculator builds the load from the plates that are left.
@@ -2319,7 +2319,7 @@ Type a weight or pick a percentage, and LoadPR draws one side of the bar with th
 
 ### What you see
 
-The result screen has three parts. At the top is the weight you are loading, in large type, with the line that produced it underneath, such as 100% of 225 lbs. In the middle is one side of the barbell: the sleeve, the collar and then the plates, drawn bigger for heavier plates. Beside it is a short legend that counts each plate size, for example 2×45.
+The result screen has three parts. At the top is the weight you are loading, in large type, with the line that produced it underneath, such as 100% of 225 lbs. In the middle is one side of the barbell: the end of the bar, the collar that holds the plates, and then the plates from smallest to largest, with the heaviest nearest the middle of the bar. Beside it is a short legend that counts each plate size, for example 2×45.
 
 That is all you need to load the bar. Put the plates from the drawing on one sleeve, then the same plates on the other. The weight at the top already includes the bar, so 225 lb on a 45 lb bar means 90 lb of plates on each side: two 45 lb plates.
 

@@ -274,8 +274,8 @@ header.site .nav-cta::before { content: ""; position: absolute; inset: -5px -4px
 .ph-bar svg { flex: 1 1 0; min-width: 0; height: 7.4em; }
 .ph-bar ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .25em; justify-items: end; font-size: .9em; color: #c7c7cc; font-variant-numeric: tabular-nums; }
 .ph-bar li { display: flex; align-items: center; gap: .45em; } .ph-bar li i { width: .6em; height: .6em; border-radius: 50%; box-shadow: inset 0 0 0 1px rgba(255,255,255,.35); }
-.ph-bar .plate { transition: transform .55s var(--ease), opacity .25s; transition-delay: calc(var(--i) * 170ms); }
-.off .ph-bar .plate { opacity: 0; transform: translateX(90px); transition-delay: 0s; }
+.ph-bar :is(.plate, .lock) { transition: transform .55s var(--ease), opacity .25s; transition-delay: calc(var(--i) * 170ms); }
+.off .ph-bar :is(.plate, .lock) { opacity: 0; transform: translateX(-90px); transition-delay: 0s; }
 .ph-bar ul { transition: opacity .3s .5s; } .off .ph-bar ul { opacity: 0; transition-delay: 0s; }
 .ph-set { font-size: .82em; color: #98989f; margin-bottom: .9em; }
 .ph-card { position: relative; background: #1c1c1e; border-radius: 1.2em; padding: .8em 1em; text-align: left; height: 8em; }
@@ -286,19 +286,20 @@ header.site .nav-cta::before { content: ""; position: absolute; inset: -5px -4px
 @media (max-width: 599px) { .hero-pause { right: auto; left: 50%; bottom: calc(var(--slant) + 10px); transform: translateX(-50%); background: rgba(44,44,46,.96); color: #fff; border-color: transparent; } }
 
 /* ── home: the loaded bar ────────────────────────────────────────────────── */
-.bar-band { position: relative; z-index: 1; background: var(--knurl), #0b0c0e; color: #fff; clip-path: polygon(0 var(--slant), 100% 0, 100% calc(100% - var(--slant)), 0 100%); margin: calc(var(--slant) * -1) 0; padding: calc(var(--slant) + 34px) 0; }
+.bar-band { position: relative; z-index: 1; background: var(--knurl), #0b0c0e; color: #fff; clip-path: polygon(0 var(--slant), 100% 0, 100% calc(100% - var(--slant)), 0 100%); margin: calc(var(--slant) * -1) 0; padding: calc(var(--slant) + 34px) 0; overflow: clip; }
 .bar-band + .sec { padding-top: calc(clamp(64px, 8.5vw, 112px) + var(--slant)); }
-.bar-band-in { position: relative; list-style: none; margin: 0; padding: 0 var(--gutter) 0 max(var(--gutter), calc(50vw - var(--maxw) / 2 + var(--gutter) + 40px)); display: flex; align-items: center; gap: 8px; height: clamp(150px, 17vw, 220px); }
-.bar-band-in::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 26px; margin-top: -13px; background: linear-gradient(#d3d6db, #8e929a 45%, #5d6169); }
-.bar-band-in::after { content: ""; position: absolute; left: max(0px, calc(50vw - var(--maxw) / 2 + var(--gutter))); width: 32px; height: 76px; border-radius: 5px; background: linear-gradient(#e2e5e9, #969aa2 45%, #63676f); }
+.bar-band-in { position: relative; list-style: none; margin: 0; padding: 0 0 0 max(var(--gutter), calc(50vw - var(--maxw) / 2 + var(--gutter))); width: fit-content; display: flex; align-items: center; gap: 8px; height: clamp(150px, 17vw, 220px); }
+.bar-band-in::before { content: ""; position: absolute; left: 0; right: -48px; top: 50%; height: 26px; margin-top: -13px; background: linear-gradient(#d3d6db, #8e929a 45%, #5d6169); }
+/* the lock, after the smallest plate; the bar ends just past it */
+.bar-band-in::after { content: ""; position: relative; flex: none; width: 32px; height: 76px; border-radius: 5px; background: linear-gradient(#e2e5e9, #969aa2 45%, #63676f); }
 .bar-band-in li { position: relative; display: grid; place-items: center; height: 100%; padding: 0 clamp(18px, 2.6vw, 40px); border-radius: 14px; background: var(--p1); font-family: var(--display); font-weight: 750; font-stretch: 112%; font-size: clamp(19px, 2.35vw, 32px); line-height: 1.05; letter-spacing: -.02em; box-shadow: inset 0 2px 0 rgba(255,255,255,.28), inset 0 -3px 0 rgba(0,0,0,.18); }
 .bar-band-in li:nth-child(1) { background: #1f63d6; }
 .bar-band-in li:nth-child(2) { background: var(--p3); color: #111214; height: 82%; }
 .bar-band-in li:nth-child(3) { background: #cf2f2f; height: 64%; }
 @media (max-width: 760px) {
-  .bar-band-in { flex-direction: column; height: auto; gap: 7px; padding: 34px var(--gutter) 0; }
-  .bar-band-in::before { left: 50%; right: auto; top: calc(var(--slant) * -1 - 34px); bottom: calc(var(--slant) * -1 - 34px); width: 22px; height: auto; margin: 0 0 0 -11px; background: linear-gradient(90deg, #d3d6db, #8e929a 45%, #5d6169); }
-  .bar-band-in::after { left: 50%; top: 0; margin-left: -34px; width: 68px; height: 24px; background: linear-gradient(90deg, #e2e5e9, #969aa2 45%, #63676f); }
+  .bar-band-in { flex-direction: column; width: auto; height: auto; gap: 7px; padding: 0 var(--gutter) 30px; }
+  .bar-band-in::before { left: 50%; right: auto; top: calc(var(--slant) * -1 - 34px); bottom: 0; width: 22px; height: auto; margin: 0 0 0 -11px; background: linear-gradient(90deg, #d3d6db, #8e929a 45%, #5d6169); }
+  .bar-band-in::after { width: 68px; height: 24px; background: linear-gradient(90deg, #e2e5e9, #969aa2 45%, #63676f); }
   .bar-band-in li, .bar-band-in li:nth-child(n) { height: auto; min-height: 66px; padding: 14px 20px; width: 100%; font-size: 23px; text-align: center; }
   .bar-band-in li:nth-child(2) { width: 90%; } .bar-band-in li:nth-child(3) { width: 80%; min-height: 58px; font-size: 19px; }
 }
@@ -667,7 +668,7 @@ footer.site a:not(.btn) { color: var(--ink); }
 
 /* ── motion: the hero phone and the plates sliding onto the bar ──────────── */
 @media (prefers-reduced-motion: no-preference) {
-  #lp-app .lp-diagram .plate { animation: lp-slide .45s var(--ease) both; animation-delay: calc(var(--i, 0) * 60ms); }
+  #lp-app .lp-diagram :is(.plate, .lock) { animation: lp-slide .45s var(--ease) both; animation-delay: calc(var(--i, 0) * 60ms); }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; } }
-@keyframes lp-slide { from { opacity: 0; transform: translateX(46px); } to { opacity: 1; transform: none; } }
+@keyframes lp-slide { from { opacity: 0; transform: translateX(-46px); } to { opacity: 1; transform: none; } }
